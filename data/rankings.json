@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:03:10+08:00",
+  "updated_at": "2026-12-25T13:08:57+08:00",
   "regions": {
     "asia_total": "亞洲總榜",
     "tw": "台灣",
@@ -28,12 +28,12 @@
         },
         "tw": {
           "rank": 5,
-          "trend": -1,
+          "trend": 0,
           "score": 9.0
         },
         "jp_kr": {
           "rank": 12,
-          "trend": -11,
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
@@ -71,12 +71,12 @@
         },
         "tw": {
           "rank": 7,
-          "trend": -2,
+          "trend": 0,
           "score": 8.0
         },
         "jp_kr": {
           "rank": 31,
-          "trend": -19,
+          "trend": 0,
           "score": 8.0
         },
         "sea": {
@@ -116,12 +116,12 @@
         },
         "tw": {
           "rank": 8,
-          "trend": -2,
+          "trend": 0,
           "score": 8.0
         },
         "jp_kr": {
           "rank": 50,
-          "trend": -30,
+          "trend": 0,
           "score": 6.0
         },
         "sea": {
@@ -155,22 +155,22 @@
       "ranks": {
         "asia_total": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 36.0
         },
         "tw": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 12.0
         },
         "sea": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -200,22 +200,22 @@
       "ranks": {
         "asia_total": {
           "rank": 5,
-          "trend": 1,
+          "trend": 0,
           "score": 35.0
         },
         "tw": {
           "rank": 1,
-          "trend": 7,
+          "trend": 0,
           "score": 12.0
         },
         "jp_kr": {
           "rank": 30,
-          "trend": -19,
+          "trend": 0,
           "score": 8.0
         },
         "sea": {
           "rank": 15,
-          "trend": -8,
+          "trend": 0,
           "score": 15.0
         }
       },
@@ -251,22 +251,22 @@
       "ranks": {
         "asia_total": {
           "rank": 6,
-          "trend": -2,
+          "trend": 0,
           "score": 35.0
         },
         "tw": {
           "rank": 3,
-          "trend": -1,
+          "trend": 0,
           "score": 10.0
         },
         "jp_kr": {
           "rank": 41,
-          "trend": -25,
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
           "rank": 7,
-          "trend": -3,
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -295,22 +295,22 @@
       "ranks": {
         "asia_total": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 34.8
         },
         "tw": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         },
         "sea": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -338,22 +338,22 @@
       "ranks": {
         "asia_total": {
           "rank": 8,
-          "trend": -3,
+          "trend": 0,
           "score": 34.0
         },
         "tw": {
           "rank": 19,
-          "trend": -9,
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 14,
-          "trend": -11,
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
           "rank": 8,
-          "trend": -3,
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -382,22 +382,22 @@
       "ranks": {
         "asia_total": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 32.4
         },
         "tw": {
-          "rank": 45,
-          "trend": "new",
+          "rank": 43,
+          "trend": 2,
           "score": 4.8
         },
         "jp_kr": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 9.6
         },
         "sea": {
           "rank": 5,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -427,22 +427,22 @@
       "ranks": {
         "asia_total": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 32.4
         },
         "tw": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         },
         "sea": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         }
       },
@@ -472,22 +472,22 @@
       "ranks": {
         "asia_total": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 30.0
         },
         "tw": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 44,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "sea": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -517,22 +517,22 @@
       "ranks": {
         "asia_total": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 28.8
         },
         "tw": {
-          "rank": 43,
-          "trend": "new",
+          "rank": 41,
+          "trend": 2,
           "score": 4.8
         },
         "jp_kr": {
           "rank": 19,
-          "trend": "new",
+          "trend": 0,
           "score": 9.6
         },
         "sea": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 14.4
         }
       },
@@ -561,22 +561,22 @@
       "ranks": {
         "asia_total": {
           "rank": 13,
-          "trend": "new",
+          "trend": 0,
           "score": 28.0
         },
         "tw": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         },
         "jp_kr": {
           "rank": 1,
-          "trend": "new",
+          "trend": 0,
           "score": 14.0
         },
         "sea": {
           "rank": 60,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         }
       },
@@ -605,22 +605,22 @@
       "ranks": {
         "asia_total": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 28.0
         },
         "tw": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         },
         "jp_kr": {
           "rank": 2,
-          "trend": "new",
+          "trend": 0,
           "score": 14.0
         },
         "sea": {
           "rank": 62,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         }
       },
@@ -650,22 +650,22 @@
       "ranks": {
         "asia_total": {
           "rank": 15,
-          "trend": "new",
+          "trend": 0,
           "score": 25.2
         },
         "tw": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
           "rank": 74,
-          "trend": "new",
+          "trend": 0,
           "score": 3.6
         },
         "sea": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         }
       },
@@ -695,22 +695,22 @@
       "ranks": {
         "asia_total": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 25.2
         },
         "tw": {
           "rank": 13,
-          "trend": "new",
+          "trend": 0,
           "score": 6.3
         },
         "jp_kr": {
           "rank": 3,
-          "trend": "new",
+          "trend": 0,
           "score": 12.6
         },
         "sea": {
           "rank": 70,
-          "trend": "new",
+          "trend": 0,
           "score": 6.3
         }
       },
@@ -738,22 +738,22 @@
       "ranks": {
         "asia_total": {
           "rank": 17,
-          "trend": "new",
+          "trend": 0,
           "score": 25.2
         },
         "tw": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 6.3
         },
         "jp_kr": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 12.6
         },
         "sea": {
           "rank": 71,
-          "trend": "new",
+          "trend": 0,
           "score": 6.3
         }
       },
@@ -782,22 +782,22 @@
       "ranks": {
         "asia_total": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 25.2
         },
         "tw": {
-          "rank": 55,
-          "trend": "new",
+          "rank": 53,
+          "trend": 2,
           "score": 4.2
         },
         "jp_kr": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 8.4
         },
         "sea": {
           "rank": 27,
-          "trend": "new",
+          "trend": 0,
           "score": 12.6
         }
       },
@@ -827,22 +827,22 @@
       "ranks": {
         "asia_total": {
           "rank": 19,
-          "trend": "new",
+          "trend": 0,
           "score": 24.0
         },
         "tw": {
-          "rank": 92,
-          "trend": "new",
+          "rank": 90,
+          "trend": 2,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 64,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "sea": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         }
       },
@@ -871,22 +871,22 @@
       "ranks": {
         "asia_total": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 23.8
         },
         "tw": {
-          "rank": 56,
-          "trend": "new",
+          "rank": 54,
+          "trend": 2,
           "score": 4.2
         },
         "jp_kr": {
           "rank": 45,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "sea": {
           "rank": 23,
-          "trend": "new",
+          "trend": 0,
           "score": 13.6
         }
       },
@@ -920,22 +920,22 @@
       "ranks": {
         "asia_total": {
           "rank": 21,
-          "trend": -14,
+          "trend": 0,
           "score": 23.0
         },
         "tw": {
           "rank": 10,
-          "trend": -3,
+          "trend": 0,
           "score": 7.0
         },
         "jp_kr": {
           "rank": 36,
-          "trend": -23,
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
           "rank": 37,
-          "trend": -28,
+          "trend": 0,
           "score": 9.0
         }
       },
@@ -965,22 +965,22 @@
       "ranks": {
         "asia_total": {
           "rank": 22,
-          "trend": "new",
+          "trend": 0,
           "score": 22.4
         },
         "tw": {
           "rank": 23,
-          "trend": "new",
+          "trend": 0,
           "score": 5.6
         },
         "jp_kr": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 11.2
         },
         "sea": {
           "rank": 79,
-          "trend": "new",
+          "trend": 0,
           "score": 5.6
         }
       },
@@ -1009,22 +1009,22 @@
       "ranks": {
         "asia_total": {
           "rank": 23,
-          "trend": "new",
+          "trend": 0,
           "score": 21.6
         },
         "tw": {
-          "rank": 74,
-          "trend": "new",
+          "rank": 72,
+          "trend": 2,
           "score": 3.6
         },
         "jp_kr": {
           "rank": 33,
-          "trend": "new",
+          "trend": 0,
           "score": 7.2
         },
         "sea": {
           "rank": 31,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         }
       },
@@ -1054,22 +1054,22 @@
       "ranks": {
         "asia_total": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 21.6
         },
         "tw": {
-          "rank": 44,
-          "trend": "new",
+          "rank": 42,
+          "trend": 2,
           "score": 4.8
         },
         "jp_kr": {
           "rank": 91,
-          "trend": "new",
+          "trend": 0,
           "score": 2.4
         },
         "sea": {
           "rank": 19,
-          "trend": "new",
+          "trend": 0,
           "score": 14.4
         }
       },
@@ -1098,12 +1098,12 @@
       "ranks": {
         "asia_total": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 21.6
         },
         "tw": {
           "rank": 27,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
@@ -1113,7 +1113,7 @@
         },
         "sea": {
           "rank": 13,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         }
       },
@@ -1143,22 +1143,22 @@
       "ranks": {
         "asia_total": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 20.3
         },
         "tw": {
           "rank": 22,
-          "trend": "new",
+          "trend": 0,
           "score": 5.6
         },
         "jp_kr": {
           "rank": 17,
-          "trend": "new",
+          "trend": 0,
           "score": 9.8
         },
         "sea": {
           "rank": 97,
-          "trend": "new",
+          "trend": 0,
           "score": 4.9
         }
       },
@@ -1188,12 +1188,12 @@
       "ranks": {
         "asia_total": {
           "rank": 27,
-          "trend": "new",
+          "trend": 0,
           "score": 20.1
         },
         "tw": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 7.4
         },
         "jp_kr": {
@@ -1203,7 +1203,7 @@
         },
         "sea": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 12.7
         }
       },
@@ -1243,22 +1243,22 @@
       "ranks": {
         "asia_total": {
           "rank": 28,
-          "trend": "new",
+          "trend": 0,
           "score": 19.6
         },
         "tw": {
-          "rank": 42,
-          "trend": "new",
+          "rank": 40,
+          "trend": 2,
           "score": 4.9
         },
         "jp_kr": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 9.8
         },
         "sea": {
           "rank": 98,
-          "trend": "new",
+          "trend": 0,
           "score": 4.9
         }
       },
@@ -1288,12 +1288,12 @@
       "ranks": {
         "asia_total": {
           "rank": 29,
-          "trend": "new",
+          "trend": 0,
           "score": 19.4
         },
         "tw": {
-          "rank": 75,
-          "trend": "new",
+          "rank": 73,
+          "trend": 2,
           "score": 3.6
         },
         "jp_kr": {
@@ -1303,7 +1303,7 @@
         },
         "sea": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 15.8
         }
       },
@@ -1338,22 +1338,22 @@
       "ranks": {
         "asia_total": {
           "rank": 30,
-          "trend": "new",
+          "trend": 0,
           "score": 19.2
         },
         "tw": {
-          "rank": 73,
-          "trend": "new",
+          "rank": 71,
+          "trend": 2,
           "score": 3.6
         },
         "jp_kr": {
           "rank": 60,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "sea": {
           "rank": 30,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         }
       },
@@ -1383,12 +1383,12 @@
       "ranks": {
         "asia_total": {
           "rank": 31,
-          "trend": "new",
+          "trend": 0,
           "score": 19.2
         },
         "tw": {
-          "rank": 46,
-          "trend": "new",
+          "rank": 44,
+          "trend": 2,
           "score": 4.8
         },
         "jp_kr": {
@@ -1398,7 +1398,7 @@
         },
         "sea": {
           "rank": 21,
-          "trend": "new",
+          "trend": 0,
           "score": 14.4
         }
       },
@@ -1428,17 +1428,17 @@
       "ranks": {
         "asia_total": {
           "rank": 32,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         },
         "tw": {
           "rank": 17,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 5,
-          "trend": "new",
+          "trend": 0,
           "score": 12.0
         },
         "sea": {
@@ -1473,22 +1473,22 @@
       "ranks": {
         "asia_total": {
           "rank": 33,
-          "trend": "new",
+          "trend": 0,
           "score": 18.0
         },
         "tw": {
-          "rank": 99,
-          "trend": "new",
+          "rank": 97,
+          "trend": 2,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 47,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "sea": {
           "rank": 46,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         }
       },
@@ -1517,7 +1517,7 @@
       "ranks": {
         "asia_total": {
           "rank": 34,
-          "trend": "new",
+          "trend": 0,
           "score": 17.7
         },
         "tw": {
@@ -1527,12 +1527,12 @@
         },
         "jp_kr": {
           "rank": 68,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         },
         "sea": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 13.5
         }
       },
@@ -1567,22 +1567,22 @@
       "ranks": {
         "asia_total": {
           "rank": 35,
-          "trend": "new",
+          "trend": 0,
           "score": 17.5
         },
         "tw": {
-          "rank": 41,
-          "trend": "new",
+          "rank": 39,
+          "trend": 2,
           "score": 4.9
         },
         "jp_kr": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 8.4
         },
         "sea": {
           "rank": 102,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         }
       },
@@ -1612,22 +1612,22 @@
       "ranks": {
         "asia_total": {
           "rank": 36,
-          "trend": -28,
+          "trend": 0,
           "score": 17.2
         },
         "tw": {
           "rank": 15,
-          "trend": -6,
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 32,
-          "trend": -15,
+          "trend": 0,
           "score": 7.2
         },
         "sea": {
           "rank": 104,
-          "trend": -76,
+          "trend": 0,
           "score": 4.0
         }
       },
@@ -1662,12 +1662,12 @@
       "ranks": {
         "asia_total": {
           "rank": 37,
-          "trend": "new",
+          "trend": 0,
           "score": 16.8
         },
         "tw": {
-          "rank": 54,
-          "trend": "new",
+          "rank": 52,
+          "trend": 2,
           "score": 4.2
         },
         "jp_kr": {
@@ -1677,7 +1677,7 @@
         },
         "sea": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 12.6
         }
       },
@@ -1706,7 +1706,7 @@
       "ranks": {
         "asia_total": {
           "rank": 38,
-          "trend": "new",
+          "trend": 0,
           "score": 16.8
         },
         "tw": {
@@ -1716,12 +1716,12 @@
         },
         "jp_kr": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 11.2
         },
         "sea": {
           "rank": 80,
-          "trend": "new",
+          "trend": 0,
           "score": 5.6
         }
       },
@@ -1751,22 +1751,22 @@
       "ranks": {
         "asia_total": {
           "rank": 39,
-          "trend": "new",
+          "trend": 0,
           "score": 16.8
         },
         "tw": {
-          "rank": 59,
-          "trend": "new",
+          "rank": 57,
+          "trend": 2,
           "score": 4.2
         },
         "jp_kr": {
           "rank": 28,
-          "trend": "new",
+          "trend": 0,
           "score": 8.4
         },
         "sea": {
           "rank": 103,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         }
       },
@@ -1794,12 +1794,12 @@
       "ranks": {
         "asia_total": {
           "rank": 40,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         },
         "tw": {
-          "rank": 130,
-          "trend": "new",
+          "rank": 128,
+          "trend": 2,
           "score": 1.8
         },
         "jp_kr": {
@@ -1809,7 +1809,7 @@
         },
         "sea": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 14.4
         }
       },
@@ -1839,17 +1839,17 @@
       "ranks": {
         "asia_total": {
           "rank": 41,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         },
         "tw": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         },
         "sea": {
@@ -1885,22 +1885,22 @@
       "ranks": {
         "asia_total": {
           "rank": 42,
-          "trend": "new",
+          "trend": 0,
           "score": 16.2
         },
         "tw": {
-          "rank": 97,
-          "trend": "new",
+          "rank": 95,
+          "trend": 2,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 69,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         },
         "sea": {
           "rank": 43,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         }
       },
@@ -1928,12 +1928,12 @@
       "ranks": {
         "asia_total": {
           "rank": 43,
-          "trend": "new",
+          "trend": 0,
           "score": 16.0
         },
         "tw": {
-          "rank": 68,
-          "trend": "new",
+          "rank": 66,
+          "trend": 2,
           "score": 4.0
         },
         "jp_kr": {
@@ -1943,7 +1943,7 @@
         },
         "sea": {
           "rank": 29,
-          "trend": "new",
+          "trend": 0,
           "score": 12.0
         }
       },
@@ -1977,22 +1977,22 @@
       "ranks": {
         "asia_total": {
           "rank": 44,
-          "trend": "new",
+          "trend": 0,
           "score": 15.0
         },
         "tw": {
-          "rank": 49,
-          "trend": "new",
+          "rank": 47,
+          "trend": 2,
           "score": 4.5
         },
         "jp_kr": {
           "rank": 42,
-          "trend": "new",
+          "trend": 0,
           "score": 6.0
         },
         "sea": {
           "rank": 100,
-          "trend": "new",
+          "trend": 0,
           "score": 4.5
         }
       },
@@ -2026,7 +2026,7 @@
       "ranks": {
         "asia_total": {
           "rank": 45,
-          "trend": "new",
+          "trend": 0,
           "score": 15.0
         },
         "tw": {
@@ -2041,7 +2041,7 @@
         },
         "sea": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 15.0
         }
       },
@@ -2071,12 +2071,12 @@
       "ranks": {
         "asia_total": {
           "rank": 46,
-          "trend": "new",
+          "trend": 0,
           "score": 15.0
         },
         "tw": {
           "rank": 37,
-          "trend": "new",
+          "trend": 0,
           "score": 5.0
         },
         "jp_kr": {
@@ -2086,7 +2086,7 @@
         },
         "sea": {
           "rank": 34,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         }
       },
@@ -2116,12 +2116,12 @@
       "ranks": {
         "asia_total": {
           "rank": 47,
-          "trend": "new",
+          "trend": 0,
           "score": 15.0
         },
         "tw": {
           "rank": 38,
-          "trend": "new",
+          "trend": 0,
           "score": 5.0
         },
         "jp_kr": {
@@ -2131,7 +2131,7 @@
         },
         "sea": {
           "rank": 35,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         }
       },
@@ -2159,22 +2159,22 @@
       "ranks": {
         "asia_total": {
           "rank": 48,
-          "trend": "new",
+          "trend": 0,
           "score": 14.8
         },
         "tw": {
           "rank": 21,
-          "trend": "new",
+          "trend": 0,
           "score": 5.8
         },
         "jp_kr": {
           "rank": 75,
-          "trend": "new",
+          "trend": 0,
           "score": 3.6
         },
         "sea": {
           "rank": 82,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         }
       },
@@ -2208,22 +2208,22 @@
       "ranks": {
         "asia_total": {
           "rank": 49,
-          "trend": "new",
+          "trend": 0,
           "score": 14.7
         },
         "tw": {
-          "rank": 58,
-          "trend": "new",
+          "rank": 56,
+          "trend": 2,
           "score": 4.2
         },
         "jp_kr": {
           "rank": 38,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
           "rank": 122,
-          "trend": "new",
+          "trend": 0,
           "score": 3.5
         }
       },
@@ -2253,7 +2253,7 @@
       "ranks": {
         "asia_total": {
           "rank": 50,
-          "trend": "new",
+          "trend": 0,
           "score": 14.5
         },
         "tw": {
@@ -2268,7 +2268,7 @@
         },
         "sea": {
           "rank": 17,
-          "trend": "new",
+          "trend": 0,
           "score": 14.5
         }
       },
@@ -2277,6 +2277,552 @@
           "name": "Viu",
           "rank_tw": null,
           "url": "https://www.viu.com/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-243761",
+      "tmdb_id": 243761,
+      "type": "tv",
+      "title_zh": "好搭檔",
+      "title_orig": "굿파트너",
+      "year": 2024,
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "tmdb_rating": 8.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/iCMQX2PN0943XD5iKf3fOAlsgHi.jpg",
+      "summary": "人氣離婚律師車恩京與菜鳥律師韓宥利經常因案件發生激烈衝突，某一天車恩京發現老公和自己多年的秘書出軌陷入離婚危機後，與韓宥利律師在訴訟官司中培養默契，面對即將上演的離婚戰爭。",
+      "ranks": {
+        "asia_total": {
+          "rank": 56,
+          "trend": "new",
+          "score": 13.5
+        },
+        "tw": {
+          "rank": 48,
+          "trend": "new",
+          "score": 4.5
+        },
+        "jp_kr": {
+          "rank": 21,
+          "trend": "new",
+          "score": 9.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 2,
+          "url": "https://video.friday.tw/drama/detail/5431"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/south-korea/tv"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-34860",
+      "tmdb_id": 34860,
+      "type": "anime",
+      "title_zh": "忍者亂太郎",
+      "title_orig": "忍たま乱太郎",
+      "year": 1993,
+      "genres": [
+        "喜剧",
+        "动作冒险",
+        "儿童",
+        "动画",
+        "家庭"
+      ],
+      "tmdb_rating": 6.9,
+      "poster_url": "https://image.tmdb.org/t/p/w500/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "summary": "故事內容發生在日本戰國時代，出生於普通忍者家庭的亂太郎，為不負父母厚望成為菁英忍者，而進入忍者學校。他就讀在「一丙班」，並認識了新兵衛和霧丸，三人成為了好朋友。而每集內容主要講述三位忍蛋在忍者學校所發生的趣事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 61,
+          "trend": "new",
+          "score": 12.5
+        },
+        "tw": {
+          "rank": 6,
+          "trend": "new",
+          "score": 9.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": 123,
+          "trend": "new",
+          "score": 3.5
+        }
+      },
+      "platforms": [
+        {
+          "name": "CatchPlay+",
+          "rank_tw": 2,
+          "url": "https://www.catchplay.com/tw/search?q=%E5%BF%8D%E8%80%85%E4%BA%82%E5%A4%AA%E9%83%8E"
+        },
+        {
+          "name": "LINE TV",
+          "rank_tw": 2,
+          "url": "https://www.linetv.tw/search?q=%E5%BF%8D%E8%80%85%E4%BA%82%E5%A4%AA%E9%83%8E"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-752",
+      "tmdb_id": 752,
+      "type": "movie",
+      "title_zh": "V怪客",
+      "title_orig": "V for Vendetta",
+      "year": 2006,
+      "genres": [
+        "动作",
+        "惊悚",
+        "科幻"
+      ],
+      "tmdb_rating": 7.9,
+      "poster_url": "https://image.tmdb.org/t/p/w500/kMRWQUWnHxWh26VPQKqrnJKH5Um.jpg",
+      "summary": "故事發生在未來的英國極權社會，描述一名年輕女子艾薇被一名被稱為\"V怪客\"的蒙面男子救了一命。V怪客不但博學多聞、出口成章，而且武藝高強、溫柔敏感，他打算發起一場革命，推翻極權專制的政府，解放千千萬萬受迫害的人民。但是他也是一個孤獨寂寞，充滿了內心掙扎，一心想要為自己受到的痛苦復仇的複雜人物。 他為了拯救受苦受難的英國同胞，並推翻貪污腐敗、暴虐無道的極權政府，挺身而出公開譴責政府實施的暴政，並呼籲全國同胞在11月5日那天和他一起效法十七世紀革命先烈蓋福克斯的精神，發起一場驚天動地的革命。蓋福克斯曾於1605年11月5日企圖用威力強大的火藥把英國國會大廈炸毀，但是他卻在引爆火藥之前不幸遭到逮捕，並被當時的英王詹姆士一世下令吊死，而他和同黨的偉大理想也未能實現。V怪客秉持這位革命先烈的精神，發誓要完成他的壯舉，將國會大廈炸得粉碎。艾薇在逐漸揭開V怪客神秘背景的同時，也發現有關自己的真相，她最後和V怪客攜手合作，一起為飽受迫害的人民爭取正義和自由...",
+      "ranks": {
+        "asia_total": {
+          "rank": 64,
+          "trend": "new",
+          "score": 12.0
+        },
+        "tw": {
+          "rank": 4,
+          "trend": "new",
+          "score": 9.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": 133,
+          "trend": "new",
+          "score": 3.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": 2,
+          "url": "https://www.netflix.com/tudum/top10/taiwan"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-65733",
+      "tmdb_id": 65733,
+      "type": "anime",
+      "title_zh": "新哆啦A夢",
+      "title_orig": "ドラえもん",
+      "year": 2005,
+      "genres": [
+        "动作冒险",
+        "动画",
+        "喜剧",
+        "Sci-Fi & Fantasy",
+        "儿童",
+        "家庭"
+      ],
+      "tmdb_rating": 8.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/5OK24pqqSZJSmVplX7Emg6feI1y.jpg",
+      "summary": "故事主要是敘述一隻來自22世紀的貓型機器人——「哆啦A夢」，受原本主人「野比世修」的託付，回到20世紀，運用四次元口袋裡的許多奇妙道具幫助世修的高祖父「野比大雄」的故事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 69,
+          "trend": "new",
+          "score": 11.0
+        },
+        "tw": {
+          "rank": 34,
+          "trend": "new",
+          "score": 5.0
+        },
+        "jp_kr": {
+          "rank": 43,
+          "trend": "new",
+          "score": 6.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "LINE TV",
+          "rank_tw": 1,
+          "url": "https://www.linetv.tw/search?q=%E6%96%B0%E5%93%86%E5%95%A6A%E5%A4%A2"
+        },
+        {
+          "name": "Prime Video",
+          "rank_tw": null,
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=%E6%96%B0%E5%93%86%E5%95%A6A%E5%A4%A2"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-135840",
+      "tmdb_id": 135840,
+      "type": "tv",
+      "title_zh": "我們的藍調時光",
+      "title_orig": "우리들의 블루스",
+      "year": 2022,
+      "genres": [
+        "剧情"
+      ],
+      "tmdb_rating": 8.5,
+      "poster_url": "https://image.tmdb.org/t/p/w500/chUSQhXWcc5BOjagTL60R6e8opp.jpg",
+      "summary": "愛情有苦有甘，人生時起時落。形形色色的人在繁榮的濟州島上工作、生活，構成了這一系列故事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 76,
+          "trend": "new",
+          "score": 10.0
+        },
+        "tw": {
+          "rank": 2,
+          "trend": "new",
+          "score": 10.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": 1,
+          "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-389",
+      "tmdb_id": 389,
+      "type": "movie",
+      "title_zh": "十二怒漢",
+      "title_orig": "12 Angry Men",
+      "year": 1957,
+      "genres": [
+        "剧情"
+      ],
+      "tmdb_rating": 8.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/tbhKU2naM5ItPO4ICdF2GKow9ik.jpg",
+      "summary": "本片所有場景幾乎都發生在一個小房間內，講述11名陪審團如何在另一名持反對意見的陪審團的說服下放棄成見，以挽救一條性命。 故事背景設定在1950年的美國紐約，一名在平民窟長大的西班牙裔美國少年，被控以彈弓刀殺死自己的親生父親，案發時目擊者和證物鐵證如山，少年將被處以一級謀殺的死刑。擔任此案的12名陪審團結案前在休息室商議案情，皆對此案不削一顧，認定少年一定是殺人兇手，只有8號陪審員，針對案情疑點逐一申論擊破，最後獲得其他陪審員的認同，進而扭轉裁判。",
+      "ranks": {
+        "asia_total": {
+          "rank": 141,
+          "trend": "new",
+          "score": 5.0
+        },
+        "tw": {
+          "rank": 28,
+          "trend": "new",
+          "score": 5.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "LINE TV",
+          "rank_tw": 1,
+          "url": "https://www.linetv.tw/search?q=%E5%8D%81%E4%BA%8C%E6%80%92%E6%BC%A2"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-90504",
+      "tmdb_id": 90504,
+      "type": "tv",
+      "title_zh": "陪你到世界之巅",
+      "title_orig": "陪你到世界之巅",
+      "year": 2019,
+      "genres": [
+        "剧情"
+      ],
+      "tmdb_rating": 8.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/2MNvaXjPlTmytZRhOdVgjZiAZ1X.jpg",
+      "summary": "When a disgraced esports star and a rising live streamer collide, they must navigate the cutthroat world of gaming to reclaim their dreams and find unexpected love.",
+      "ranks": {
+        "asia_total": {
+          "rank": 143,
+          "trend": "new",
+          "score": 5.0
+        },
+        "tw": {
+          "rank": 29,
+          "trend": "new",
+          "score": 5.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "愛奇藝",
+          "rank_tw": 1,
+          "url": "https://www.iq.com/search?query=%E9%99%AA%E4%BD%A0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B9%8B%E5%B7%85"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-226102",
+      "tmdb_id": 226102,
+      "type": "tv",
+      "title_zh": "碰撞搜查線",
+      "title_orig": "크래시",
+      "year": 2024,
+      "genres": [
+        "动作冒险",
+        "喜剧",
+        "犯罪"
+      ],
+      "tmdb_rating": 8.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg",
+      "summary": "無人在意的交通犯罪調查組追查道路犯罪，並克服重重阻礙。隨著交通犯罪的手法日益演進且更加多元，一個特殊調查小組順應而生，那就是交通犯罪調查組（TCI）。民眾每天經過且從未多加注意的馬路竟變成犯罪現場，並述說了新的故事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 144,
+          "trend": "new",
+          "score": 5.0
+        },
+        "tw": {
+          "rank": 30,
+          "trend": "new",
+          "score": 5.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 1,
+          "url": "https://video.friday.tw/drama/detail/5429"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-6100",
+      "tmdb_id": 6100,
+      "type": "tv",
+      "title_zh": "悠長假期",
+      "title_orig": "ロングバケーション",
+      "year": 1996,
+      "genres": [
+        "剧情"
+      ],
+      "tmdb_rating": 8.4,
+      "poster_url": "https://image.tmdb.org/t/p/w500/1gdMGWwMS3TC53chabra8nZku0E.jpg",
+      "summary": "事業不順的模特兒葉山南（山口智子），婚禮當日又被未婚夫逃婚並騙光積蓄，不得不與未婚夫原室友，失意的年輕鋼琴家瀨名秀俊（木村拓哉）同住。瀨名提議把這當作「神賜予的長假」鼓勵了因失婚而沮喪的南。然而瀨名對自己鋼琴的才能與未來也在掙扎著，與學妹涼子的戀愛也不順利。瀨名和南在室友生活中一起面對人生的低潮，並逐漸成為彼此不可替代的存在。",
+      "ranks": {
+        "asia_total": {
+          "rank": 148,
+          "trend": "new",
+          "score": 5.0
+        },
+        "tw": {
+          "rank": 32,
+          "trend": "new",
+          "score": 5.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "LINE TV",
+          "rank_tw": 1,
+          "url": "https://www.linetv.tw/drama/23848"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-130822",
+      "tmdb_id": 130822,
+      "type": "tv",
+      "title_zh": "暗格裡的秘密",
+      "title_orig": "暗格里的秘密",
+      "year": 2021,
+      "genres": [
+        "剧情"
+      ],
+      "tmdb_rating": 7.7,
+      "poster_url": "https://image.tmdb.org/t/p/w500/myk4I55Tzrgnw7a8i0NnBiHaT0w.jpg",
+      "summary": "該劇根據耳東兔子的同名小説改編，講述了優越不羈的校園男神周斯越、與倔強可愛的灰姑娘丁羨，二人從互相排斥的同桌，在日復一日的相處生活中逐漸發現對方的優點，陪伴彼此度過青春路上的低谷與迷茫，最終彼此成就蜕變的美好青春故事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 163,
+          "trend": "new",
+          "score": 4.5
+        },
+        "tw": {
+          "rank": 49,
+          "trend": "new",
+          "score": 4.5
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "愛奇藝",
+          "rank_tw": 2,
+          "url": "https://www.iq.com/search?query=%E6%9A%97%E6%A0%BC%E8%A3%A1%E7%9A%84%E7%A7%98%E5%AF%86"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-112280",
+      "tmdb_id": 112280,
+      "type": "tv",
+      "title_zh": "從結婚開始戀愛",
+      "title_orig": "从结婚开始恋爱",
+      "year": 2020,
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "tmdb_rating": 8.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/h6KVBqTOJBZccM0VL02Jd9PODzr.jpg",
+      "summary": "大型家居企業鹿鳴集團總經理鹿方寧，是兼具美貌、才幹與財力的天之驕子。然而年近三十，迫於家庭與事業的壓力，鹿方寧迫切需要一個丈夫，並生育一個屬於自己的孩子。恰在此時，外科醫生凌睿出現在她的面前。凌睿擁有出色的職業素養、俊秀帥氣的外表和天使般的內心，是鹿方寧眼中的完美丈夫人選。於是，鹿方寧使出千方百計，終和凌睿走入婚姻殿堂。婚後，行事強硬的鹿方寧開始正視自己的人生問題，嘗試改變。和凌睿也逐漸生出了真正的感情。但這場婚姻在雙方家庭、事業的風波下，逐步脱離兩人的想象。遭遇事業危機的鹿方寧萌生離婚之意。但凌睿的執着與堅持，讓她真正懂得了愛與婚姻的真諦。兩人決意勇敢面對婚姻中的一切，擁抱更好的彼此。",
+      "ranks": {
+        "asia_total": {
+          "rank": 172,
+          "trend": "new",
+          "score": 4.0
+        },
+        "tw": {
+          "rank": 62,
+          "trend": "new",
+          "score": 4.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "愛奇藝",
+          "rank_tw": 3,
+          "url": "https://www.iq.com/search?query=%E5%BE%9E%E7%B5%90%E5%A9%9A%E9%96%8B%E5%A7%8B%E6%88%80%E6%84%9B"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1063020",
+      "tmdb_id": 1063020,
+      "type": "movie",
+      "title_zh": "電影版女王偵訊室 THE FINAL",
+      "title_orig": "劇場版 緊急取調室 THE FINAL",
+      "year": 2025,
+      "genres": [
+        "犯罪"
+      ],
+      "tmdb_rating": 8.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/gVNAJ4Ej6KwpbvVHSGliyqQe5IY.jpg",
+      "summary": "在超大型颱風接連肆虐、國家陷入混亂的非常時期，內閣總理大臣長內洋次郎（石丸幹二飾演）竟在防災對策會議中遲到十分鐘。緊接著，對這段「空白的十分鐘」提出嚴厲控訴的暴徒森下弘道（佐佐木藏之介飾演）現身，引發震驚全日本的總理襲擊事件。為了迅速平息這場恐怖攻擊，警視廳緊急召集以真壁有希子（天海祐希飾演）等人共組的「緊急事件應對偵訊小組」展開偵訊。然而，森下對犯案動機絕口不提，甚至屢次提出「把總理大臣帶來偵訊室」的無理要求。就在偵訊陷入僵局之際，長內總理身上也逐漸浮現令人不安的疑點。為了揭開真相，真壁與小組成員們義無反顧，決定親自對總理展開偵訊，迎向這場前所未有的最終決戰…。",
+      "ranks": {
+        "asia_total": {
+          "rank": 173,
+          "trend": "new",
+          "score": 4.0
+        },
+        "tw": {
+          "rank": 63,
+          "trend": "new",
+          "score": 4.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 1,
+          "url": "https://video.friday.tw/movie/detail/151741"
         }
       ]
     }
