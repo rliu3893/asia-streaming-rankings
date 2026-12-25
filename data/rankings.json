@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:16:51+08:00",
+  "updated_at": "2026-12-25T22:39:57+08:00",
   "regions": {
     "asia_total": "亞洲總榜",
     "tw": "台灣",
@@ -43,7 +43,7 @@
         },
         "jp_kr": {
           "rank": 1,
-          "trend": 3,
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
@@ -82,12 +82,12 @@
         },
         "tw": {
           "rank": 3,
-          "trend": 1,
+          "trend": 0,
           "score": 8.0
         },
         "jp_kr": {
           "rank": 6,
-          "trend": 8,
+          "trend": 0,
           "score": 8.0
         },
         "sea": {
@@ -122,22 +122,22 @@
       "ranks": {
         "asia_total": {
           "rank": 3,
-          "trend": 7,
+          "trend": 0,
           "score": 23.0
         },
         "tw": {
           "rank": 4,
-          "trend": 1,
+          "trend": 0,
           "score": 7.0
         },
         "jp_kr": {
           "rank": 7,
-          "trend": 9,
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
           "rank": 7,
-          "trend": 7,
+          "trend": 0,
           "score": 9.0
         }
       },
@@ -167,22 +167,22 @@
       "ranks": {
         "asia_total": {
           "rank": 4,
-          "trend": 16,
+          "trend": 0,
           "score": 21.4
         },
         "tw": {
           "rank": 5,
-          "trend": 10,
+          "trend": 0,
           "score": 6.6
         },
         "jp_kr": {
           "rank": 36,
-          "trend": 1,
+          "trend": 0,
           "score": 1.0
         },
         "sea": {
           "rank": 3,
-          "trend": 10,
+          "trend": 0,
           "score": 13.8
         }
       },
@@ -222,22 +222,22 @@
       "ranks": {
         "asia_total": {
           "rank": 5,
-          "trend": 17,
+          "trend": 0,
           "score": 20.4
         },
         "tw": {
           "rank": 8,
-          "trend": 13,
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
           "rank": 3,
-          "trend": 6,
+          "trend": 0,
           "score": 9.0
         },
         "sea": {
           "rank": 18,
-          "trend": 29,
+          "trend": 0,
           "score": 6.1
         }
       },
@@ -277,22 +277,22 @@
       "ranks": {
         "asia_total": {
           "rank": 6,
-          "trend": -3,
+          "trend": 0,
           "score": 19.8
         },
         "tw": {
           "rank": 23,
-          "trend": -14,
+          "trend": 0,
           "score": 3.3
         },
         "jp_kr": {
           "rank": 11,
-          "trend": -9,
+          "trend": 0,
           "score": 6.6
         },
         "sea": {
           "rank": 6,
-          "trend": -2,
+          "trend": 0,
           "score": 9.9
         }
       },
@@ -323,12 +323,12 @@
       "ranks": {
         "asia_total": {
           "rank": 7,
-          "trend": 2,
+          "trend": 0,
           "score": 18.1
         },
         "tw": {
           "rank": 7,
-          "trend": -4,
+          "trend": 0,
           "score": 5.7
         },
         "jp_kr": {
@@ -338,7 +338,7 @@
         },
         "sea": {
           "rank": 5,
-          "trend": 1,
+          "trend": 0,
           "score": 12.4
         }
       },
@@ -379,22 +379,22 @@
       "ranks": {
         "asia_total": {
           "rank": 8,
-          "trend": -4,
+          "trend": 0,
           "score": 17.8
         },
         "tw": {
           "rank": 25,
-          "trend": -14,
+          "trend": 0,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 14,
-          "trend": -11,
+          "trend": 0,
           "score": 5.9
         },
         "sea": {
           "rank": 9,
-          "trend": -2,
+          "trend": 0,
           "score": 8.9
         }
       },
@@ -424,22 +424,22 @@
       "ranks": {
         "asia_total": {
           "rank": 9,
-          "trend": 6,
+          "trend": 0,
           "score": 17.2
         },
         "tw": {
           "rank": 30,
-          "trend": -2,
+          "trend": 0,
           "score": 2.6
         },
         "jp_kr": {
           "rank": 10,
-          "trend": -2,
+          "trend": 0,
           "score": 6.6
         },
         "sea": {
           "rank": 12,
-          "trend": 6,
+          "trend": 0,
           "score": 7.9
         }
       },
@@ -470,12 +470,12 @@
       "ranks": {
         "asia_total": {
           "rank": 10,
-          "trend": 1,
+          "trend": 0,
           "score": 15.9
         },
         "tw": {
           "rank": 21,
-          "trend": 1,
+          "trend": 0,
           "score": 3.3
         },
         "jp_kr": {
@@ -485,7 +485,7 @@
         },
         "sea": {
           "rank": 4,
-          "trend": 1,
+          "trend": 0,
           "score": 12.6
         }
       },
@@ -521,22 +521,22 @@
       "ranks": {
         "asia_total": {
           "rank": 11,
-          "trend": -5,
+          "trend": 0,
           "score": 15.8
         },
         "tw": {
           "rank": 31,
-          "trend": -13,
+          "trend": 0,
           "score": 2.6
         },
         "jp_kr": {
           "rank": 17,
-          "trend": -10,
+          "trend": 0,
           "score": 5.3
         },
         "sea": {
           "rank": 13,
-          "trend": -4,
+          "trend": 0,
           "score": 7.9
         }
       },
@@ -566,22 +566,22 @@
       "ranks": {
         "asia_total": {
           "rank": 12,
-          "trend": 11,
+          "trend": 0,
           "score": 14.8
         },
         "tw": {
           "rank": 36,
-          "trend": 4,
+          "trend": 0,
           "score": 2.3
         },
         "jp_kr": {
           "rank": 15,
-          "trend": 4,
+          "trend": 0,
           "score": 5.6
         },
         "sea": {
           "rank": 17,
-          "trend": 20,
+          "trend": 0,
           "score": 6.9
         }
       },
@@ -611,22 +611,22 @@
       "ranks": {
         "asia_total": {
           "rank": 13,
-          "trend": -5,
+          "trend": 0,
           "score": 13.9
         },
         "tw": {
           "rank": 34,
-          "trend": -11,
+          "trend": 0,
           "score": 2.3
         },
         "jp_kr": {
           "rank": 21,
-          "trend": -9,
+          "trend": 0,
           "score": 4.6
         },
         "sea": {
           "rank": 16,
-          "trend": -5,
+          "trend": 0,
           "score": 6.9
         }
       },
@@ -658,22 +658,22 @@
       "ranks": {
         "asia_total": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 13.9
         },
         "tw": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 3.5
         },
         "jp_kr": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 6.9
         },
         "sea": {
           "rank": 30,
-          "trend": "new",
+          "trend": 0,
           "score": 3.5
         }
       },
@@ -702,17 +702,17 @@
       "ranks": {
         "asia_total": {
           "rank": 15,
-          "trend": "new",
+          "trend": 0,
           "score": 12.5
         },
         "tw": {
           "rank": 13,
-          "trend": "new",
+          "trend": 0,
           "score": 4.5
         },
         "jp_kr": {
           "rank": 5,
-          "trend": "new",
+          "trend": 0,
           "score": 8.0
         },
         "sea": {
@@ -752,22 +752,22 @@
       "ranks": {
         "asia_total": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 12.3
         },
         "tw": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 3.1
         },
         "jp_kr": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 6.2
         },
         "sea": {
           "rank": 32,
-          "trend": "new",
+          "trend": 0,
           "score": 3.1
         }
       },
@@ -803,17 +803,17 @@
         },
         "tw": {
           "rank": 39,
-          "trend": -9,
+          "trend": 0,
           "score": 2.0
         },
         "jp_kr": {
           "rank": 23,
-          "trend": -3,
+          "trend": 0,
           "score": 4.0
         },
         "sea": {
           "rank": 21,
-          "trend": -6,
+          "trend": 0,
           "score": 5.9
         }
       },
@@ -844,12 +844,12 @@
       "ranks": {
         "asia_total": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 11.8
         },
         "tw": {
           "rank": 15,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         },
         "jp_kr": {
@@ -859,7 +859,7 @@
         },
         "sea": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 7.6
         }
       },
@@ -894,22 +894,22 @@
       "ranks": {
         "asia_total": {
           "rank": 19,
-          "trend": 2,
+          "trend": 0,
           "score": 11.5
         },
         "tw": {
           "rank": 44,
-          "trend": -11,
+          "trend": 0,
           "score": 1.6
         },
         "jp_kr": {
           "rank": 20,
-          "trend": 6,
+          "trend": 0,
           "score": 4.9
         },
         "sea": {
           "rank": 26,
-          "trend": -7,
+          "trend": 0,
           "score": 4.9
         }
       },
@@ -944,22 +944,22 @@
       "ranks": {
         "asia_total": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 10.8
         },
         "tw": {
           "rank": 29,
-          "trend": "new",
+          "trend": 0,
           "score": 2.7
         },
         "jp_kr": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "sea": {
           "rank": 38,
-          "trend": "new",
+          "trend": 0,
           "score": 2.7
         }
       },
@@ -988,7 +988,7 @@
       "ranks": {
         "asia_total": {
           "rank": 21,
-          "trend": 6,
+          "trend": 0,
           "score": 10.0
         },
         "tw": {
@@ -1032,7 +1032,7 @@
       "ranks": {
         "asia_total": {
           "rank": 22,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         },
         "tw": {
@@ -1042,7 +1042,7 @@
         },
         "jp_kr": {
           "rank": 2,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
@@ -1077,12 +1077,12 @@
       "ranks": {
         "asia_total": {
           "rank": 23,
-          "trend": "new",
+          "trend": 0,
           "score": 9.4
         },
         "tw": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 4.4
         },
         "jp_kr": {
@@ -1092,7 +1092,7 @@
         },
         "sea": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 5.0
         }
       },
@@ -1127,22 +1127,22 @@
       "ranks": {
         "asia_total": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 9.2
         },
         "tw": {
           "rank": 35,
-          "trend": "new",
+          "trend": 0,
           "score": 2.3
         },
         "jp_kr": {
           "rank": 22,
-          "trend": "new",
+          "trend": 0,
           "score": 4.6
         },
         "sea": {
           "rank": 40,
-          "trend": "new",
+          "trend": 0,
           "score": 2.3
         }
       },
@@ -1171,7 +1171,7 @@
       "ranks": {
         "asia_total": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         },
         "tw": {
@@ -1181,8 +1181,52 @@
         },
         "jp_kr": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/japan/tv"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-332713",
+      "tmdb_id": 332713,
+      "type": "tv",
+      "origin": "jp",
+      "title_zh": "非常律師南田南",
+      "title_orig": "南田南弁護士は天才肌",
+      "year": 2026,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 7.3,
+      "poster_url": "https://image.tmdb.org/t/p/w500/wLBuxgv5eiWNpaDx0iVl6RoRFUv.jpg",
+      "summary": "南田南擁有超凡記憶力和獨特觀點，身為具有自閉特質的新人律師，她在法庭內外都得面對各種挑戰。",
+      "ranks": {
+        "asia_total": {
+          "rank": 30,
+          "trend": "new",
+          "score": 7.0
+        },
+        "tw": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "jp_kr": {
+          "rank": 8,
+          "trend": "new",
+          "score": 7.0
         },
         "sea": {
           "rank": null,
@@ -1217,12 +1261,12 @@
       "ranks": {
         "asia_total": {
           "rank": 33,
-          "trend": 10,
+          "trend": 0,
           "score": 6.0
         },
         "tw": {
           "rank": 6,
-          "trend": 8,
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
@@ -1261,12 +1305,12 @@
       "ranks": {
         "asia_total": {
           "rank": 46,
-          "trend": 3,
+          "trend": 0,
           "score": 5.0
         },
         "tw": {
           "rank": 9,
-          "trend": 7,
+          "trend": 0,
           "score": 5.0
         },
         "jp_kr": {
@@ -1305,12 +1349,12 @@
       "ranks": {
         "asia_total": {
           "rank": 47,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "tw": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "jp_kr": {
@@ -1352,12 +1396,12 @@
       "ranks": {
         "asia_total": {
           "rank": 48,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "tw": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "jp_kr": {
@@ -1397,12 +1441,12 @@
       "ranks": {
         "asia_total": {
           "rank": 49,
-          "trend": "new",
+          "trend": 0,
           "score": 4.5
         },
         "tw": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 4.5
         },
         "jp_kr": {
@@ -1425,48 +1469,46 @@
       ]
     },
     {
-      "id": "tmdb-movie-1469471",
-      "tmdb_id": 1469471,
-      "type": "movie",
-      "origin": "west",
-      "title_zh": "Proxies",
-      "title_orig": "Proxies",
-      "year": 2025,
+      "id": "tmdb-tv-312661",
+      "tmdb_id": 312661,
+      "type": "tv",
+      "origin": "tw",
+      "title_zh": "急診室的奇蹟",
+      "title_orig": "急診室的奇蹟",
+      "year": 2026,
       "genres": [
-        "科幻",
-        "驚悚",
         "劇情"
       ],
-      "tmdb_rating": 0.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/xDvmfcTgwu8fnl7BtMDW9RwDLkT.jpg",
-      "summary": "Jen creates a machine to help with her goals, loosing a part of herself every time she uses it.",
+      "tmdb_rating": 7.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/aatKnanzNiI0qyRf1yuAyGQ4tKg.jpg",
+      "summary": "央大醫院急診醫學部副主任周承俊（霍建華 飾）醫師做出一個大膽決定 —— 錄取成績平平的醫學系畢業生林耿明（蔡凡熙 飾）。資質平庸的他與其他菁英同時加入急診室成為住院醫師，並肩搶救生命。在資深主治醫師何宇華（楊謹華 飾）的帶領下，急診團隊在面對接連不斷的醫療危機、艱難的倫理抉擇，以及院內錯綜複雜的權力角力中，逐漸建立起深厚的情感與信任。",
       "ranks": {
         "asia_total": {
-          "rank": 1,
-          "trend": 0,
-          "score": 38.0
+          "rank": 88,
+          "trend": "new",
+          "score": 1.0
         },
         "tw": {
-          "rank": 4,
-          "trend": 0,
-          "score": 8.0
+          "rank": 51,
+          "trend": "new",
+          "score": 1.0
         },
         "jp_kr": {
-          "rank": 15,
-          "trend": 9,
-          "score": 6.0
+          "rank": null,
+          "trend": null,
+          "score": 0.0
         },
         "sea": {
-          "rank": 1,
-          "trend": 0,
-          "score": 24.0
+          "rank": null,
+          "trend": null,
+          "score": 0.0
         }
       },
       "platforms": [
         {
           "name": "Netflix",
-          "rank_tw": 3,
-          "url": "https://www.netflix.com/tudum/top10/taiwan"
+          "rank_tw": 10,
+          "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
         }
       ]
     },
@@ -1489,23 +1531,23 @@
       "summary": "有一種東西，叫正義，正義需要高強功夫！兩個魯蛇高中生淵仔跟阿義遇上了身懷蓋世武功的流浪漢黃駿，他們不只要重建這個城市的正義，也要解開黃駿的身世之謎，還有「功夫」背後的顛覆性大祕密。",
       "ranks": {
         "asia_total": {
-          "rank": 2,
-          "trend": 3,
-          "score": 35.0
+          "rank": 1,
+          "trend": 1,
+          "score": 38.9
         },
         "tw": {
           "rank": 1,
-          "trend": 1,
-          "score": 10.0
+          "trend": 0,
+          "score": 13.8
         },
         "jp_kr": {
           "rank": 9,
-          "trend": 11,
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
           "rank": 2,
-          "trend": 1,
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -1513,6 +1555,57 @@
         {
           "name": "Netflix",
           "rank_tw": 1,
+          "url": "https://www.netflix.com/tudum/top10/taiwan"
+        },
+        {
+          "name": "Disney+",
+          "rank_tw": 1,
+          "url": "https://www.disneyplus.com/search?q=%E5%8A%9F%E5%A4%AB"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1469471",
+      "tmdb_id": 1469471,
+      "type": "movie",
+      "origin": "west",
+      "title_zh": "Proxies",
+      "title_orig": "Proxies",
+      "year": 2025,
+      "genres": [
+        "科幻",
+        "驚悚",
+        "劇情"
+      ],
+      "tmdb_rating": 0.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/xDvmfcTgwu8fnl7BtMDW9RwDLkT.jpg",
+      "summary": "Jen creates a machine to help with her goals, loosing a part of herself every time she uses it.",
+      "ranks": {
+        "asia_total": {
+          "rank": 2,
+          "trend": -1,
+          "score": 38.0
+        },
+        "tw": {
+          "rank": 4,
+          "trend": 0,
+          "score": 8.0
+        },
+        "jp_kr": {
+          "rank": 15,
+          "trend": 0,
+          "score": 6.0
+        },
+        "sea": {
+          "rank": 1,
+          "trend": 0,
+          "score": 24.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": 3,
           "url": "https://www.netflix.com/tudum/top10/taiwan"
         }
       ]
@@ -1534,22 +1627,22 @@
       "ranks": {
         "asia_total": {
           "rank": 3,
-          "trend": 3,
+          "trend": 0,
           "score": 34.0
         },
         "tw": {
           "rank": 5,
-          "trend": 3,
+          "trend": 0,
           "score": 6.0
         },
         "jp_kr": {
           "rank": 2,
-          "trend": 7,
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
           "rank": 3,
-          "trend": 1,
+          "trend": 0,
           "score": 18.0
         }
       },
@@ -1585,17 +1678,17 @@
         },
         "tw": {
           "rank": 2,
-          "trend": -1,
+          "trend": 0,
           "score": 9.8
         },
         "jp_kr": {
           "rank": 6,
-          "trend": 11,
+          "trend": 0,
           "score": 8.0
         },
         "sea": {
           "rank": 5,
-          "trend": 3,
+          "trend": 0,
           "score": 12.8
         }
       },
@@ -1630,22 +1723,22 @@
       "ranks": {
         "asia_total": {
           "rank": 5,
-          "trend": -3,
+          "trend": 0,
           "score": 19.8
         },
         "tw": {
-          "rank": 15,
-          "trend": -8,
+          "rank": 20,
+          "trend": -5,
           "score": 3.3
         },
         "jp_kr": {
           "rank": 11,
-          "trend": -8,
+          "trend": 0,
           "score": 6.6
         },
         "sea": {
           "rank": 7,
-          "trend": -5,
+          "trend": 0,
           "score": 9.9
         }
       },
@@ -1675,22 +1768,22 @@
       "ranks": {
         "asia_total": {
           "rank": 6,
-          "trend": -3,
+          "trend": 0,
           "score": 19.8
         },
         "tw": {
-          "rank": 16,
-          "trend": -7,
+          "rank": 21,
+          "trend": -5,
           "score": 3.3
         },
         "jp_kr": {
           "rank": 12,
-          "trend": -8,
+          "trend": 0,
           "score": 6.6
         },
         "sea": {
           "rank": 8,
-          "trend": -3,
+          "trend": 0,
           "score": 9.9
         }
       },
@@ -1725,18 +1818,18 @@
           "score": 17.8
         },
         "tw": {
-          "rank": 20,
-          "trend": -8,
+          "rank": 29,
+          "trend": -9,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 16,
-          "trend": -10,
+          "trend": 0,
           "score": 5.9
         },
         "sea": {
           "rank": 12,
-          "trend": -5,
+          "trend": 0,
           "score": 8.9
         }
       },
@@ -1772,18 +1865,18 @@
           "score": 16.2
         },
         "tw": {
-          "rank": 27,
-          "trend": -9,
+          "rank": 39,
+          "trend": -12,
           "score": 2.6
         },
         "jp_kr": {
           "rank": 17,
-          "trend": -10,
+          "trend": 0,
           "score": 5.6
         },
         "sea": {
           "rank": 15,
-          "trend": -5,
+          "trend": 0,
           "score": 7.9
         }
       },
@@ -1814,22 +1907,22 @@
       "ranks": {
         "asia_total": {
           "rank": 9,
-          "trend": 3,
-          "score": 15.5
+          "trend": 0,
+          "score": 15.8
         },
         "tw": {
-          "rank": 26,
-          "trend": -4,
+          "rank": 38,
+          "trend": -12,
           "score": 2.6
         },
         "jp_kr": {
-          "rank": 19,
-          "trend": -4,
-          "score": 5.0
+          "rank": 21,
+          "trend": -2,
+          "score": 5.3
         },
         "sea": {
           "rank": 14,
-          "trend": -1,
+          "trend": 0,
           "score": 7.9
         }
       },
@@ -1864,18 +1957,18 @@
           "score": 15.4
         },
         "tw": {
-          "rank": 12,
-          "trend": -7,
+          "rank": 14,
+          "trend": -2,
           "score": 3.8
         },
         "jp_kr": {
           "rank": 7,
-          "trend": -6,
+          "trend": 0,
           "score": 7.7
         },
         "sea": {
           "rank": 39,
-          "trend": -7,
+          "trend": 0,
           "score": 3.8
         }
       },
@@ -1910,18 +2003,18 @@
           "score": 14.9
         },
         "tw": {
-          "rank": 19,
-          "trend": -8,
+          "rank": 28,
+          "trend": -9,
           "score": 3.0
         },
         "jp_kr": {
-          "rank": 30,
-          "trend": -4,
+          "rank": 37,
+          "trend": -7,
           "score": 3.0
         },
         "sea": {
           "rank": 11,
-          "trend": -5,
+          "trend": 0,
           "score": 8.9
         }
       },
@@ -1930,50 +2023,6 @@
           "name": "Prime Video",
           "rank_tw": 2,
           "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=%E6%A5%B5%E9%99%90%E8%BF%94%E8%88%AA"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-movie-1280115",
-      "tmdb_id": 1280115,
-      "type": "movie",
-      "origin": "west",
-      "title_zh": "海豹小子",
-      "title_orig": "Way of the Warrior Kid",
-      "year": 2026,
-      "genres": [
-        "劇情"
-      ],
-      "tmdb_rating": 7.8,
-      "poster_url": "https://image.tmdb.org/t/p/w500/1FMeu8gevo8SCnIaoNcf48nJDWz.jpg",
-      "summary": "傑克是一名受傷的海軍海豹部隊士兵，他成了心靈導師，陪伴他害羞又面臨掙扎的外甥馬克成長。他運用軍事訓練原則，教導即將升上高中的馬克如何成為一名小戰士。",
-      "ranks": {
-        "asia_total": {
-          "rank": 12,
-          "trend": -3,
-          "score": 14.2
-        },
-        "tw": {
-          "rank": 33,
-          "trend": -16,
-          "score": 2.3
-        },
-        "jp_kr": {
-          "rank": 21,
-          "trend": -9,
-          "score": 5.0
-        },
-        "sea": {
-          "rank": 19,
-          "trend": -10,
-          "score": 6.9
-        }
-      },
-      "platforms": [
-        {
-          "name": "Apple TV+",
-          "rank_tw": 4,
-          "url": "https://tv.apple.com/tw/search?term=%E6%B5%B7%E8%B1%B9%E5%B0%8F%E5%AD%90"
         }
       ]
     },
@@ -1994,8 +2043,8 @@
       "summary": "托爾的家庭非常不幸，母親過世、父親負債累累又酗酒，叔叔則是愛好暴力的惡霸。托爾深信母親的死是父親和叔叔造成的，為了向他們復仇，他向當地的薩滿蒂安尋求協助。蒂安答應幫助托爾，但條件是他必須成為下一任的薩滿。托爾答應之後不久，父親跟叔叔相繼意外身亡。然而，托爾的決定也為他招來了一連串恐怖事件……",
       "ranks": {
         "asia_total": {
-          "rank": 13,
-          "trend": 12,
+          "rank": 12,
+          "trend": 1,
           "score": 14.0
         },
         "tw": {
@@ -2010,7 +2059,7 @@
         },
         "sea": {
           "rank": 4,
-          "trend": 7,
+          "trend": 0,
           "score": 14.0
         }
       },
@@ -2019,6 +2068,50 @@
           "name": "Netflix",
           "rank_tw": null,
           "url": "https://www.netflix.com/tudum/top10/singapore"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1280115",
+      "tmdb_id": 1280115,
+      "type": "movie",
+      "origin": "west",
+      "title_zh": "海豹小子",
+      "title_orig": "Way of the Warrior Kid",
+      "year": 2026,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 7.8,
+      "poster_url": "https://image.tmdb.org/t/p/w500/1FMeu8gevo8SCnIaoNcf48nJDWz.jpg",
+      "summary": "傑克是一名受傷的海軍海豹部隊士兵，他成了心靈導師，陪伴他害羞又面臨掙扎的外甥馬克成長。他運用軍事訓練原則，教導即將升上高中的馬克如何成為一名小戰士。",
+      "ranks": {
+        "asia_total": {
+          "rank": 13,
+          "trend": -1,
+          "score": 13.9
+        },
+        "tw": {
+          "rank": 45,
+          "trend": -12,
+          "score": 2.3
+        },
+        "jp_kr": {
+          "rank": 24,
+          "trend": -3,
+          "score": 4.6
+        },
+        "sea": {
+          "rank": 18,
+          "trend": 1,
+          "score": 6.9
+        }
+      },
+      "platforms": [
+        {
+          "name": "Apple TV+",
+          "rank_tw": 4,
+          "url": "https://tv.apple.com/tw/search?term=%E6%B5%B7%E8%B1%B9%E5%B0%8F%E5%AD%90"
         }
       ]
     },
@@ -2041,22 +2134,22 @@
       "ranks": {
         "asia_total": {
           "rank": 14,
-          "trend": -1,
+          "trend": 0,
           "score": 13.9
         },
         "tw": {
-          "rank": 14,
-          "trend": -8,
+          "rank": 17,
+          "trend": -3,
           "score": 3.5
         },
         "jp_kr": {
           "rank": 10,
-          "trend": -8,
+          "trend": 0,
           "score": 6.9
         },
         "sea": {
           "rank": 40,
-          "trend": -4,
+          "trend": 0,
           "score": 3.5
         }
       },
@@ -2088,22 +2181,22 @@
       "ranks": {
         "asia_total": {
           "rank": 15,
-          "trend": -1,
+          "trend": 0,
           "score": 12.3
         },
         "tw": {
-          "rank": 18,
-          "trend": -8,
+          "rank": 23,
+          "trend": -5,
           "score": 3.1
         },
         "jp_kr": {
           "rank": 13,
-          "trend": -8,
+          "trend": 0,
           "score": 6.2
         },
         "sea": {
-          "rank": 43,
-          "trend": -3,
+          "rank": 44,
+          "trend": -1,
           "score": 3.1
         }
       },
@@ -2134,7 +2227,7 @@
       "ranks": {
         "asia_total": {
           "rank": 16,
-          "trend": 14,
+          "trend": 0,
           "score": 12.0
         },
         "tw": {
@@ -2149,7 +2242,7 @@
         },
         "sea": {
           "rank": 48,
-          "trend": 18,
+          "trend": 0,
           "score": 3.0
         }
       },
@@ -2180,22 +2273,22 @@
       "ranks": {
         "asia_total": {
           "rank": 17,
-          "trend": -2,
+          "trend": 0,
           "score": 11.9
         },
         "tw": {
-          "rank": 39,
-          "trend": -7,
+          "rank": 52,
+          "trend": -13,
           "score": 2.0
         },
         "jp_kr": {
-          "rank": 24,
-          "trend": -6,
+          "rank": 28,
+          "trend": -4,
           "score": 4.0
         },
         "sea": {
           "rank": 23,
-          "trend": -7,
+          "trend": 0,
           "score": 5.9
         }
       },
@@ -2204,6 +2297,56 @@
           "name": "Apple TV+",
           "rank_tw": 5,
           "url": "https://tv.apple.com/tw/search?term=Matchbox+%E9%9B%BB%E5%BD%B1"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1591961",
+      "tmdb_id": 1591961,
+      "type": "movie",
+      "origin": "jp",
+      "title_zh": "瘋了！我女友是女性主義者",
+      "title_orig": "僕の狂ったフェミ彼女",
+      "year": 2026,
+      "genres": [
+        "愛情",
+        "喜劇"
+      ],
+      "tmdb_rating": 6.4,
+      "poster_url": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+      "summary": "這部浪漫喜劇片改編自暢銷韓國小說，講述一名男子深愛的前女友成了毫不妥協的女性主義者，兩人就愛情與權利議題爆發正面衝突。",
+      "ranks": {
+        "asia_total": {
+          "rank": 18,
+          "trend": "new",
+          "score": 11.7
+        },
+        "tw": {
+          "rank": 36,
+          "trend": "new",
+          "score": 2.7
+        },
+        "jp_kr": {
+          "rank": 4,
+          "trend": "new",
+          "score": 9.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 4,
+          "url": "https://www.disneyplus.com/search?q=%E7%98%8B%E4%BA%86%EF%BC%81%E6%88%91%E5%A5%B3%E5%8F%8B%E6%98%AF%E5%A5%B3%E6%80%A7%E4%B8%BB%E7%BE%A9%E8%80%85"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/japan"
         }
       ]
     },
@@ -2224,23 +2367,23 @@
       "summary": "在自己的童年老家撫養女兒的年輕母親潔瑪，意外發現自己能夠進入「陰深處」，這個位於《陰兒房》宇宙核心、充滿迷失靈魂的煉獄空間。當邪惡力量開始接近她時，潔瑪逐漸察覺自己擁有一項足以改變一切的能力，她不僅能進入陰深處，甚至能將其中的存在帶回現實世界。一旦惡靈察覺這股力量，人類世界也將淪為牠們的遊樂場。",
       "ranks": {
         "asia_total": {
-          "rank": 18,
-          "trend": "new",
+          "rank": 19,
+          "trend": -1,
           "score": 11.4
         },
         "tw": {
-          "rank": 29,
-          "trend": "new",
+          "rank": 41,
+          "trend": -12,
           "score": 2.5
         },
         "jp_kr": {
-          "rank": 31,
-          "trend": "new",
+          "rank": 38,
+          "trend": -7,
           "score": 3.0
         },
         "sea": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 5.8
         }
       },
@@ -2277,23 +2420,23 @@
       "summary": "警官哈茱蒂和胡尼克這次搭檔追蹤一隻神祕爬蟲類的蜿蜒蹤跡。牠的到來，把這座以哺乳類為主的大城市搞得天翻地覆。為了破案，茱蒂與尼克必須到城市裡意想不到的新地點進行臥底，辦案過程處處碰壁，案件影響層面更是盤根錯節，背後是否有更深藏不露的藏鏡人在操控一切？兩人的搭檔關係也面臨前所未有的考驗……",
       "ranks": {
         "asia_total": {
-          "rank": 19,
+          "rank": 20,
           "trend": -1,
           "score": 10.8
         },
         "tw": {
-          "rank": 25,
-          "trend": -2,
+          "rank": 35,
+          "trend": -10,
           "score": 2.7
         },
         "jp_kr": {
-          "rank": 18,
+          "rank": 20,
           "trend": -2,
           "score": 5.4
         },
         "sea": {
           "rank": 53,
-          "trend": -2,
+          "trend": 0,
           "score": 2.7
         }
       },
@@ -2322,8 +2465,8 @@
       "summary": "冷冽白光籠罩陳列整齊的商品，店員在上班前齊聲精神喊話，如同冷藏櫃裡的真空包雞肉，依照口味一字排開，卻毫無生氣。不管是熱情的餐館老闆還是找麻煩的奧客，副店長酒井永遠板著一張臉漠然應對；反正只要遵循店內的規矩，飯碗就能穩穩地捧著。然而，隨著新員工加入，店內開始怪事頻傳，單調乏味的世界逐漸瓦解，讓酒井不禁開始動搖。這是他想要的生活嗎？",
       "ranks": {
         "asia_total": {
-          "rank": 20,
-          "trend": "new",
+          "rank": 21,
+          "trend": -1,
           "score": 10.0
         },
         "tw": {
@@ -2333,7 +2476,7 @@
         },
         "jp_kr": {
           "rank": 1,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
@@ -2368,8 +2511,8 @@
       "summary": "A devoted father’s dream of providing a better life for his family turns into a living nightmare when their newly purchased suburban home becomes the target of escalating supernatural terror and dark neighborhood secrets.",
       "ranks": {
         "asia_total": {
-          "rank": 21,
-          "trend": "new",
+          "rank": 22,
+          "trend": -1,
           "score": 10.0
         },
         "tw": {
@@ -2384,7 +2527,7 @@
         },
         "sea": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         }
       },
@@ -2413,8 +2556,8 @@
       "summary": "In the aftermath of a global pandemic, two grieving souls find solace in one another and attempt to recover what was once lost.",
       "ranks": {
         "asia_total": {
-          "rank": 22,
-          "trend": "new",
+          "rank": 23,
+          "trend": -1,
           "score": 10.0
         },
         "tw": {
@@ -2424,7 +2567,7 @@
         },
         "jp_kr": {
           "rank": 3,
-          "trend": "new",
+          "trend": 0,
           "score": 10.0
         },
         "sea": {
@@ -2459,23 +2602,23 @@
       "summary": "瓊安（伊莉莎白歐森飾演）與賴瑞（麥爾斯泰勒飾演）結縭60年，過著平凡卻充滿默契的婚姻生活。不過一場突如其來的意外，讓賴瑞離開人世，醒來卻發現自己重回年輕時的模樣，置身在一個名叫「靈魂轉運站」的奇幻世界——在這裡，每個靈魂都必須在七天之內，選擇自己將在哪個「永恆」中繼續存在。正當賴瑞猶豫之際，罹癌多年的瓊安也走到了生命盡頭。當她步入轉運站，與年輕樣貌的賴瑞重逢，原以為是命運賜予的奇蹟，卻在下一刻，瓊安見到自己在韓戰中陣亡的第一任丈夫路克（卡倫透納飾演），而路克離世後，便在轉運站癡情苦等瓊安67年，只為與她再續前緣。在這個連結無數靈魂的永恆轉運站裡，瓊安必須面對人生中最艱難的選擇：是與陪她走過一生、歷盡風雨的伴侶再續溫柔歲月？還是重回那段被時間凍結的初戀，重新擁抱年少時那份純粹的悸動？她必須做出選擇，決定自己的永恆。",
       "ranks": {
         "asia_total": {
-          "rank": 23,
-          "trend": -6,
+          "rank": 24,
+          "trend": -1,
           "score": 9.9
         },
         "tw": {
-          "rank": 51,
-          "trend": -9,
+          "rank": 66,
+          "trend": -15,
           "score": 1.6
         },
         "jp_kr": {
-          "rank": 28,
-          "trend": -6,
+          "rank": 35,
+          "trend": -7,
           "score": 3.3
         },
         "sea": {
-          "rank": 30,
-          "trend": -8,
+          "rank": 31,
+          "trend": -1,
           "score": 4.9
         }
       },
@@ -2505,23 +2648,23 @@
       "summary": "從人類歸化納美族並當上首領的傑克蘇里、妻子納美戰士奈蒂莉及蘇里的家人，一同在經歷奮戰與傷痛後，依然必須展開全新冒險，也將面臨新反派的威脅。",
       "ranks": {
         "asia_total": {
-          "rank": 24,
-          "trend": -8,
+          "rank": 25,
+          "trend": -1,
           "score": 9.2
         },
         "tw": {
-          "rank": 34,
-          "trend": -18,
+          "rank": 46,
+          "trend": -12,
           "score": 2.3
         },
         "jp_kr": {
-          "rank": 23,
-          "trend": -12,
+          "rank": 25,
+          "trend": -2,
           "score": 4.6
         },
         "sea": {
-          "rank": 56,
-          "trend": -8,
+          "rank": 57,
+          "trend": -1,
           "score": 2.3
         }
       },
@@ -2534,31 +2677,280 @@
       ]
     },
     {
-      "id": "tmdb-movie-1083381",
-      "tmdb_id": 1083381,
+      "id": "tmdb-movie-1575337",
+      "tmdb_id": 1575337,
       "type": "movie",
-      "origin": "west",
-      "title_zh": "後室",
-      "title_orig": "Backrooms",
+      "origin": "jp",
+      "title_zh": "超時空輝耀姬！",
+      "title_orig": "超かぐや姫！",
       "year": 2026,
       "genres": [
-        "恐怖",
-        "懸疑",
-        "科幻"
+        "動畫",
+        "奇幻",
+        "音樂"
       ],
-      "tmdb_rating": 7.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/pDKcLjN9lZQpMkBshCxVwo8mKin.jpg",
-      "summary": "一個深夜，一間家具展示行內，電視忽然閃過詭異畫面。緊接著，地下室燈光開始閃爍，牆面無預警出現一扇詭異的門，門的背後，竟是一個從未存在過的空間。陰暗黃光壟罩、空氣潮濕封閉，錯綜複雜的格局不斷延伸。這裡沒有出口，也沒有盡頭，彷彿墜入一座無限擴張的異度迷宮……",
+      "tmdb_rating": 8.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/5D6I6VSRtu9WcuBWVwCRuRk9tKP.jpg",
+      "summary": "彩葉遇見了逃離月球的輝耀姬，無憂無慮的輝耀姬搬進她家，還說服她一起在虛擬世界登台表演，讓彩葉的生活徹底脫離了常軌。",
       "ranks": {
         "asia_total": {
-          "rank": 25,
-          "trend": -6,
-          "score": 9.2
+          "rank": 27,
+          "trend": "new",
+          "score": 9.0
         },
         "tw": {
-          "rank": 35,
-          "trend": -11,
-          "score": 2.3
+          "rank": 16,
+          "trend": "new",
+          "score": 3.5
+        },
+        "jp_kr": {
+          "rank": 18,
+          "trend": "new",
+          "score": 5.5
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 2,
+          "url": "https://www.disneyplus.com/search?q=%E8%B6%85%E6%99%82%E7%A9%BA%E8%BC%9D%E8%80%80%E5%A7%AC%EF%BC%81"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/search?q=%E8%B6%85%E6%99%82%E7%A9%BA%E8%BC%9D%E8%80%80%E5%A7%AC%EF%BC%81"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1307247",
+      "tmdb_id": 1307247,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "特務搞飛機2",
+      "title_orig": "오케이 마담 2",
+      "year": 2026,
+      "genres": [
+        "動作",
+        "喜劇"
+      ],
+      "tmdb_rating": 5.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/5DVu86dq8afvR0Wp4eXsRsxgGa6.jpg",
+      "summary": "麻花捲店倒閉危機、丈夫失業、女兒正值叛逆期……生活已經夠混亂了，沒想到連豪華遊輪之旅都不得安寧！當昔日王牌特務重出江湖，這趟假期，將變成最失控的爆笑救援行動！",
+      "ranks": {
+        "asia_total": {
+          "rank": 30,
+          "trend": "new",
+          "score": 9.0
+        },
+        "tw": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "jp_kr": {
+          "rank": 5,
+          "trend": "new",
+          "score": 9.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/south-korea"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1295026",
+      "tmdb_id": 1295026,
+      "type": "movie",
+      "origin": "jp",
+      "title_zh": "一百公尺。",
+      "title_orig": "ひゃくえむ。",
+      "year": 2025,
+      "genres": [
+        "動畫",
+        "劇情"
+      ],
+      "tmdb_rating": 7.8,
+      "poster_url": "https://image.tmdb.org/t/p/w500/hjvbNe91WLYYnkNihPxtcZnJtQY.jpg",
+      "summary": "天生跑得快的富樫，遇上為了逃避現實痛苦而拚命奔跑的轉學生小宮。透過100公尺短跑，他們不只成為競爭對手，更建立了深厚的羈絆。數年後，天才跑者富樫因必須持續勝利而感到迷惘與恐懼，而如今已是頂尖跑者的小宮再度出現在他面前……",
+      "ranks": {
+        "asia_total": {
+          "rank": 37,
+          "trend": "new",
+          "score": 7.5
+        },
+        "tw": {
+          "rank": 25,
+          "trend": "new",
+          "score": 3.1
+        },
+        "jp_kr": {
+          "rank": 26,
+          "trend": "new",
+          "score": 4.4
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 3,
+          "url": "https://www.disneyplus.com/search?q=%E4%B8%80%E7%99%BE%E5%85%AC%E5%B0%BA%E3%80%82"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/search?q=%E4%B8%80%E7%99%BE%E5%85%AC%E5%B0%BA%E3%80%82"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-982843",
+      "tmdb_id": 982843,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "巨洪",
+      "title_orig": "대홍수",
+      "year": 2025,
+      "genres": [
+        "科幻",
+        "冒險",
+        "劇情"
+      ],
+      "tmdb_rating": 6.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/quJochJMJ4BExV9d9Y2hHoxsl6Z.jpg",
+      "summary": "這一天也許就是地球末日，在洪水湧入的公寓裡，這人的生死掙扎眼看就是人類存亡的最後希望。",
+      "ranks": {
+        "asia_total": {
+          "rank": 39,
+          "trend": "new",
+          "score": 7.3
+        },
+        "tw": {
+          "rank": 19,
+          "trend": "new",
+          "score": 3.5
+        },
+        "jp_kr": {
+          "rank": 31,
+          "trend": "new",
+          "score": 3.9
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 2,
+          "url": "https://www.disneyplus.com/search?q=%E5%B7%A8%E6%B4%AA"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/search?q=%E5%B7%A8%E6%B4%AA"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-639988",
+      "tmdb_id": 639988,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "徵人啟弒",
+      "title_orig": "어쩔수가없다",
+      "year": 2025,
+      "genres": [
+        "喜劇",
+        "犯罪",
+        "驚悚"
+      ],
+      "tmdb_rating": 7.5,
+      "poster_url": "https://image.tmdb.org/t/p/w500/3wb1VmmTjq47HS7oD0exgYjAHnv.jpg",
+      "summary": "擁有25年造紙經驗的資深技師萬洙（李炳憲 飾），一直以來對自己的人生感到十分滿意，甚至能發自內心地說：「我已經擁有一切了。」他與妻子美莉（孫藝真 飾）、兩個孩子和兩隻狗過著平凡幸福的日子。然而某天，公司卻突然通知他被解雇。 「很抱歉，我們別無選擇。」",
+      "ranks": {
+        "asia_total": {
+          "rank": 40,
+          "trend": "new",
+          "score": 7.2
+        },
+        "tw": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "jp_kr": {
+          "rank": 27,
+          "trend": "new",
+          "score": 4.4
+        },
+        "sea": {
+          "rank": 51,
+          "trend": "new",
+          "score": 2.8
+        }
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/search?q=%E5%BE%B5%E4%BA%BA%E5%95%9F%E5%BC%92"
+        },
+        {
+          "name": "Viu",
+          "rank_tw": null,
+          "url": "https://www.viu.com/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1363974",
+      "tmdb_id": 1363974,
+      "type": "movie",
+      "origin": "jp",
+      "title_zh": "關於我轉生變成史萊姆這檔事 劇場版 蒼海之淚篇",
+      "title_orig": "劇場版 転生したらスライムだった件 蒼海の涙編",
+      "year": 2026,
+      "genres": [
+        "動畫",
+        "奇幻",
+        "冒險",
+        "喜劇"
+      ],
+      "tmdb_rating": 8.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/wfbQb2XmEwyqLi3htVyXAxFM2rN.jpg",
+      "summary": "【海淵國】是位於海底，奉水龍為守護神並加以崇拜的國家。那片土地，是過去與其他種族一同在地上生活的人們，為了追求和平之地而漂泊於世界，最終在追求安寧的盡頭，水龍賜給他們的、一個沒有紛爭的王國。然而，這樣的和平並未永遠持續下去—— 。長年為沉眠已久的水龍獻上祈禱的巫女尤菈，在得知有人意圖喚醒水龍，藉此攻打地上後，她帶著一族相傳的「笛子」，前往地上尋求救兵。尤菈來到了【魔導王朝薩里昂】的天帝艾爾梅西亞所統治的渡假島。出現在那裡的是剛結束【魔國聯邦】開國祭，正享受著短暫假期時光的利姆路一行人。利姆路等人接受了艾爾梅西亞的委託，為了拯救尤菈，動身前往【海淵國】。然而陰謀的漩渦早已在海底下悄悄形成…",
+      "ranks": {
+        "asia_total": {
+          "rank": 41,
+          "trend": "new",
+          "score": 7.0
+        },
+        "tw": {
+          "rank": 9,
+          "trend": "new",
+          "score": 4.5
         },
         "jp_kr": {
           "rank": null,
@@ -2566,16 +2958,26 @@
           "score": 0.0
         },
         "sea": {
-          "rank": 20,
-          "trend": -6,
-          "score": 6.9
+          "rank": 54,
+          "trend": "new",
+          "score": 2.5
         }
       },
       "platforms": [
         {
-          "name": "Prime Video",
-          "rank_tw": 4,
-          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=%E5%BE%8C%E5%AE%A4"
+          "name": "LINE TV",
+          "rank_tw": 3,
+          "url": "https://www.linetv.tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
+        },
+        {
+          "name": "Disney+",
+          "rank_tw": 5,
+          "url": "https://www.disneyplus.com/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
+        },
+        {
+          "name": "CatchPlay+",
+          "rank_tw": null,
+          "url": "https://www.catchplay.com/tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
         }
       ]
     },
@@ -2595,13 +2997,13 @@
       "summary": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "ranks": {
         "asia_total": {
-          "rank": 38,
-          "trend": 18,
+          "rank": 42,
+          "trend": -4,
           "score": 7.0
         },
         "tw": {
           "rank": 6,
-          "trend": 7,
+          "trend": 0,
           "score": 5.0
         },
         "jp_kr": {
@@ -2610,8 +3012,8 @@
           "score": 0.0
         },
         "sea": {
-          "rank": 62,
-          "trend": 12,
+          "rank": 61,
+          "trend": 1,
           "score": 2.0
         }
       },
@@ -2620,6 +3022,102 @@
           "name": "Netflix",
           "rank_tw": 6,
           "url": "https://www.netflix.com/tudum/top10/taiwan"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1461254",
+      "tmdb_id": 1461254,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "殺木池：鬼水禁地",
+      "title_orig": "살목지",
+      "year": 2026,
+      "genres": [
+        "恐怖",
+        "驚悚"
+      ],
+      "tmdb_rating": 6.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/bSji4VeHFGPXDToVZXSbWWCibRb.jpg",
+      "summary": "在有著許多詭異傳聞的水庫殺木池的街景圖中，竟被捕捉到前所未見的不明物體。製作人秀仁和拍攝團隊一同前往殺木池。接二連三地發生不可思議的怪事，讓拍攝團隊陷入極大的混亂中。在這恐怖的情況下，基泰陪在秀仁身邊，卻一起身陷更深遠之處。那是個絕對無法活著離開的地方……",
+      "ranks": {
+        "asia_total": {
+          "rank": 46,
+          "trend": "new",
+          "score": 6.9
+        },
+        "tw": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": 20,
+          "trend": "new",
+          "score": 6.9
+        }
+      },
+      "platforms": [
+        {
+          "name": "Viu",
+          "rank_tw": null,
+          "url": "https://www.viu.com/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1355666",
+      "tmdb_id": 1355666,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "捲捲初戀",
+      "title_orig": "고백의 역사",
+      "year": 2025,
+      "genres": [
+        "愛情",
+        "劇情",
+        "喜劇"
+      ],
+      "tmdb_rating": 8.2,
+      "poster_url": "https://image.tmdb.org/t/p/w500/bDu2BIY5iHIV8riWSvhKa4ZdshY.jpg",
+      "summary": "戀愛腦少女決定把捲髮燙直，好讓校草喜歡上她，但新轉學生的到來卻改變了一切。",
+      "ranks": {
+        "asia_total": {
+          "rank": 49,
+          "trend": "new",
+          "score": 6.4
+        },
+        "tw": {
+          "rank": 24,
+          "trend": "new",
+          "score": 3.1
+        },
+        "jp_kr": {
+          "rank": 34,
+          "trend": "new",
+          "score": 3.3
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 3,
+          "url": "https://www.disneyplus.com/search?q=%E6%8D%B2%E6%8D%B2%E5%88%9D%E6%88%80"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/search?q=%E6%8D%B2%E6%8D%B2%E5%88%9D%E6%88%80"
         }
       ]
     },
@@ -2639,13 +3137,13 @@
       "summary": "在超大型颱風接連肆虐、國家陷入混亂的非常時期，內閣總理大臣長內洋次郎（石丸幹二飾演）竟在防災對策會議中遲到十分鐘。緊接著，對這段「空白的十分鐘」提出嚴厲控訴的暴徒森下弘道（佐佐木藏之介飾演）現身，引發震驚全日本的總理襲擊事件。為了迅速平息這場恐怖攻擊，警視廳緊急召集以真壁有希子（天海祐希飾演）等人共組的「緊急事件應對偵訊小組」展開偵訊。然而，森下對犯案動機絕口不提，甚至屢次提出「把總理大臣帶來偵訊室」的無理要求。就在偵訊陷入僵局之際，長內總理身上也逐漸浮現令人不安的疑點。為了揭開真相，真壁與小組成員們義無反顧，決定親自對總理展開偵訊，迎向這場前所未有的最終決戰…。",
       "ranks": {
         "asia_total": {
-          "rank": 57,
-          "trend": 21,
+          "rank": 66,
+          "trend": -9,
           "score": 4.8
         },
         "tw": {
           "rank": 7,
-          "trend": 19,
+          "trend": 0,
           "score": 4.8
         },
         "jp_kr": {
@@ -2668,6 +3166,55 @@
       ]
     },
     {
+      "id": "tmdb-movie-1483525",
+      "tmdb_id": 1483525,
+      "type": "movie",
+      "origin": "kr",
+      "title_zh": "假如愛有如果",
+      "title_orig": "가능한 사랑",
+      "year": 2026,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 7.3,
+      "poster_url": "https://image.tmdb.org/t/p/w500/7o6hwgUhpWjm1UqLu5IKuXXfxvP.jpg",
+      "summary": "罷工敗陣，浩錫失業後一蹶不振，全家生計由妻子美玉苦撐。紀錄片導演藝智被浩錫的悲傷吸引，欲助社會底層的失聲者發聲。她心懷善意，與高富帥丈夫尚佑走向階級彼岸，邀請共度夏日假期。兩段貧富懸殊、本無交集的婚姻，由鏡頭搭橋，隔岸靠近。然而往來越深，差異越明，當四人目光交錯，關懷與嚮往染上欲念，親近也失了分寸⋯⋯。",
+      "ranks": {
+        "asia_total": {
+          "rank": 67,
+          "trend": "new",
+          "score": 4.8
+        },
+        "tw": {
+          "rank": 13,
+          "trend": "new",
+          "score": 3.8
+        },
+        "jp_kr": {
+          "rank": 60,
+          "trend": "new",
+          "score": 1.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 1,
+          "url": "https://www.disneyplus.com/search?q=%E5%81%87%E5%A6%82%E6%84%9B%E6%9C%89%E5%A6%82%E6%9E%9C"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/south-korea"
+        }
+      ]
+    },
+    {
       "id": "tmdb-movie-610249",
       "tmdb_id": 610249,
       "type": "movie",
@@ -2685,13 +3232,13 @@
       "summary": "民秀跟女友求婚，竟爆出原來女友對狗狗的唾液過敏！民秀不得已只好幫愛犬魯尼尋找一個完美保姆！他找來想開咖啡廳卻落空，人生也同樣面臨危機的表哥真國協助，一起為魯尼尋找合適的新保姆。於是，兩個男人一隻狗，踏上從首爾到濟州的「狗保姆面試」之旅，也讓他們開始思考「家庭」究竟該是什麼模樣…。",
       "ranks": {
         "asia_total": {
-          "rank": 58,
-          "trend": "new",
+          "rank": 68,
+          "trend": -10,
           "score": 4.8
         },
         "tw": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "jp_kr": {
@@ -2730,13 +3277,13 @@
       "summary": "臺北某夜，白玫和丈夫道別後，漫步西區街頭，無意間遇到了多年失聯的傑克。陌生卻熟悉的交談間，曖昧又帶點疏離。等到阿信的出現，這過去三名曾經為了演員夢形影不離，且在這城市一起打拼的年輕人，重新聚在一起了。然而，這六年來的失聯，是因為他們的友誼不堪一擊，還是繽紛閃爍的城市足以沖刷一切？他們該如何在這一夜重逢，搭夥意外加入的毛毛，瞭解未曾道出的秘密，以及留在這裡或離開這裡的理由？",
       "ranks": {
         "asia_total": {
-          "rank": 63,
-          "trend": "new",
+          "rank": 70,
+          "trend": -7,
           "score": 4.2
         },
         "tw": {
-          "rank": 9,
-          "trend": "new",
+          "rank": 10,
+          "trend": -1,
           "score": 4.2
         },
         "jp_kr": {
@@ -2774,13 +3321,13 @@
       "summary": "在二戰結束前夕，青年原田宇池被蘇聯軍作為俘虜逮捕，被迫在哈薩克的礦山中進行苦勞。因為其日人身分，不斷受到蘇聯軍人和其他戰俘的欺壓，即便在戰後仍不得取回自由，於是他的大半生都在哈薩克的集中營裡度過。",
       "ranks": {
         "asia_total": {
-          "rank": 67,
-          "trend": "new",
+          "rank": 74,
+          "trend": -7,
           "score": 4.0
         },
         "tw": {
-          "rank": 10,
-          "trend": "new",
+          "rank": 11,
+          "trend": -1,
           "score": 4.0
         },
         "jp_kr": {
@@ -2820,13 +3367,13 @@
       "summary": "影片改編自馬伯庸同名小說，唐天寶年間，人到中年的李善德（大鵬 飾）罵罵咧咧幹了很多活，摳摳搜搜花了不少錢，到頭來卻還是個無名小吏。然而這一切隨著一次召見似乎有了轉機，某天有人安排給他一個“荔枝使”的肥差，只要辦成，那就是榮華富貴人生逆襲，但要是辦不成……",
       "ranks": {
         "asia_total": {
-          "rank": 68,
-          "trend": "new",
+          "rank": 75,
+          "trend": -7,
           "score": 4.0
         },
         "tw": {
-          "rank": 11,
-          "trend": "new",
+          "rank": 12,
+          "trend": -1,
           "score": 4.0
         },
         "jp_kr": {
@@ -2866,13 +3413,13 @@
       "summary": "人類家庭意外闖入老鼠盤據的鄉間老屋，兩方為了爭奪房屋主導權，在聖誕佳節爆發全面大戰！這場人鼠對決將溫馨假期演變成最瘋狂的生存戰場！聖誕鐘聲響起，究竟誰能贏得最終勝利，成為這間房子的真正主人？",
       "ranks": {
         "asia_total": {
-          "rank": 74,
-          "trend": "new",
+          "rank": 82,
+          "trend": -8,
           "score": 3.6
         },
         "tw": {
-          "rank": 13,
-          "trend": "new",
+          "rank": 15,
+          "trend": -2,
           "score": 3.6
         },
         "jp_kr": {
@@ -2895,6 +3442,95 @@
       ]
     },
     {
+      "id": "tmdb-movie-1481955",
+      "tmdb_id": 1481955,
+      "type": "movie",
+      "origin": "tw",
+      "title_zh": "陽光女子合唱團",
+      "title_orig": "陽光女子合唱團",
+      "year": 2025,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 6.7,
+      "poster_url": "https://image.tmdb.org/t/p/w500/ryCanTADyAo7bqRr1aca2ThuTeE.jpg",
+      "summary": "生日快樂歌聲響起，女嬰呱呱墜地，四名女子在監獄慶祝新生兒降臨。惠貞、阿珮、阿蘭和玉英奶奶各自背負不堪過去，有緣相逢成為獄友同舟共濟，互相扶持比家人還要親密。新來的宥芯異常叛逆，與人衝突不斷難以親近，卻也在爭吵中建立起友誼。女嬰被診斷出眼疾，必須送養方能就醫，音痴的惠貞決定送女兒最後一份回憶，陽光女子合唱團就地成立。面對教官親友的存疑，還有外人的成見和瞧不起，她們該如何穿越重重非議，唱出自己的動人生命？",
+      "ranks": {
+        "asia_total": {
+          "rank": 83,
+          "trend": "new",
+          "score": 3.5
+        },
+        "tw": {
+          "rank": 18,
+          "trend": "new",
+          "score": 3.5
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 2,
+          "url": "https://www.disneyplus.com/search?q=%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1526650",
+      "tmdb_id": 1526650,
+      "type": "movie",
+      "origin": "tw",
+      "title_zh": "泥娃娃",
+      "title_orig": "泥娃娃",
+      "year": 2025,
+      "genres": [
+        "恐怖",
+        "驚悚"
+      ],
+      "tmdb_rating": 7.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/3epkiHj6FacptxIfRiDZFQXUyL7.jpg",
+      "summary": "在遊戲公司工作的旭川（楊祐寧 飾），為開發一項新的恐怖VR遊戲，意外將一尊來自凶宅現場的殘破泥娃娃帶回家，沒想到懷有身孕、身為文物修護師的妻子慕華（蔡思韵 飾）對其產生異常執念，不斷進行修復。隨著家中怪事頻傳，慕華狀態也越來越虛弱，旭川無計可施，輾轉求助通靈驅魔人阿生（張軒睿 飾），而泥娃娃背後深埋的駭人祕密，也隨之浮出水面⋯⋯",
+      "ranks": {
+        "asia_total": {
+          "rank": 90,
+          "trend": "new",
+          "score": 3.1
+        },
+        "tw": {
+          "rank": 26,
+          "trend": "new",
+          "score": 3.1
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 3,
+          "url": "https://www.disneyplus.com/search?q=%E6%B3%A5%E5%A8%83%E5%A8%83"
+        }
+      ]
+    },
+    {
       "id": "tmdb-movie-1124620",
       "tmdb_id": 1124620,
       "type": "movie",
@@ -2911,12 +3547,12 @@
       "summary": "雙胞胎兄弟哈爾和比爾（席歐詹姆斯分飾），找到一隻父親的舊玩具猴子，但兩人隨後發現，這隻猴子似乎伴隨著邪惡詛咒，每當發條轉動，身邊就會發生一連串駭人死亡事故，讓心愛的人一個個死去…。為了擺脫這場噩夢，兄弟兩人決定將它丟棄，並各自過上新的生活。沒想到多年過去，不明連環死亡事故再度發生，讓哈爾不得不與比爾再度聯手，試圖找到徹底摧毀這隻猴子的方法…。",
       "ranks": {
         "asia_total": {
-          "rank": 87,
-          "trend": -17,
+          "rank": 98,
+          "trend": -11,
           "score": 2.8
         },
         "tw": {
-          "rank": 24,
+          "rank": 33,
           "trend": -9,
           "score": 2.8
         },
@@ -2940,6 +3576,140 @@
       ]
     },
     {
+      "id": "tmdb-movie-1200539",
+      "tmdb_id": 1200539,
+      "type": "movie",
+      "origin": "tw",
+      "title_zh": "山忌黃衣小飛俠",
+      "title_orig": "山忌黃衣小飛俠",
+      "year": 2025,
+      "genres": [
+        "恐怖",
+        "奇幻",
+        "驚悚"
+      ],
+      "tmdb_rating": 6.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/1ILiXD3PhDYonJR67rwGvdw6JaE.jpg",
+      "summary": "嘉銘（劉以豪 飾）、玉欣（袁澧林 飾）和安偉（曹佑寧 飾）是大學登山社的好友。某次登山途中，他們意外迷失方向，儘管沿路綁上白布條作記號，卻不斷繞回原處，彷彿陷入無盡迴圈。荒亂之際，濃霧中隱約出現一個身穿黃色雨衣的身影，讓三人燃起希望。沒想到，詭異現象卻接連發生，真正的噩夢才剛剛開始……。",
+      "ranks": {
+        "asia_total": {
+          "rank": 100,
+          "trend": "new",
+          "score": 2.7
+        },
+        "tw": {
+          "rank": 37,
+          "trend": "new",
+          "score": 2.7
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 4,
+          "url": "https://www.disneyplus.com/search?q=%E5%B1%B1%E5%BF%8C%E9%BB%83%E8%A1%A3%E5%B0%8F%E9%A3%9B%E4%BF%A0"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1174334",
+      "tmdb_id": 1174334,
+      "type": "movie",
+      "origin": "tw",
+      "title_zh": "大濛",
+      "title_orig": "大濛",
+      "year": 2025,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 7.5,
+      "poster_url": "https://image.tmdb.org/t/p/w500/d3kbr5IxFjMxAZzxKsxJ0mmIIBa.jpg",
+      "summary": "1954年，一個的15歲女孩阿月，聽聞哥哥在台北被槍斃的消息，獨自搭火車從嘉義到台北，不顧一切後果的，只為贖回哥哥的屍體帶他回家。 懵懂無知的她初到台北，意外被來自廣東、思鄉而歸不得的三輪車夫所救，他們一起去到極樂殯儀館，但卻不夠錢將哥哥領回。兩個沒有血緣關係的人，因為緣分變成患難之交，展開一段為籌措贖屍費，而賭上性命的旅程。",
+      "ranks": {
+        "asia_total": {
+          "rank": 108,
+          "trend": "new",
+          "score": 2.3
+        },
+        "tw": {
+          "rank": 47,
+          "trend": "new",
+          "score": 2.3
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 5,
+          "url": "https://www.disneyplus.com/search?q=%E5%A4%A7%E6%BF%9B"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1536559",
+      "tmdb_id": 1536559,
+      "type": "movie",
+      "origin": "tw",
+      "title_zh": "雙囍",
+      "title_orig": "雙囍",
+      "year": 2026,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 6.4,
+      "poster_url": "https://image.tmdb.org/t/p/w500/v92ViZmVkb6blW3TFHd3lKkoApD.jpg",
+      "summary": "新郎高庭生（劉冠廷 飾）與新娘吳黛玲（余香凝 飾）在一生一次的大喜之日，面對多年來打死不相往來的男方父親高盛宏（庹宗華 飾）與母親白雁心（楊貴媚 飾）爭相主持兒子的終生大事，不願得罪父母的高庭生只好聯合岳父老吳（田啟文 飾）、婚顧小芮（9m88 飾）、伴郎大蔡（蔡凡熙 飾），試圖瞞天過海在一天內完美舉辦兩場婚禮。",
+      "ranks": {
+        "asia_total": {
+          "rank": 120,
+          "trend": "new",
+          "score": 1.9
+        },
+        "tw": {
+          "rank": 59,
+          "trend": "new",
+          "score": 1.9
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Disney+",
+          "rank_tw": 6,
+          "url": "https://www.disneyplus.com/search?q=%E9%9B%99%E5%9B%8D"
+        }
+      ]
+    },
+    {
       "id": "tmdb-tv-209867",
       "tmdb_id": 209867,
       "type": "anime",
@@ -2959,22 +3729,22 @@
       "ranks": {
         "asia_total": {
           "rank": 1,
-          "trend": 7,
+          "trend": 0,
           "score": 23.4
         },
         "tw": {
           "rank": 1,
-          "trend": 2,
+          "trend": 0,
           "score": 9.1
         },
         "jp_kr": {
           "rank": 2,
-          "trend": "new",
+          "trend": 0,
           "score": 5.8
         },
         "sea": {
           "rank": 1,
-          "trend": 3,
+          "trend": 0,
           "score": 8.5
         }
       },
@@ -3030,12 +3800,12 @@
         },
         "jp_kr": {
           "rank": 1,
-          "trend": 2,
+          "trend": 0,
           "score": 12.8
         },
         "sea": {
           "rank": 5,
-          "trend": 8,
+          "trend": 0,
           "score": 4.0
         }
       },
@@ -3077,22 +3847,22 @@
       "ranks": {
         "asia_total": {
           "rank": 3,
-          "trend": 7,
+          "trend": 0,
           "score": 11.0
         },
         "tw": {
           "rank": 5,
-          "trend": -1,
+          "trend": 0,
           "score": 5.0
         },
         "jp_kr": {
           "rank": 3,
-          "trend": 4,
+          "trend": 0,
           "score": 4.0
         },
         "sea": {
           "rank": 11,
-          "trend": 12,
+          "trend": 0,
           "score": 2.0
         }
       },
@@ -3121,22 +3891,22 @@
       "ranks": {
         "asia_total": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 9.3
         },
         "tw": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 4.6
         },
         "jp_kr": {
           "rank": 5,
-          "trend": "new",
+          "trend": 0,
           "score": 2.3
         },
         "sea": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 2.5
         }
       },
@@ -3177,12 +3947,12 @@
       "ranks": {
         "asia_total": {
           "rank": 5,
-          "trend": 7,
+          "trend": 0,
           "score": 8.2
         },
         "tw": {
           "rank": 13,
-          "trend": -2,
+          "trend": 0,
           "score": 2.8
         },
         "jp_kr": {
@@ -3192,7 +3962,7 @@
         },
         "sea": {
           "rank": 3,
-          "trend": 4,
+          "trend": 0,
           "score": 5.5
         }
       },
@@ -3223,7 +3993,7 @@
       "ranks": {
         "asia_total": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 8.0
         },
         "tw": {
@@ -3238,7 +4008,7 @@
         },
         "sea": {
           "rank": 2,
-          "trend": "new",
+          "trend": 0,
           "score": 8.0
         }
       },
@@ -3271,17 +4041,17 @@
       "ranks": {
         "asia_total": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 6.7
         },
         "tw": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 3.2
         },
         "jp_kr": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 3.5
         },
         "sea": {
@@ -3333,12 +4103,12 @@
       "ranks": {
         "asia_total": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 6.6
         },
         "tw": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 2.2
         },
         "jp_kr": {
@@ -3348,7 +4118,7 @@
         },
         "sea": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 4.4
         }
       },
@@ -3380,12 +4150,12 @@
       "ranks": {
         "asia_total": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 5.8
         },
         "tw": {
           "rank": 17,
-          "trend": "new",
+          "trend": 0,
           "score": 1.9
         },
         "jp_kr": {
@@ -3395,7 +4165,7 @@
         },
         "sea": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 3.9
         }
       },
@@ -3426,22 +4196,22 @@
       "ranks": {
         "asia_total": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 5.7
         },
         "tw": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 3.6
         },
         "jp_kr": {
           "rank": 9,
-          "trend": "new",
+          "trend": 0,
           "score": 1.0
         },
         "sea": {
           "rank": 16,
-          "trend": "new",
+          "trend": 0,
           "score": 1.1
         }
       },
@@ -3484,12 +4254,12 @@
       "ranks": {
         "asia_total": {
           "rank": 11,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "tw": {
           "rank": 3,
-          "trend": "new",
+          "trend": 0,
           "score": 5.4
         },
         "jp_kr": {
@@ -3531,12 +4301,12 @@
       "ranks": {
         "asia_total": {
           "rank": 12,
-          "trend": "new",
+          "trend": 0,
           "score": 5.1
         },
         "tw": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 5.1
         },
         "jp_kr": {
@@ -3576,12 +4346,12 @@
       "ranks": {
         "asia_total": {
           "rank": 13,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "tw": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 4.8
         },
         "jp_kr": {
@@ -3621,12 +4391,12 @@
       "ranks": {
         "asia_total": {
           "rank": 14,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         },
         "tw": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 4.2
         },
         "jp_kr": {
@@ -3667,12 +4437,12 @@
       "ranks": {
         "asia_total": {
           "rank": 15,
-          "trend": "new",
+          "trend": 0,
           "score": 4.1
         },
         "tw": {
           "rank": 19,
-          "trend": "new",
+          "trend": 0,
           "score": 1.4
         },
         "jp_kr": {
@@ -3682,7 +4452,7 @@
         },
         "sea": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 2.8
         }
       },
@@ -3713,12 +4483,12 @@
       "ranks": {
         "asia_total": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 3.6
         },
         "tw": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 3.6
         },
         "jp_kr": {
@@ -3757,22 +4527,22 @@
       "ranks": {
         "asia_total": {
           "rank": 1,
-          "trend": 14,
+          "trend": 0,
           "score": 9.2
         },
         "tw": {
           "rank": 3,
-          "trend": "new",
+          "trend": 0,
           "score": 1.3
         },
         "jp_kr": {
           "rank": 1,
-          "trend": 3,
+          "trend": 0,
           "score": 4.0
         },
         "sea": {
           "rank": 2,
-          "trend": "new",
+          "trend": 0,
           "score": 4.0
         }
       },
@@ -3801,7 +4571,7 @@
       "ranks": {
         "asia_total": {
           "rank": 2,
-          "trend": 11,
+          "trend": 0,
           "score": 6.9
         },
         "tw": {
@@ -3816,7 +4586,7 @@
         },
         "sea": {
           "rank": 1,
-          "trend": 8,
+          "trend": 0,
           "score": 6.9
         }
       },
@@ -3846,12 +4616,12 @@
       "ranks": {
         "asia_total": {
           "rank": 3,
-          "trend": 5,
+          "trend": 0,
           "score": 4.0
         },
         "tw": {
           "rank": 1,
-          "trend": 1,
+          "trend": 0,
           "score": 4.0
         },
         "jp_kr": {
@@ -3890,7 +4660,7 @@
       "ranks": {
         "asia_total": {
           "rank": 4,
-          "trend": 5,
+          "trend": 0,
           "score": 4.0
         },
         "tw": {
@@ -3934,7 +4704,7 @@
       "ranks": {
         "asia_total": {
           "rank": 5,
-          "trend": 5,
+          "trend": 0,
           "score": 4.0
         },
         "tw": {
@@ -3949,7 +4719,7 @@
         },
         "sea": {
           "rank": 3,
-          "trend": 4,
+          "trend": 0,
           "score": 4.0
         }
       },
@@ -3978,12 +4748,12 @@
       "ranks": {
         "asia_total": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 3.3
         },
         "tw": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 1.1
         },
         "jp_kr": {
@@ -3993,7 +4763,7 @@
         },
         "sea": {
           "rank": 6,
-          "trend": "new",
+          "trend": 0,
           "score": 2.2
         }
       },
@@ -4022,7 +4792,7 @@
       "ranks": {
         "asia_total": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 3.0
         },
         "tw": {
@@ -4037,7 +4807,7 @@
         },
         "sea": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 3.0
         }
       },
@@ -4066,7 +4836,7 @@
       "ranks": {
         "asia_total": {
           "rank": 8,
-          "trend": 3,
+          "trend": 0,
           "score": 2.8
         },
         "tw": {
@@ -4081,7 +4851,7 @@
         },
         "sea": {
           "rank": 5,
-          "trend": 3,
+          "trend": 0,
           "score": 2.8
         }
       },
@@ -4110,12 +4880,12 @@
       "ranks": {
         "asia_total": {
           "rank": 9,
-          "trend": 3,
+          "trend": 0,
           "score": 2.5
         },
         "tw": {
           "rank": 2,
-          "trend": 2,
+          "trend": 0,
           "score": 2.5
         },
         "jp_kr": {
@@ -4154,7 +4924,7 @@
       "ranks": {
         "asia_total": {
           "rank": 10,
-          "trend": "new",
+          "trend": 0,
           "score": 2.2
         },
         "tw": {
@@ -4169,7 +4939,7 @@
         },
         "sea": {
           "rank": 7,
-          "trend": "new",
+          "trend": 0,
           "score": 2.2
         }
       },
@@ -4198,7 +4968,7 @@
       "ranks": {
         "asia_total": {
           "rank": 11,
-          "trend": 3,
+          "trend": 0,
           "score": 2.0
         },
         "tw": {
@@ -4213,7 +4983,7 @@
         },
         "sea": {
           "rank": 8,
-          "trend": 2,
+          "trend": 0,
           "score": 2.0
         }
       },
