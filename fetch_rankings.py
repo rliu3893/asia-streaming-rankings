@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Asia Cross-Platform Streaming Rankings (亞洲跨平台影劇熱播總榜) pipeline.
 
-Fetches top rankings from FlixPatrol (Netflix / Disney+ across TW, JP, KR, SG, TH, ID)
-and Netflix Tudum official weekly charts, reserves modular hooks for Taiwan local OTT
-platforms (friDay影音, LINE TV, Hami Video, 愛奇藝), enriches metadata via TMDB API
-(zh-TW), computes weighted regional scores & rank trends, and outputs data/rankings.json.
+Combines:
+1. Netflix Tudum official weekly country Top 10 (TW, JP, KR, SG, TH, ID)
+2. TMDB official Watch Provider Discover API (Disney+, Prime Video, Apple TV+,
+   愛奇藝, CatchPlay+, Viu, and dynamically matched Taiwan OTT providers)
+3. Direct public ranking scrapers for FlixPatrol (with 403 circuit-breaker) and
+   Taiwan local OTT platforms (friDay影音, Hami Video, 愛奇藝, LINE TV)
+
+Enriches metadata via TMDB API (zh-TW), computes weighted regional scores & rank
+trends against the previous data/rankings.json, and atomically writes the output.
 """
 
 from __future__ import annotations
@@ -21,7 +26,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional, Tuple
+from typing import Any, Callable, Dict, List, Optional, Set, Tuple
 from urllib.parse import quote_plus, urljoin
 
 import requests
@@ -66,8 +71,9 @@ class RawRankEntry:
     country: str  # ISO-2 code: "TW", "JP", "KR", "SG", "TH", "ID"
     rank: int  # 1..10
     url: str
-    source: str  # e.g., "flixpatrol", "netflix_tudum", "friday_video"
+    source: str  # e.g., "netflix_tudum", "tmdb_discover", "friday_video"
     year: Optional[int] = None
+    tmdb_id: Optional[int] = None
 
 
 # 靜態 TMDB 繁中類型備援表（若無法呼叫 /genre/*/list 時使用）
@@ -136,7 +142,15 @@ SEASON_SUFFIX_PATTERN = re.compile(
     r"(?:\s*[:\-–—]\s*(?:Season|Part|Volume|Vol\.?|Series)\s*\d+.*"
     r"|\s*[:\-–—]\s*Limited Series.*"
     r"|\s*\((?:Season|Part|S)\s*\d+\)"
-    r"|\s+第[一二三四五六七八九十\d]+[季部])$",
+    r"|\s*[（(]\d{4}[）)]$"
+    r"|\s*第[一二三四五六七八九十\d]+[季部])$",
+    re.IGNORECASE,
+)
+
+# 常見 OTT 徽章雜訊文字（避免被誤判為片名）
+OTT_NOISE_PREFIX_PATTERN = re.compile(
+    r"^(?:TOP\s*\d+\.?|獨家|免費|跟播中|新上架|新劇集|用券|【獨播】|"
+    r"更新至第?\d+集|全\d+集|\d+集全|新集數即將更新|\d+\.\d+)\s*",
     re.IGNORECASE,
 )
 
@@ -146,6 +160,18 @@ def clean_title_for_search(title: str) -> str:
     cleaned = re.sub(r"\s+", " ", title or "").strip()
     cleaned = SEASON_SUFFIX_PATTERN.sub("", cleaned).strip()
     return cleaned or (title or "").strip()
+
+
+def clean_ott_title(raw_text: str) -> str:
+    """Strip badge prefixes (e.g., 獨家, 免費, TOP 1) from scraped OTT titles."""
+    text = re.sub(r"\s+", " ", raw_text or "").strip()
+    prev = None
+    while text and text != prev:
+        prev = text
+        text = OTT_NOISE_PREFIX_PATTERN.sub("", text).strip()
+    # 移除尾部重複集數標註（例如 "雲初令 24集全"）
+    text = re.sub(r"\s+(?:全\d+集|\d+集全|更新至第?\d+集|新劇集|新片上線|\d+\.\d+)$", "", text).strip()
+    return text
 
 
 def normalize_key(text: str) -> str:
@@ -164,8 +190,251 @@ def infer_media_type_from_heading(heading_text: str, default_type: str = "tv") -
     return default_type
 
 
+def build_platform_fallback_url(platform: str, title: str) -> str:
+    """Generate a platform search/browse link if a scraper does not have a direct title URL."""
+    template = config.PLATFORM_SEARCH_URL_TEMPLATES.get(platform)
+    if template and title:
+        return template.format(q=quote_plus(title))
+    return config.PLATFORM_BASE_URLS.get(platform, "")
+
+
 # ---------------------------------------------------------------------------
-# Phase 1 Scrapers: FlixPatrol & Netflix Tudum
+# TMDB API Client (Enrichment + Official Watch Provider Discover)
+# ---------------------------------------------------------------------------
+
+
+class TMDBClient:
+    """Lightweight TMDB v3 client for zh-TW metadata enrichment and Watch Provider rankings."""
+
+    def __init__(
+        self,
+        api_key: str,
+        session: requests.Session,
+        language: str = config.TMDB_LANGUAGE,
+    ) -> None:
+        self.api_key = api_key.strip()
+        self.session = session
+        self.language = language
+        self._genre_maps: Dict[str, Dict[int, str]] = {
+            "tv": dict(FALLBACK_GENRE_MAP_ZH),
+            "movie": dict(FALLBACK_GENRE_MAP_ZH),
+        }
+        self._search_cache: Dict[Tuple[str, str], Optional[Dict[str, Any]]] = {}
+        self._id_cache: Dict[Tuple[str, int], Dict[str, Any]] = {}
+        self._provider_catalog_cache: Dict[Tuple[str, str], List[Dict[str, Any]]] = {}
+        self._genres_loaded = False
+
+    @property
+    def enabled(self) -> bool:
+        return bool(self.api_key)
+
+    def _get(self, path: str, params: Optional[Dict[str, Any]] = None) -> Optional[Dict[str, Any]]:
+        if not self.enabled:
+            return None
+        query_params: Dict[str, Any] = {"api_key": self.api_key, "language": self.language}
+        if params:
+            query_params.update(params)
+
+        url = f"{config.TMDB_API_BASE_URL}/{path.lstrip('/')}"
+        try:
+            resp = self.session.get(url, params=query_params, timeout=config.HTTP_TIMEOUT_SECONDS)
+            if resp.status_code == 200:
+                return resp.json()
+            logger.warning("TMDB API HTTP %s for %s (params=%s)", resp.status_code, path, params)
+            return None
+        except requests.RequestException as exc:
+            logger.error("TMDB API request error for %s: %s", path, exc)
+            return None
+        except ValueError as exc:
+            logger.error("TMDB API JSON decode error for %s: %s", path, exc)
+            return None
+
+    def load_genres(self) -> None:
+        """Fetch zh-TW genre ID -> name mappings once per run."""
+        if not self.enabled or self._genres_loaded:
+            return
+        for media_type in ("tv", "movie"):
+            data = self._get(f"genre/{media_type}/list")
+            if data and isinstance(data.get("genres"), list):
+                for item in data["genres"]:
+                    gid = item.get("id")
+                    name = item.get("name")
+                    if isinstance(gid, int) and isinstance(name, str) and name:
+                        self._genre_maps[media_type][gid] = name
+        self._genres_loaded = True
+
+    def build_enriched_from_raw(
+        self,
+        raw_item: Dict[str, Any],
+        actual_type: str,
+        fallback_title: str = "",
+    ) -> Dict[str, Any]:
+        """Convert a TMDB search/discover result object into our standardized item metadata."""
+        self.load_genres()
+        tmdb_id = int(raw_item["id"])
+        title_zh = (raw_item.get("name") or raw_item.get("title") or fallback_title).strip()
+        title_orig = (
+            raw_item.get("original_name") or raw_item.get("original_title") or title_zh
+        ).strip()
+
+        date_str = (raw_item.get("first_air_date") or raw_item.get("release_date") or "").strip()
+        year = int(date_str[:4]) if len(date_str) >= 4 and date_str[:4].isdigit() else None
+
+        genre_ids = raw_item.get("genre_ids") or []
+        genre_map = self._genre_maps.get(actual_type, FALLBACK_GENRE_MAP_ZH)
+        genres = [genre_map[gid] for gid in genre_ids if gid in genre_map]
+
+        display_type = actual_type
+        if actual_type == "tv":
+            if 16 in genre_ids:
+                display_type = "anime"
+            elif 10764 in genre_ids or 10767 in genre_ids:
+                display_type = "variety"
+
+        vote_avg = raw_item.get("vote_average")
+        tmdb_rating = round(float(vote_avg), 1) if isinstance(vote_avg, (int, float)) else 0.0
+
+        poster_path = raw_item.get("poster_path") or ""
+        poster_url = f"{config.TMDB_IMAGE_BASE_URL}{poster_path}" if poster_path else ""
+        summary = re.sub(r"\s+", " ", (raw_item.get("overview") or "")).strip()
+
+        enriched = {
+            "id": f"tmdb-{actual_type}-{tmdb_id}",
+            "tmdb_id": tmdb_id,
+            "type": display_type,
+            "title_zh": title_zh,
+            "title_orig": title_orig,
+            "year": year,
+            "genres": genres,
+            "tmdb_rating": tmdb_rating,
+            "poster_url": poster_url,
+            "summary": summary,
+        }
+        self._id_cache[(actual_type, tmdb_id)] = enriched
+        return enriched
+
+    def enrich(
+        self,
+        title: str,
+        media_type: str,
+        tmdb_id: Optional[int] = None,
+    ) -> Optional[Dict[str, Any]]:
+        """Resolve standardized TMDB metadata by pre-cached tmdb_id or zh-TW title search."""
+        if not self.enabled:
+            return None
+
+        resolved_type = media_type if media_type in ("tv", "movie") else "tv"
+
+        # 快速通道：TMDB Discover 來源已內建 tmdb_id 並快取完整中繼資料
+        if tmdb_id is not None and (resolved_type, tmdb_id) in self._id_cache:
+            return self._id_cache[(resolved_type, tmdb_id)]
+
+        self.load_genres()
+        query = clean_title_for_search(title)
+        cache_key = (resolved_type, query.lower())
+        if cache_key in self._search_cache:
+            return self._search_cache[cache_key]
+
+        data = self._get(
+            f"search/{resolved_type}",
+            params={"query": query, "include_adult": "false"},
+        )
+        results = (data or {}).get("results") or []
+
+        # 若指定類型查無結果，嘗試以 multi search 備援
+        if not results:
+            multi = self._get("search/multi", params={"query": query, "include_adult": "false"})
+            multi_results = [
+                r
+                for r in ((multi or {}).get("results") or [])
+                if r.get("media_type") in ("tv", "movie")
+            ]
+            if multi_results:
+                results = multi_results
+                resolved_type = multi_results[0]["media_type"]
+
+        if not results:
+            logger.warning("TMDB 查無資料，保留原始片名: title=%r (type=%s)", title, media_type)
+            self._search_cache[cache_key] = None
+            return None
+
+        best = self._pick_best_candidate(results, query)
+        actual_type = (
+            best.get("media_type") if best.get("media_type") in ("tv", "movie") else resolved_type
+        )
+        enriched = self.build_enriched_from_raw(best, actual_type, fallback_title=query)
+        self._search_cache[cache_key] = enriched
+        time.sleep(0.12)  # 友善間隔，避免觸發 TMDB 速率限制
+        return enriched
+
+    def backfill_english_summary(self, item: Dict[str, Any]) -> None:
+        """If zh-TW summary is blank on a final ranked item, try en-US overview fallback."""
+        if not self.enabled or item.get("summary") or not item.get("tmdb_id"):
+            return
+        api_type = "movie" if item.get("type") == "movie" else "tv"
+        en_detail = self._get(f"{api_type}/{item['tmdb_id']}", params={"language": "en-US"})
+        overview = re.sub(r"\s+", " ", ((en_detail or {}).get("overview") or "")).strip()
+        if overview:
+            item["summary"] = overview
+        time.sleep(0.08)
+
+    def get_region_watch_providers(self, country: str, media_type: str) -> List[Dict[str, Any]]:
+        """Fetch TMDB's live list of watch providers available in a given country."""
+        if not self.enabled:
+            return []
+        cache_key = (country, media_type)
+        if cache_key in self._provider_catalog_cache:
+            return self._provider_catalog_cache[cache_key]
+
+        data = self._get(f"watch/providers/{media_type}", params={"watch_region": country})
+        providers = (data or {}).get("results") or []
+        self._provider_catalog_cache[cache_key] = providers
+        time.sleep(0.08)
+        return providers
+
+    def discover_top_by_providers(
+        self,
+        provider_ids: List[int],
+        country: str,
+        media_type: str,
+        limit: int = config.MAX_RANK_PER_SOURCE,
+    ) -> List[Dict[str, Any]]:
+        """Fetch top popular streaming items on specific TMDB Watch Providers in a country."""
+        if not self.enabled or not provider_ids:
+            return []
+        params = {
+            "watch_region": country,
+            "with_watch_providers": "|".join(str(pid) for pid in sorted(set(provider_ids))),
+            "with_watch_monetization_types": "flatrate|free|ads",
+            "sort_by": "popularity.desc",
+            "include_adult": "false",
+            "page": 1,
+        }
+        data = self._get(f"discover/{media_type}", params=params)
+        time.sleep(0.08)
+        return ((data or {}).get("results") or [])[:limit]
+
+    @staticmethod
+    def _pick_best_candidate(results: List[Dict[str, Any]], query: str) -> Dict[str, Any]:
+        """Select the best matching TMDB result by exact title match then popularity."""
+        q_norm = query.lower().strip()
+
+        def score_candidate(item: Dict[str, Any]) -> Tuple[int, float]:
+            names = [
+                (item.get("name") or "").lower().strip(),
+                (item.get("title") or "").lower().strip(),
+                (item.get("original_name") or "").lower().strip(),
+                (item.get("original_title") or "").lower().strip(),
+            ]
+            exact = 1 if q_norm in names else 0
+            popularity = float(item.get("popularity") or 0.0)
+            return (exact, popularity)
+
+        return max(results[:5], key=score_candidate)
+
+
+# ---------------------------------------------------------------------------
+# Phase 1 Scrapers: FlixPatrol, Netflix Tudum & TMDB Watch Provider Discover
 # ---------------------------------------------------------------------------
 
 
@@ -178,11 +447,10 @@ def parse_flixpatrol_html(
     """Parse FlixPatrol Top 10 country page into RawRankEntry records."""
     soup = BeautifulSoup(html, "lxml")
     entries: List[RawRankEntry] = []
-    seen_slots: set[Tuple[str, int]] = set()
+    seen_slots: Set[Tuple[str, int]] = set()
 
     tables = soup.select("table.card-table") or soup.find_all("table")
     for table_idx, table in enumerate(tables):
-        # 嘗試從最近的標題或外層區塊判斷該表格為電影還是影集
         section_text = ""
         parent_card = table.find_parent(["div", "section"])
         if parent_card:
@@ -196,7 +464,6 @@ def parse_flixpatrol_html(
             if prev_heading:
                 section_text = prev_heading.get_text(" ", strip=True)
 
-        # FlixPatrol 預設順序多為第一張表 Movies、第二張表 TV Shows
         fallback_type = "movie" if table_idx == 0 else "tv"
         media_type = infer_media_type_from_heading(section_text, default_type=fallback_type)
 
@@ -246,14 +513,31 @@ def parse_flixpatrol_html(
 
 
 def fetch_flixpatrol_rankings(session: requests.Session) -> List[RawRankEntry]:
-    """Fetch public Top 10 charts from FlixPatrol for configured platforms & countries."""
+    """Fetch public Top 10 charts from FlixPatrol (with early 403 circuit-breaker)."""
     all_entries: List[RawRankEntry] = []
+    consecutive_403 = 0
 
     for platform_slug, platform_name in config.FLIXPATROL_PLATFORMS.items():
         for country_code, country_slug in config.FLIXPATROL_COUNTRIES.items():
             url = f"{config.FLIXPATROL_BASE_URL}/top10/{platform_slug}/{country_slug}/"
             try:
                 resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+                if resp.status_code == 403:
+                    consecutive_403 += 1
+                    logger.warning(
+                        "FlixPatrol HTTP 403 for %s (%s): %s",
+                        platform_name,
+                        country_code,
+                        url,
+                    )
+                    if consecutive_403 >= 2:
+                        logger.info(
+                            "FlixPatrol blocked this IP with repeated 403; skipping remaining FlixPatrol pages."
+                        )
+                        return all_entries
+                    continue
+
+                consecutive_403 = 0
                 if resp.status_code != 200:
                     logger.warning(
                         "FlixPatrol HTTP %s for %s (%s): %s",
@@ -336,9 +620,7 @@ def parse_netflix_tudum_tsv(tsv_text: str) -> List[RawRankEntry]:
 
         country_slug = config.FLIXPATROL_COUNTRIES.get(country_code, country_code.lower())
         cat_slug = "tv" if media_type == "tv" else ""
-        tudum_url = (
-            f"https://www.netflix.com/tudum/top10/{country_slug}/{cat_slug}".rstrip("/")
-        )
+        tudum_url = f"https://www.netflix.com/tudum/top10/{country_slug}/{cat_slug}".rstrip("/")
 
         entries.append(
             RawRankEntry(
@@ -377,220 +659,380 @@ def fetch_netflix_tudum_rankings(session: requests.Session) -> List[RawRankEntry
         return []
 
 
+def fetch_tmdb_watch_provider_rankings(tmdb_client: TMDBClient) -> List[RawRankEntry]:
+    """Fetch per-platform, per-country Top 10 streaming charts via TMDB Watch Providers API.
+
+    Uses TMDB's official /watch/providers + /discover endpoints (powered by JustWatch
+    availability data) so Disney+, Prime Video, Apple TV+, 愛奇藝, CatchPlay+, Viu, and
+    supported Taiwan OTT platforms are always populated cleanly from GitHub Actions.
+    """
+    if not tmdb_client.enabled:
+        logger.info("Skipping TMDB Watch Provider rankings (TMDB_API_KEY not set).")
+        return []
+
+    all_entries: List[RawRankEntry] = []
+    platform_totals: Dict[str, int] = defaultdict(int)
+
+    for spec in config.TMDB_WATCH_PROVIDER_SPECS:
+        platform = str(spec["platform"])
+        static_ids = [int(pid) for pid in spec.get("provider_ids", [])]  # type: ignore[arg-type]
+        aliases = [str(a).lower() for a in spec.get("name_aliases", [])]  # type: ignore[arg-type]
+        countries = [str(c) for c in spec.get("countries", [])]  # type: ignore[arg-type]
+
+        for country in countries:
+            for media_type in ("tv", "movie"):
+                try:
+                    # 結合靜態 provider_id 與該國家即時 /watch/providers 名稱比對結果
+                    resolved_ids: Set[int] = set(static_ids)
+                    live_providers = tmdb_client.get_region_watch_providers(country, media_type)
+                    for prov in live_providers:
+                        pname = str(prov.get("provider_name") or "").lower()
+                        pid = prov.get("provider_id")
+                        if isinstance(pid, int) and any(alias in pname for alias in aliases):
+                            resolved_ids.add(pid)
+
+                    if not resolved_ids:
+                        continue
+
+                    items = tmdb_client.discover_top_by_providers(
+                        provider_ids=sorted(resolved_ids),
+                        country=country,
+                        media_type=media_type,
+                        limit=config.MAX_RANK_PER_SOURCE,
+                    )
+                    for rank_idx, raw_item in enumerate(items, start=1):
+                        enriched = tmdb_client.build_enriched_from_raw(raw_item, media_type)
+                        title = enriched["title_zh"] or enriched["title_orig"]
+                        if not title:
+                            continue
+                        all_entries.append(
+                            RawRankEntry(
+                                title=title,
+                                media_type=media_type,
+                                platform=platform,
+                                country=country,
+                                rank=rank_idx,
+                                url=build_platform_fallback_url(platform, title),
+                                source="tmdb_discover",
+                                year=enriched.get("year"),
+                                tmdb_id=enriched["tmdb_id"],
+                            )
+                        )
+                        platform_totals[platform] += 1
+                except Exception as exc:  # noqa: BLE001
+                    logger.warning(
+                        "TMDB Discover failed for %s [%s/%s]: %s",
+                        platform,
+                        country,
+                        media_type,
+                        exc,
+                    )
+
+    logger.info("TMDB Watch Provider Discover totals: %s", dict(platform_totals))
+    return all_entries
+
+
 # ---------------------------------------------------------------------------
-# Phase 2 Modular Hooks: Taiwan Local OTT Platforms
+# Phase 2 Scrapers: Taiwan Local OTT Platforms
 # ---------------------------------------------------------------------------
+
+
+def parse_friday_video_html(
+    html: str,
+    default_media_type: str,
+    page_url: str,
+) -> List[RawRankEntry]:
+    """Parse friDay影音 ranking pages (e.g. /ranking/1, /ranking/497)."""
+    soup = BeautifulSoup(html, "lxml")
+    entries: List[RawRankEntry] = []
+    seen_titles: Set[str] = set()
+
+    # 1. 優先抓取影片詳細頁連結（/drama/detail/, /movie/detail/, /anime/detail/, /tvshow/detail/）
+    detail_links = soup.select(
+        'a[href*="/drama/detail/"], a[href*="/movie/detail/"], '
+        'a[href*="/anime/detail/"], a[href*="/tvshow/detail/"]'
+    )
+    for link in detail_links:
+        href = str(link.get("href") or "")
+        raw_title = (
+            link.get("title")
+            or (link.find("img").get("alt") if link.find("img") else "")
+            or link.get_text(" ", strip=True)
+        )
+        title = clean_ott_title(str(raw_title or ""))
+        if not title or len(title) < 2:
+            continue
+        norm = normalize_key(title)
+        if not norm or norm in seen_titles:
+            continue
+        seen_titles.add(norm)
+
+        media_type = "movie" if "/movie/" in href else default_media_type
+        entries.append(
+            RawRankEntry(
+                title=title,
+                media_type=media_type,
+                platform="friDay影音",
+                country="TW",
+                rank=len(entries) + 1,
+                url=urljoin("https://video.friday.tw", href) if href else page_url,
+                source="friday_video",
+            )
+        )
+        if len(entries) >= config.MAX_RANK_PER_SOURCE:
+            break
+
+    return entries
 
 
 def fetch_friday_video(session: requests.Session) -> List[RawRankEntry]:
-    """[預留接口] 抓取 friDay影音 台灣熱門排行（回傳 country='TW', platform='friDay影音'）。
+    """抓取 friDay影音 台灣公開排行榜（最多人觀看 + 電影熱播排行）。"""
+    all_entries: List[RawRankEntry] = []
+    for target in config.FRIDAY_VIDEO_RANKING_URLS:
+        url = target["url"]
+        media_type = target["media_type"]
+        try:
+            resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+            if resp.status_code != 200:
+                logger.warning("friDay影音 HTTP %s: %s", resp.status_code, url)
+                continue
+            parsed = parse_friday_video_html(resp.text, media_type, url)
+            logger.info("friDay影音 fetched %d entries from %s", len(parsed), url)
+            all_entries.extend(parsed)
+        except requests.RequestException as exc:
+            logger.warning("friDay影音 request failed (%s): %s", url, exc)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("friDay影音 parse error (%s): %s", url, exc)
+        finally:
+            time.sleep(config.REQUEST_DELAY_SECONDS)
+    return all_entries
 
-    擴充指南：
-    1. 呼叫 friDay影音公開排行榜頁面或 JSON API。
-    2. 轉為 RawRankEntry(title=..., media_type='tv'|'movie', platform='friDay影音',
-       country='TW', rank=1..10, url=..., source='friday_video')。
-    """
-    _ = session
-    logger.debug("friDay影音 scraper is a placeholder (not yet enabled).")
-    return []
 
+def parse_hami_video_html(
+    html: str,
+    default_media_type: str,
+    page_url: str,
+) -> List[RawRankEntry]:
+    """Parse Hami Video public ranking pages (戲劇熱播排行榜 / 電影本週人氣榜)."""
+    soup = BeautifulSoup(html, "lxml")
+    entries: List[RawRankEntry] = []
+    seen_titles: Set[str] = set()
 
-def fetch_line_tv(session: requests.Session) -> List[RawRankEntry]:
-    """[預留接口] 抓取 LINE TV 台灣熱播排行（回傳 country='TW', platform='LINE TV'）。"""
-    _ = session
-    logger.debug("LINE TV scraper is a placeholder (not yet enabled).")
-    return []
+    # Hami Video 卡片通常包含 /product/ 連結或帶 alt 的縮圖
+    candidates = soup.select('a[href*="product/"], a[href*="vod/"], .card a, .vodList a')
+    for link in candidates:
+        href = str(link.get("href") or "")
+        img = link.find("img")
+        raw_title = (
+            link.get("title")
+            or (img.get("alt") if img and img.get("alt") else "")
+            or link.get_text(" ", strip=True)
+        )
+        title = clean_ott_title(str(raw_title or ""))
+        if not title or len(title) < 2 or title in ("更多", "最新", "人氣", "評分", "推薦"):
+            continue
+        norm = normalize_key(title)
+        if not norm or norm in seen_titles:
+            continue
+        seen_titles.add(norm)
+
+        entries.append(
+            RawRankEntry(
+                title=title,
+                media_type=default_media_type,
+                platform="Hami Video",
+                country="TW",
+                rank=len(entries) + 1,
+                url=urljoin("https://hamivideo.hinet.net/", href) if href else page_url,
+                source="hami_video",
+            )
+        )
+        if len(entries) >= config.MAX_RANK_PER_SOURCE:
+            break
+
+    return entries
 
 
 def fetch_hami_video(session: requests.Session) -> List[RawRankEntry]:
-    """[預留接口] 抓取 Hami Video 台灣熱門排行（回傳 country='TW', platform='Hami Video'）。"""
-    _ = session
-    logger.debug("Hami Video scraper is a placeholder (not yet enabled).")
-    return []
+    """抓取 Hami Video 台灣公開排行榜（戲劇熱播 + 電影本週人氣）。"""
+    all_entries: List[RawRankEntry] = []
+    for target in config.HAMI_VIDEO_RANKING_URLS:
+        url = target["url"]
+        media_type = target["media_type"]
+        try:
+            resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+            if resp.status_code != 200:
+                logger.warning("Hami Video HTTP %s: %s", resp.status_code, url)
+                continue
+            parsed = parse_hami_video_html(resp.text, media_type, url)
+            logger.info("Hami Video fetched %d entries from %s", len(parsed), url)
+            all_entries.extend(parsed)
+        except requests.RequestException as exc:
+            logger.warning("Hami Video request failed (%s): %s", url, exc)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Hami Video parse error (%s): %s", url, exc)
+        finally:
+            time.sleep(config.REQUEST_DELAY_SECONDS)
+    return all_entries
+
+
+def parse_iqiyi_html(html: str, page_url: str) -> List[RawRankEntry]:
+    """Parse iQIYI Taiwan ranking page (https://www.iq.com/ranking?lang=zh_tw)."""
+    soup = BeautifulSoup(html, "lxml")
+    entries: List[RawRankEntry] = []
+    seen_titles: Set[str] = set()
+
+    # 1. 嘗試解析 Next.js __NEXT_DATA__ 中的熱播榜結構
+    next_data_tag = soup.find("script", id="__NEXT_DATA__")
+    if next_data_tag and next_data_tag.string:
+        try:
+            blob = json.loads(next_data_tag.string)
+            stack: List[Any] = [blob]
+            while stack and len(entries) < config.MAX_RANK_PER_SOURCE:
+                node = stack.pop()
+                if isinstance(node, dict):
+                    name = node.get("name") or node.get("title") or node.get("albumName")
+                    play_url = node.get("playUrl") or node.get("albumUrl") or node.get("url")
+                    if (
+                        isinstance(name, str)
+                        and isinstance(play_url, str)
+                        and ("/album/" in play_url or "/play/" in play_url)
+                    ):
+                        title = clean_ott_title(name)
+                        norm = normalize_key(title)
+                        if title and norm and norm not in seen_titles:
+                            seen_titles.add(norm)
+                            entries.append(
+                                RawRankEntry(
+                                    title=title,
+                                    media_type="tv",
+                                    platform="愛奇藝",
+                                    country="TW",
+                                    rank=len(entries) + 1,
+                                    url=urljoin("https://www.iq.com", play_url),
+                                    source="iqiyi_tw",
+                                )
+                            )
+                    for val in node.values():
+                        if isinstance(val, (dict, list)):
+                            stack.append(val)
+                elif isinstance(node, list):
+                    for item in reversed(node):
+                        if isinstance(item, (dict, list)):
+                            stack.append(item)
+        except ValueError:
+            pass
+
+    if entries:
+        return entries
+
+    # 2. DOM 備援解析：抓取 /album/ 或 /play/ 連結
+    for link in soup.select('a[href*="/album/"], a[href*="/play/"]'):
+        href = str(link.get("href") or "")
+        raw_title = link.get("title") or link.get_text(" ", strip=True)
+        title = clean_ott_title(str(raw_title or ""))
+        if not title or len(title) < 2:
+            continue
+        norm = normalize_key(title)
+        if not norm or norm in seen_titles:
+            continue
+        seen_titles.add(norm)
+        entries.append(
+            RawRankEntry(
+                title=title,
+                media_type="tv",
+                platform="愛奇藝",
+                country="TW",
+                rank=len(entries) + 1,
+                url=urljoin("https://www.iq.com", href) if href else page_url,
+                source="iqiyi_tw",
+            )
+        )
+        if len(entries) >= config.MAX_RANK_PER_SOURCE:
+            break
+
+    return entries
 
 
 def fetch_iqiyi_tw(session: requests.Session) -> List[RawRankEntry]:
-    """[預留接口] 抓取 愛奇藝台灣站 熱播排行（回傳 country='TW', platform='愛奇藝'）。"""
-    _ = session
-    logger.debug("愛奇藝 scraper is a placeholder (not yet enabled).")
-    return []
+    """抓取愛奇藝台灣站熱播排行榜（若被擋則由 TMDB Watch Provider provider_id=581 補位）。"""
+    url = config.IQIYI_RANKING_URL
+    try:
+        resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+        if resp.status_code != 200:
+            logger.warning("愛奇藝 HTTP %s: %s", resp.status_code, url)
+            return []
+        parsed = parse_iqiyi_html(resp.text, url)
+        logger.info("愛奇藝 fetched %d entries from %s", len(parsed), url)
+        return parsed
+    except requests.RequestException as exc:
+        logger.warning("愛奇藝 request failed: %s", exc)
+        return []
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("愛奇藝 parse error: %s", exc)
+        return []
 
 
-# 模組化爬蟲註冊表（新增本土平台或國際平台時僅需於此註冊即可）
+def fetch_line_tv(session: requests.Session) -> List[RawRankEntry]:
+    """抓取 LINE TV 台灣熱門戲劇連結（若為 SPA/動態渲染則由 TMDB Watch Provider 補位）。"""
+    url = config.LINE_TV_RANKING_URL
+    try:
+        resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+        if resp.status_code != 200:
+            logger.warning("LINE TV HTTP %s: %s", resp.status_code, url)
+            return []
+        soup = BeautifulSoup(resp.text, "lxml")
+        entries: List[RawRankEntry] = []
+        seen_titles: Set[str] = set()
+        for link in soup.select('a[href*="/drama/"]'):
+            href = str(link.get("href") or "")
+            if not re.search(r"/drama/\d+", href):
+                continue
+            raw_title = (
+                link.get("title")
+                or (link.find("img").get("alt") if link.find("img") else "")
+                or link.get_text(" ", strip=True)
+            )
+            title = clean_ott_title(str(raw_title or ""))
+            norm = normalize_key(title)
+            if not title or len(title) < 2 or not norm or norm in seen_titles:
+                continue
+            seen_titles.add(norm)
+            entries.append(
+                RawRankEntry(
+                    title=title,
+                    media_type="tv",
+                    platform="LINE TV",
+                    country="TW",
+                    rank=len(entries) + 1,
+                    url=urljoin("https://www.linetv.tw", href),
+                    source="line_tv",
+                )
+            )
+            if len(entries) >= config.MAX_RANK_PER_SOURCE:
+                break
+        logger.info("LINE TV fetched %d entries from %s", len(entries), url)
+        return entries
+    except requests.RequestException as exc:
+        logger.warning("LINE TV request failed: %s", exc)
+        return []
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("LINE TV parse error: %s", exc)
+        return []
+
+
+# 模組化爬蟲註冊表（新增平台僅需於此註冊即可）
 ScraperFunc = Callable[[requests.Session], List[RawRankEntry]]
 
 SCRAPER_REGISTRY: Dict[str, ScraperFunc] = {
-    "flixpatrol": fetch_flixpatrol_rankings,
     "netflix_tudum": fetch_netflix_tudum_rankings,
-    # 台灣本土 OTT 平台預留接口
+    "flixpatrol": fetch_flixpatrol_rankings,
+    # 台灣本土 OTT 平台直接爬蟲
     "friday_video": fetch_friday_video,
-    "line_tv": fetch_line_tv,
     "hami_video": fetch_hami_video,
     "iqiyi_tw": fetch_iqiyi_tw,
+    "line_tv": fetch_line_tv,
 }
-
-# ---------------------------------------------------------------------------
-# TMDB API Enrichment Client
-# ---------------------------------------------------------------------------
-
-
-class TMDBClient:
-    """Lightweight TMDB v3 client for zh-TW title normalization and metadata enrichment."""
-
-    def __init__(
-        self,
-        api_key: str,
-        session: requests.Session,
-        language: str = config.TMDB_LANGUAGE,
-    ) -> None:
-        self.api_key = api_key.strip()
-        self.session = session
-        self.language = language
-        self._genre_maps: Dict[str, Dict[int, str]] = {
-            "tv": dict(FALLBACK_GENRE_MAP_ZH),
-            "movie": dict(FALLBACK_GENRE_MAP_ZH),
-        }
-        self._search_cache: Dict[Tuple[str, str], Optional[Dict[str, Any]]] = {}
-        self._genres_loaded = False
-
-    @property
-    def enabled(self) -> bool:
-        return bool(self.api_key)
-
-    def _get(self, path: str, params: Optional[Dict[str, Any]] = None) -> Optional[Dict[str, Any]]:
-        if not self.enabled:
-            return None
-        query_params = {"api_key": self.api_key, "language": self.language}
-        if params:
-            query_params.update(params)
-
-        url = f"{config.TMDB_API_BASE_URL}/{path.lstrip('/')}"
-        try:
-            resp = self.session.get(url, params=query_params, timeout=config.HTTP_TIMEOUT_SECONDS)
-            if resp.status_code == 200:
-                return resp.json()
-            logger.warning("TMDB API HTTP %s for %s (params=%s)", resp.status_code, path, params)
-            return None
-        except requests.RequestException as exc:
-            logger.error("TMDB API request error for %s: %s", path, exc)
-            return None
-        except ValueError as exc:
-            logger.error("TMDB API JSON decode error for %s: %s", path, exc)
-            return None
-
-    def load_genres(self) -> None:
-        """Fetch zh-TW genre ID -> name mappings once per run."""
-        if not self.enabled or self._genres_loaded:
-            return
-        for media_type in ("tv", "movie"):
-            data = self._get(f"genre/{media_type}/list")
-            if data and isinstance(data.get("genres"), list):
-                for item in data["genres"]:
-                    gid = item.get("id")
-                    name = item.get("name")
-                    if isinstance(gid, int) and isinstance(name, str) and name:
-                        self._genre_maps[media_type][gid] = name
-        self._genres_loaded = True
-
-    def enrich(self, title: str, media_type: str) -> Optional[Dict[str, Any]]:
-        """Search TMDB (zh-TW) and return standardized metadata or None if not found."""
-        if not self.enabled:
-            return None
-
-        self.load_genres()
-        query = clean_title_for_search(title)
-        cache_key = (media_type, query.lower())
-        if cache_key in self._search_cache:
-            return self._search_cache[cache_key]
-
-        resolved_type = media_type if media_type in ("tv", "movie") else "tv"
-        data = self._get(
-            f"search/{resolved_type}",
-            params={"query": query, "include_adult": "false"},
-        )
-        results = (data or {}).get("results") or []
-
-        # 若指定類型查無結果，嘗試以 multi search 備援
-        if not results:
-            multi = self._get("search/multi", params={"query": query, "include_adult": "false"})
-            multi_results = [
-                r for r in ((multi or {}).get("results") or []) if r.get("media_type") in ("tv", "movie")
-            ]
-            if multi_results:
-                results = multi_results
-                resolved_type = multi_results[0]["media_type"]
-
-        if not results:
-            logger.warning("TMDB 查無資料，保留原始片名: title=%r (type=%s)", title, media_type)
-            self._search_cache[cache_key] = None
-            return None
-
-        best = self._pick_best_candidate(results, query)
-        actual_type = best.get("media_type") if best.get("media_type") in ("tv", "movie") else resolved_type
-        tmdb_id = int(best["id"])
-
-        title_zh = (best.get("name") or best.get("title") or query).strip()
-        title_orig = (best.get("original_name") or best.get("original_title") or title_zh).strip()
-
-        date_str = (best.get("first_air_date") or best.get("release_date") or "").strip()
-        year = int(date_str[:4]) if len(date_str) >= 4 and date_str[:4].isdigit() else None
-
-        genre_ids = best.get("genre_ids") or []
-        genre_map = self._genre_maps.get(actual_type, FALLBACK_GENRE_MAP_ZH)
-        genres = [genre_map[gid] for gid in genre_ids if gid in genre_map]
-
-        display_type = actual_type
-        if actual_type == "tv":
-            if 16 in genre_ids:
-                display_type = "anime"
-            elif 10764 in genre_ids or 10767 in genre_ids:
-                display_type = "variety"
-
-        vote_avg = best.get("vote_average")
-        tmdb_rating = round(float(vote_avg), 1) if isinstance(vote_avg, (int, float)) else 0.0
-
-        poster_path = best.get("poster_path") or ""
-        poster_url = f"{config.TMDB_IMAGE_BASE_URL}{poster_path}" if poster_path else ""
-
-        summary = re.sub(r"\s+", " ", (best.get("overview") or "")).strip()
-        if not summary:
-            en_detail = self._get(f"{actual_type}/{tmdb_id}", params={"language": "en-US"})
-            summary = re.sub(r"\s+", " ", ((en_detail or {}).get("overview") or "")).strip()
-
-        enriched = {
-            "id": f"tmdb-{actual_type}-{tmdb_id}",
-            "tmdb_id": tmdb_id,
-            "type": display_type,
-            "title_zh": title_zh,
-            "title_orig": title_orig,
-            "year": year,
-            "genres": genres,
-            "tmdb_rating": tmdb_rating,
-            "poster_url": poster_url,
-            "summary": summary,
-        }
-        self._search_cache[cache_key] = enriched
-        time.sleep(0.15)  # 友善間隔，避免觸發 TMDB 速率限制
-        return enriched
-
-    @staticmethod
-    def _pick_best_candidate(results: List[Dict[str, Any]], query: str) -> Dict[str, Any]:
-        """Select the best matching TMDB result by exact title match then popularity."""
-        q_norm = query.lower().strip()
-
-        def score_candidate(item: Dict[str, Any]) -> Tuple[int, float]:
-            names = [
-                (item.get("name") or "").lower().strip(),
-                (item.get("title") or "").lower().strip(),
-                (item.get("original_name") or "").lower().strip(),
-                (item.get("original_title") or "").lower().strip(),
-            ]
-            exact = 1 if q_norm in names else 0
-            popularity = float(item.get("popularity") or 0.0)
-            return (exact, popularity)
-
-        return max(results[:5], key=score_candidate)
-
 
 # ---------------------------------------------------------------------------
 # Scoring, Aggregation & Trend Computation
@@ -598,10 +1040,7 @@ class TMDBClient:
 
 
 def load_previous_rankings(output_path: Path) -> Dict[str, Dict[str, Optional[int]]]:
-    """Load previous rankings.json to compute regional rank trends.
-
-    Returns mapping: item_key -> {region_key: previous_rank_or_None}.
-    """
+    """Load previous rankings.json to compute regional rank trends."""
     if not output_path.exists():
         return {}
 
@@ -641,14 +1080,13 @@ def get_platform_weight(platform: str) -> float:
     return config.PLATFORM_WEIGHTS.get(platform, config.DEFAULT_LOCAL_OTT_WEIGHT)
 
 
-def build_platform_fallback_url(platform: str, title: str) -> str:
-    """Generate a fallback platform link if a scraper does not provide one."""
-    base = config.PLATFORM_BASE_URLS.get(platform, "")
-    if not base:
-        return ""
-    if platform == "Netflix":
-        return f"{base}/search?q={quote_plus(title)}"
-    return base
+def _source_url_priority(source: str) -> int:
+    """Prefer direct OTT / official title URLs over generic search links."""
+    if source in ("friday_video", "hami_video", "iqiyi_tw", "line_tv", "flixpatrol"):
+        return 0
+    if source == "netflix_tudum":
+        return 1
+    return 2
 
 
 def aggregate_and_score(
@@ -658,19 +1096,18 @@ def aggregate_and_score(
     updated_at: Optional[datetime] = None,
 ) -> Dict[str, Any]:
     """Enrich raw entries via TMDB, compute weighted regional scores, ranks, and trends."""
-    # Step 1: 透過 TMDB 統一片名與歸戶（查無資料時以原始片名建置 fallback ID）
     items_meta: Dict[str, Dict[str, Any]] = {}
-    # item_id -> (country, platform) -> list of RawRankEntry (合併同一國家同平台的多來源，如 FlixPatrol + Tudum)
+    # item_id -> (country, platform) -> list of RawRankEntry
     item_slots: Dict[str, Dict[Tuple[str, str], List[RawRankEntry]]] = defaultdict(
         lambda: defaultdict(list)
     )
 
     for entry in raw_entries:
-        enriched = tmdb_client.enrich(entry.title, entry.media_type)
+        enriched = tmdb_client.enrich(entry.title, entry.media_type, tmdb_id=entry.tmdb_id)
         if enriched:
             item_id = enriched["id"]
             if item_id not in items_meta:
-                items_meta[item_id] = enriched
+                items_meta[item_id] = dict(enriched)
         else:
             slug = normalize_key(entry.title) or "unknown"
             item_id = f"raw-{entry.media_type}-{slug}"
@@ -702,7 +1139,7 @@ def aggregate_and_score(
         platform_records: Dict[str, Dict[str, Any]] = {}
 
         for (country, platform), slot_entries in item_slots[item_id].items():
-            # 同一 (國家, 平台) 若同時有 FlixPatrol 與 Tudum，取平均基礎分避免重複加倍計分
+            # 同一 (國家, 平台) 若同時有多來源（如官網爬蟲 + TMDB Discover），取平均基礎分避免倍增
             avg_base = sum(compute_base_score(e.rank) for e in slot_entries) / len(slot_entries)
             weighted = avg_base * get_platform_weight(platform)
 
@@ -710,10 +1147,9 @@ def aggregate_and_score(
             if region_key in region_scores:
                 region_scores[region_key] += weighted
 
-            # 紀錄各平台資訊（特別保留台灣名次 rank_tw 與連結）
             preferred_entry = min(
                 slot_entries,
-                key=lambda e: (0 if e.source != "netflix_tudum" else 1, e.rank),
+                key=lambda e: (_source_url_priority(e.source), e.rank),
             )
             existing_plat = platform_records.get(platform)
             if existing_plat is None:
@@ -721,29 +1157,36 @@ def aggregate_and_score(
                     "name": platform,
                     "rank_tw": preferred_entry.rank if country == "TW" else None,
                     "url": preferred_entry.url
-                    or build_platform_fallback_url(platform, meta["title_orig"]),
+                    or build_platform_fallback_url(platform, meta["title_zh"] or meta["title_orig"]),
+                    "_prio": _source_url_priority(preferred_entry.source),
                 }
             else:
                 if country == "TW":
-                    if existing_plat["rank_tw"] is None or preferred_entry.rank < existing_plat["rank_tw"]:
+                    if (
+                        existing_plat["rank_tw"] is None
+                        or preferred_entry.rank < existing_plat["rank_tw"]
+                    ):
                         existing_plat["rank_tw"] = preferred_entry.rank
-                    if preferred_entry.url:
+                    if preferred_entry.url and _source_url_priority(preferred_entry.source) <= existing_plat["_prio"]:
                         existing_plat["url"] = preferred_entry.url
+                        existing_plat["_prio"] = _source_url_priority(preferred_entry.source)
 
         region_scores["asia_total"] = (
             region_scores["tw"] + region_scores["jp_kr"] + region_scores["sea"]
         )
 
-        # 平台陣列排序：台灣有進榜者優先（名次高者在前），其後依平台權重由高至低
-        sorted_platforms = sorted(
-            platform_records.values(),
-            key=lambda p: (
-                0 if p["rank_tw"] is not None else 1,
-                p["rank_tw"] if p["rank_tw"] is not None else 999,
-                -get_platform_weight(p["name"]),
-                p["name"],
-            ),
-        )
+        sorted_platforms = [
+            {"name": p["name"], "rank_tw": p["rank_tw"], "url": p["url"]}
+            for p in sorted(
+                platform_records.values(),
+                key=lambda p: (
+                    0 if p["rank_tw"] is not None else 1,
+                    p["rank_tw"] if p["rank_tw"] is not None else 999,
+                    -get_platform_weight(p["name"]),
+                    p["name"],
+                ),
+            )
+        ]
 
         item_obj = {
             **meta,
@@ -793,6 +1236,10 @@ def aggregate_and_score(
     )
     final_items = scored_items[: config.MAX_OUTPUT_ITEMS]
 
+    # 僅針對最終入榜的 Top 50 作品補齊空白英文簡介，兼顧品質與執行速度
+    for item in final_items:
+        tmdb_client.backfill_english_summary(item)
+
     ts = (updated_at or datetime.now(TZ_TAIPEI)).astimezone(TZ_TAIPEI)
     return {
         "updated_at": ts.replace(microsecond=0).isoformat(),
@@ -806,8 +1253,11 @@ def aggregate_and_score(
 # ---------------------------------------------------------------------------
 
 
-def collect_all_raw_rankings(session: requests.Session) -> Tuple[List[RawRankEntry], Dict[str, int]]:
-    """Run all registered scrapers with per-source error isolation."""
+def collect_all_raw_rankings(
+    session: requests.Session,
+    tmdb_client: Optional[TMDBClient] = None,
+) -> Tuple[List[RawRankEntry], Dict[str, int]]:
+    """Run all registered scrapers + TMDB Watch Provider Discover with error isolation."""
     all_entries: List[RawRankEntry] = []
     source_counts: Dict[str, int] = {}
 
@@ -820,6 +1270,16 @@ def collect_all_raw_rankings(session: requests.Session) -> Tuple[List[RawRankEnt
         except Exception as exc:  # noqa: BLE001
             source_counts[source_name] = 0
             logger.exception("Source '%s' crashed unexpectedly (isolated): %s", source_name, exc)
+
+    if tmdb_client is not None and tmdb_client.enabled:
+        try:
+            tmdb_entries = fetch_tmdb_watch_provider_rankings(tmdb_client)
+            source_counts["tmdb_discover"] = len(tmdb_entries)
+            all_entries.extend(tmdb_entries)
+            logger.info("Source 'tmdb_discover' returned %d entries.", len(tmdb_entries))
+        except Exception as exc:  # noqa: BLE001
+            source_counts["tmdb_discover"] = 0
+            logger.exception("Source 'tmdb_discover' crashed unexpectedly (isolated): %s", exc)
 
     return all_entries, source_counts
 
@@ -860,14 +1320,14 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     if not config.TMDB_API_KEY:
         logger.warning(
-            "未設定 TMDB_API_KEY 環境變數：將跳過 TMDB 補全並保留原始片名與基本欄位。"
+            "未設定 TMDB_API_KEY 環境變數：將跳過 TMDB 補全與 TMDB Watch Provider 抓取。"
         )
 
     session = create_http_session()
     tmdb_client = TMDBClient(api_key=config.TMDB_API_KEY, session=session)
     previous_ranks = load_previous_rankings(output_path)
 
-    raw_entries, source_counts = collect_all_raw_rankings(session)
+    raw_entries, source_counts = collect_all_raw_rankings(session, tmdb_client=tmdb_client)
     if not raw_entries:
         logger.error(
             "所有來源皆未抓取到資料（source_counts=%s），為避免覆蓋現有榜單已中止寫入。",
@@ -883,9 +1343,9 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     if args.dry_run:
         logger.info(
-            "[DRY-RUN] 完成計分：共 %d 部作品，Top 3：%s",
+            "[DRY-RUN] 完成計分：共 %d 部作品，Top 5：%s",
             len(payload["items"]),
-            [it["title_zh"] for it in payload["items"][:3]],
+            [it["title_zh"] for it in payload["items"][:5]],
         )
         return 0
 

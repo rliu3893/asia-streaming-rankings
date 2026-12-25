@@ -70,22 +70,131 @@ FLIXPATROL_PLATFORMS: Dict[str, str] = {
 PLATFORM_WEIGHTS: Dict[str, float] = {
     "Netflix": 1.0,
     "Disney+": 0.7,
-    # 台灣本土 OTT 平台預設權重 0.5（預留擴充）
+    "Prime Video": 0.6,
+    "Apple TV+": 0.6,
+    # 台灣本土與亞洲區域 OTT 平台預設權重 0.5
     "friDay影音": 0.5,
     "LINE TV": 0.5,
     "Hami Video": 0.5,
     "愛奇藝": 0.5,
+    "MyVideo": 0.5,
+    "KKTV": 0.5,
+    "CatchPlay+": 0.5,
+    "Viu": 0.5,
+    "WeTV": 0.5,
+    "巴哈姆特動畫瘋": 0.5,
 }
 DEFAULT_LOCAL_OTT_WEIGHT: float = 0.5
 
-# 各平台基礎網址（用於補齊或預設連結）
+# TMDB 官方 Watch Provider Discover 設定（跨平台且不受機房 IP 403 阻擋）
+# 每個平台可指定已知 provider_id、動態名稱關鍵字（用於查詢 /watch/providers 補抓）與目標國家
+TMDB_WATCH_PROVIDER_SPECS: List[Dict[str, object]] = [
+    {
+        "platform": "Disney+",
+        "provider_ids": [337],
+        "name_aliases": ["disney plus", "disney+"],
+        "countries": ["TW", "JP", "KR", "SG", "TH", "ID"],
+    },
+    {
+        "platform": "Prime Video",
+        "provider_ids": [119],
+        "name_aliases": ["amazon prime video"],
+        "countries": ["TW", "JP", "KR", "SG", "TH", "ID"],
+    },
+    {
+        "platform": "Apple TV+",
+        "provider_ids": [350],
+        "name_aliases": ["apple tv+", "apple tv plus"],
+        "countries": ["TW", "JP", "KR", "SG", "TH", "ID"],
+    },
+    {
+        "platform": "愛奇藝",
+        "provider_ids": [581],
+        "name_aliases": ["iqiyi"],
+        "countries": ["TW", "SG", "TH", "ID"],
+    },
+    {
+        "platform": "CatchPlay+",
+        "provider_ids": [159],
+        "name_aliases": ["catchplay"],
+        "countries": ["TW", "SG", "ID"],
+    },
+    {
+        "platform": "Viu",
+        "provider_ids": [158],
+        "name_aliases": ["viu"],
+        "countries": ["SG", "TH", "ID"],
+    },
+    {
+        "platform": "friDay影音",
+        "provider_ids": [],
+        "name_aliases": ["friday video", "friday"],
+        "countries": ["TW"],
+    },
+    {
+        "platform": "LINE TV",
+        "provider_ids": [],
+        "name_aliases": ["line tv"],
+        "countries": ["TW"],
+    },
+    {
+        "platform": "MyVideo",
+        "provider_ids": [],
+        "name_aliases": ["myvideo"],
+        "countries": ["TW"],
+    },
+    {
+        "platform": "KKTV",
+        "provider_ids": [],
+        "name_aliases": ["kktv"],
+        "countries": ["TW"],
+    },
+    {
+        "platform": "Hami Video",
+        "provider_ids": [],
+        "name_aliases": ["hami video", "hami"],
+        "countries": ["TW"],
+    },
+    {
+        "platform": "WeTV",
+        "provider_ids": [],
+        "name_aliases": ["wetv", "tencent video"],
+        "countries": ["TW", "TH", "ID"],
+    },
+]
+
+# 各平台基礎網址與搜尋連結樣板（用於補齊點擊前往觀看的連結）
 PLATFORM_BASE_URLS: Dict[str, str] = {
     "Netflix": "https://www.netflix.com",
     "Disney+": "https://www.disneyplus.com",
+    "Prime Video": "https://www.primevideo.com",
+    "Apple TV+": "https://tv.apple.com",
     "friDay影音": "https://video.friday.tw",
     "LINE TV": "https://www.linetv.tw",
     "Hami Video": "https://hamivideo.hinet.net",
     "愛奇藝": "https://www.iq.com",
+    "MyVideo": "https://www.myvideo.net.tw",
+    "KKTV": "https://www.kktv.me",
+    "CatchPlay+": "https://www.catchplay.com/tw",
+    "Viu": "https://www.viu.com",
+    "WeTV": "https://wetv.vip",
+    "巴哈姆特動畫瘋": "https://ani.gamer.com.tw",
+}
+
+PLATFORM_SEARCH_URL_TEMPLATES: Dict[str, str] = {
+    "Netflix": "https://www.netflix.com/search?q={q}",
+    "Disney+": "https://www.disneyplus.com/search?q={q}",
+    "Prime Video": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase={q}",
+    "Apple TV+": "https://tv.apple.com/tw/search?term={q}",
+    "friDay影音": "https://video.friday.tw/search?keyword={q}",
+    "LINE TV": "https://www.linetv.tw/search?q={q}",
+    "Hami Video": "https://hamivideo.hinet.net/search.do?keyword={q}",
+    "愛奇藝": "https://www.iq.com/search?query={q}",
+    "MyVideo": "https://www.myvideo.net.tw/search?keyword={q}",
+    "KKTV": "https://www.kktv.me/search?q={q}",
+    "CatchPlay+": "https://www.catchplay.com/tw/search?q={q}",
+    "Viu": "https://www.viu.com/",
+    "WeTV": "https://wetv.vip/zh-tw/search?q={q}",
 }
 
 # 爬蟲來源網址
@@ -94,11 +203,29 @@ NETFLIX_TUDUM_COUNTRIES_TSV_URL: str = (
     "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
 )
 
+# 台灣本土 OTT 公開排行榜網址
+FRIDAY_VIDEO_RANKING_URLS: List[Dict[str, str]] = [
+    {"url": "https://video.friday.tw/ranking/1", "media_type": "tv"},
+    {"url": "https://video.friday.tw/ranking/497", "media_type": "movie"},
+]
+HAMI_VIDEO_RANKING_URLS: List[Dict[str, str]] = [
+    {
+        "url": "https://hamivideo.hinet.net/more.do?type=card_vod_horizontal&key=1671&menuId=166&filterType=new&getStr=0&isNew=1&isPopular=1&isScore=1&filter=1",
+        "media_type": "tv",
+    },
+    {
+        "url": "https://hamivideo.hinet.net/more.do?type=card_vod_horizontal&key=17&menuId=171&filterType=new&getStr=0&isNew=0&isPopular=0&isScore=0&filter=1",
+        "media_type": "movie",
+    },
+]
+IQIYI_RANKING_URL: str = "https://www.iq.com/ranking?lang=zh_tw"
+LINE_TV_RANKING_URL: str = "https://www.linetv.tw/"
+
 # HTTP 請求與重試設定
 HTTP_TIMEOUT_SECONDS: int = 20
 HTTP_MAX_RETRIES: int = 3
 HTTP_BACKOFF_FACTOR: float = 1.5
-REQUEST_DELAY_SECONDS: float = 0.6
+REQUEST_DELAY_SECONDS: float = 0.25
 USER_AGENT: str = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
