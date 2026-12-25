@@ -1,0 +1,182 @@
+{
+  "updated_at": "2026-12-25T06:00:00+08:00",
+  "regions": {
+    "asia_total": "亞洲總榜",
+    "tw": "台灣",
+    "jp_kr": "日韓",
+    "sea": "東南亞"
+  },
+  "items": [
+    {
+      "id": "tmdb-tv-93405",
+      "tmdb_id": 93405,
+      "type": "tv",
+      "title_zh": "魷魚遊戲",
+      "title_orig": "오징어 게임",
+      "year": 2021,
+      "genres": ["動作冒險", "懸疑", "劇情"],
+      "tmdb_rating": 7.9,
+      "poster_url": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+      "summary": "數百名走投無路的欠債者受邀參加神秘生存遊戲，唯有贏得所有童年遊戲關卡，才能帶走高達 456 億韓元的獎金。",
+      "ranks": {
+        "asia_total": { "rank": 1, "trend": 1, "score": 59.0 },
+        "tw": { "rank": 1, "trend": 0, "score": 10.0 },
+        "jp_kr": { "rank": 1, "trend": 1, "score": 20.0 },
+        "sea": { "rank": 1, "trend": 0, "score": 29.0 }
+      },
+      "platforms": [
+        { "name": "Netflix", "rank_tw": 1, "url": "https://www.netflix.com/title/81040344" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-219246",
+      "tmdb_id": 219246,
+      "type": "tv",
+      "title_zh": "苦盡柑來遇見你",
+      "title_orig": "폭싹 속았수다",
+      "year": 2025,
+      "genres": ["劇情", "愛情"],
+      "tmdb_rating": 8.7,
+      "poster_url": "",
+      "summary": "以 1950 年代濟州島為起點，描繪叛逆女孩愛純與木訥男孩寬植跨越四季的人生旅程與深厚情感。",
+      "ranks": {
+        "asia_total": { "rank": 2, "trend": "new", "score": 53.0 },
+        "tw": { "rank": 3, "trend": "new", "score": 9.0 },
+        "jp_kr": { "rank": 2, "trend": 0, "score": 18.0 },
+        "sea": { "rank": 2, "trend": 1, "score": 26.0 }
+      },
+      "platforms": [
+        { "name": "Netflix", "rank_tw": 2, "url": "https://www.netflix.com/title/81681535" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-209867",
+      "tmdb_id": 209867,
+      "type": "anime",
+      "title_zh": "葬送的芙莉蓮",
+      "title_orig": "葬送のフリーレン",
+      "year": 2023,
+      "genres": ["動畫", "動作冒險", "奇幻"],
+      "tmdb_rating": 8.9,
+      "poster_url": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
+      "summary": "打倒魔王之後，擁有漫長壽命的精靈魔法使芙莉蓮為了更了解人類，踏上回溯勇者記憶與追尋生命意義的旅程。",
+      "ranks": {
+        "asia_total": { "rank": 3, "trend": 0, "score": 46.5 },
+        "tw": { "rank": 2, "trend": 1, "score": 9.5 },
+        "jp_kr": { "rank": 3, "trend": -1, "score": 16.0 },
+        "sea": { "rank": 3, "trend": 0, "score": 21.0 }
+      },
+      "platforms": [
+        { "name": "Netflix", "rank_tw": 4, "url": "https://www.netflix.com/title/81726714" },
+        { "name": "friDay影音", "rank_tw": 6, "url": "https://video.friday.tw/anime/detail/3124" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-126308",
+      "tmdb_id": 126308,
+      "type": "tv",
+      "title_zh": "幕府將軍",
+      "title_orig": "Shōgun",
+      "year": 2024,
+      "genres": ["劇情", "戰爭與政治"],
+      "tmdb_rating": 8.5,
+      "poster_url": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+      "summary": "西元 1600 年日本戰國末期，面臨政敵夾擊的吉井虎永與漂流至此的英國領航員相遇，牽動天下霸權的命運。",
+      "ranks": {
+        "asia_total": { "rank": 4, "trend": 1, "score": 39.2 },
+        "tw": { "rank": 5, "trend": -1, "score": 7.0 },
+        "jp_kr": { "rank": 4, "trend": 2, "score": 13.3 },
+        "sea": { "rank": 4, "trend": 1, "score": 18.9 }
+      },
+      "platforms": [
+        { "name": "Disney+", "rank_tw": 1, "url": "https://www.disneyplus.com/series/shogun/770198" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-240411",
+      "tmdb_id": 240411,
+      "type": "anime",
+      "title_zh": "膽大黨",
+      "title_orig": "ダンダダン",
+      "year": 2024,
+      "genres": ["動畫", "動作冒險", "喜劇", "科幻奇幻"],
+      "tmdb_rating": 8.6,
+      "poster_url": "",
+      "summary": "相信幽靈的少女綾瀨桃與相信外星人的少年高倉健打賭各自前往靈異地點，卻雙雙捲入超自然怪異大混戰。",
+      "ranks": {
+        "asia_total": { "rank": 5, "trend": 2, "score": 35.5 },
+        "tw": { "rank": 4, "trend": 3, "score": 8.5 },
+        "jp_kr": { "rank": 5, "trend": 1, "score": 12.0 },
+        "sea": { "rank": 5, "trend": -1, "score": 15.0 }
+      },
+      "platforms": [
+        { "name": "LINE TV", "rank_tw": 4, "url": "https://www.linetv.tw/drama/16680" },
+        { "name": "Netflix", "rank_tw": 6, "url": "https://www.netflix.com/title/81736884" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-225171",
+      "tmdb_id": 225171,
+      "type": "tv",
+      "title_zh": "照明商店",
+      "title_orig": "조명가게",
+      "year": 2024,
+      "genres": ["懸疑", "劇情", "科幻奇幻"],
+      "tmdb_rating": 8.1,
+      "poster_url": "",
+      "summary": "陰暗巷弄盡頭有一間徹夜點燈的照明商店，每晚迎來懷抱秘密與遺憾的陌生訪客，揭開生與死之間的動人羈絆。",
+      "ranks": {
+        "asia_total": { "rank": 6, "trend": null, "score": 32.2 },
+        "tw": { "rank": 7, "trend": null, "score": 6.3 },
+        "jp_kr": { "rank": 6, "trend": -2, "score": 11.2 },
+        "sea": { "rank": 6, "trend": 0, "score": 14.7 }
+      },
+      "platforms": [
+        { "name": "Disney+", "rank_tw": 2, "url": "https://www.disneyplus.com/series/light-shop/123456" }
+      ]
+    },
+    {
+      "id": "tmdb-movie-1022789",
+      "tmdb_id": 1022789,
+      "type": "movie",
+      "title_zh": "腦筋急轉彎2",
+      "title_orig": "Inside Out 2",
+      "year": 2024,
+      "genres": ["動畫", "家庭", "冒險", "喜劇"],
+      "tmdb_rating": 7.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+      "summary": "步入青春期的萊莉大腦總部突然迎來大改裝，焦焦、慕慕、羞羞與倦倦等全新情緒報到，讓原本的五位情緒措手不及。",
+      "ranks": {
+        "asia_total": { "rank": 7, "trend": -1, "score": 28.0 },
+        "tw": { "rank": 8, "trend": -2, "score": 5.6 },
+        "jp_kr": { "rank": 7, "trend": 0, "score": 9.8 },
+        "sea": { "rank": 7, "trend": -2, "score": 12.6 }
+      },
+      "platforms": [
+        { "name": "Disney+", "rank_tw": 3, "url": "https://www.disneyplus.com/movies/inside-out-2/765432" }
+      ]
+    },
+    {
+      "id": "tmdb-tv-254821",
+      "tmdb_id": 254821,
+      "type": "tv",
+      "title_zh": "影后",
+      "title_orig": "Born for the Spotlight",
+      "year": 2024,
+      "genres": ["劇情"],
+      "tmdb_rating": 8.0,
+      "poster_url": "",
+      "summary": "直擊台灣演藝圈光鮮舞台背後的殘酷現實，呈現不同世代女演員在友情、野心與夢想之間的掙扎與綻放。",
+      "ranks": {
+        "asia_total": { "rank": 8, "trend": -2, "score": 22.5 },
+        "tw": { "rank": 6, "trend": -1, "score": 6.5 },
+        "jp_kr": { "rank": 8, "trend": 1, "score": 5.0 },
+        "sea": { "rank": 8, "trend": 0, "score": 11.0 }
+      },
+      "platforms": [
+        { "name": "Hami Video", "rank_tw": 4, "url": "https://hamivideo.hinet.net/product/278901.do" },
+        { "name": "Netflix", "rank_tw": 8, "url": "https://www.netflix.com/title/81762341" }
+      ]
+    }
+  ]
+}
