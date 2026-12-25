@@ -69,11 +69,12 @@ FLIXPATROL_PLATFORMS: Dict[str, str] = {
 # 各平台加權權重（單一平台名次基礎分 = 11 - rank，再乘上此權重）
 PLATFORM_WEIGHTS: Dict[str, float] = {
     "Netflix": 1.0,
+    "巴哈姆特動畫瘋": 0.8,
     "Disney+": 0.7,
     "Prime Video": 0.6,
     "Apple TV+": 0.6,
-    # 台灣本土與亞洲區域 OTT 平台預設權重 0.5
-    "friDay影音": 0.5,
+    # 台灣本土與亞洲區域 OTT 平台權重
+    "friDay影音": 0.6,
     "LINE TV": 0.5,
     "Hami Video": 0.5,
     "愛奇藝": 0.5,
@@ -82,9 +83,11 @@ PLATFORM_WEIGHTS: Dict[str, float] = {
     "CatchPlay+": 0.5,
     "Viu": 0.5,
     "WeTV": 0.5,
-    "巴哈姆特動畫瘋": 0.5,
 }
 DEFAULT_LOCAL_OTT_WEIGHT: float = 0.5
+
+# TMDB Watch Provider Discover 為「平台片庫熱度估計」（非官方實際觀看榜），乘上校正係數避免壓過 Netflix / 動畫瘋 / friDay 真實收視榜
+TMDB_DISCOVER_WEIGHT_FACTOR: float = 0.55
 
 # TMDB 官方 Watch Provider Discover 設定（跨平台且不受機房 IP 403 阻擋）
 # 每個平台可指定已知 provider_id、動態名稱關鍵字（用於查詢 /watch/providers 補抓）與目標國家
@@ -195,6 +198,7 @@ PLATFORM_SEARCH_URL_TEMPLATES: Dict[str, str] = {
     "CatchPlay+": "https://www.catchplay.com/tw/search?q={q}",
     "Viu": "https://www.viu.com/",
     "WeTV": "https://wetv.vip/zh-tw/search?q={q}",
+    "巴哈姆特動畫瘋": "https://ani.gamer.com.tw/search.php?keyword={q}",
 }
 
 # 爬蟲來源網址
@@ -203,10 +207,14 @@ NETFLIX_TUDUM_COUNTRIES_TSV_URL: str = (
     "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
 )
 
-# 台灣本土 OTT 公開排行榜網址
+# 台灣本土 OTT 公開真實排行榜網址
+BAHAMUT_ANI_RANKING_URL: str = "https://ani.gamer.com.tw/animeList.php?sort=2"
 FRIDAY_VIDEO_RANKING_URLS: List[Dict[str, str]] = [
-    {"url": "https://video.friday.tw/ranking/1", "media_type": "tv"},
-    {"url": "https://video.friday.tw/ranking/497", "media_type": "movie"},
+    {"url": "https://video.friday.tw/ranking/1", "media_type": "tv"},       # 最多人觀看
+    {"url": "https://video.friday.tw/ranking/489", "media_type": "tv"},     # 大勢韓劇排行
+    {"url": "https://video.friday.tw/ranking/474", "media_type": "tv"},     # 跟播日劇排行
+    {"url": "https://video.friday.tw/ranking/490", "media_type": "anime"},  # 暢看新番排行
+    {"url": "https://video.friday.tw/ranking/497", "media_type": "movie"},  # 電影熱播排行
 ]
 HAMI_VIDEO_RANKING_URLS: List[Dict[str, str]] = [
     {
@@ -261,6 +269,7 @@ MAX_TW_ITEMS_PER_TYPE: Dict[str, int] = {
 MAX_TW_OUTPUT_ITEMS: int = 20
 MAX_LOCAL_OTT_GUARANTEED: int = 3
 TAIWAN_LOCAL_OTT_PLATFORMS: List[str] = [
+    "巴哈姆特動畫瘋",
     "friDay影音",
     "愛奇藝",
     "Hami Video",

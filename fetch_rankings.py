@@ -140,10 +140,13 @@ def create_http_session() -> requests.Session:
 
 SEASON_SUFFIX_PATTERN = re.compile(
     r"(?:\s*[:\-–—]\s*(?:Season|Part|Volume|Vol\.?|Series)\s*\d+.*"
+    r"|\s+(?:Season|Part|Vol\.?)\s*\d+.*"
     r"|\s*[:\-–—]\s*Limited Series.*"
     r"|\s*\((?:Season|Part|S)\s*\d+\)"
     r"|\s*[（(]\d{4}[）)]$"
-    r"|\s*第[一二三四五六七八九十\d]+[季部])$",
+    r"|\s*[（(]無刪減版[）)]$"
+    r"|\s*第[一二三四五六七八九十\d]+[季部]$"
+    r"|(?<=[\u4e00-\u9fff])[２３４５])$",
     re.IGNORECASE,
 )
 
@@ -498,13 +501,14 @@ class TMDBClient:
             "include_adult": "false",
             "page": 1,
         }
-        # 加上近期上映／播出時間窗，避免把 1990 年代常駐老片（如小鬼當家、法網遊龍）排進熱播榜
+        # 加上近期上映／首播與播出時間窗，避免把 1989～2015 常駐美劇／老片（辛普森家庭、法網遊龍、實習醫生）排進熱播榜
         if media_type == "movie":
             params["primary_release_date.gte"] = (today - timedelta(days=730)).isoformat()
             params["primary_release_date.lte"] = today.isoformat()
         else:
-            params["air_date.gte"] = (today - timedelta(days=270)).isoformat()
+            params["first_air_date.gte"] = (today - timedelta(days=365 * 5)).isoformat()
             params["first_air_date.lte"] = today.isoformat()
+            params["air_date.gte"] = (today - timedelta(days=270)).isoformat()
 
         data = self._get(f"discover/{media_type}", params=params)
         time.sleep(0.08)
@@ -1148,13 +1152,70 @@ def fetch_line_tv(session: requests.Session) -> List[RawRankEntry]:
         return []
 
 
+def parse_bahamut_ani_html(html: str, page_url: str) -> List[RawRankEntry]:
+    """Parse 巴哈姆特動畫瘋 monthly popularity chart (animeList.php?sort=2)."""
+    soup = BeautifulSoup(html, "lxml")
+    entries: List[RawRankEntry] = []
+    seen_titles: Set[str] = set()
+
+    cards = soup.select("a.theme-list-main") or soup.select('a[href*="animeRef.php"]')
+    for card in cards:
+        href = str(card.get("href") or "")
+        name_el = card.select_one(".theme-name")
+        raw_title = (
+            name_el.get_text(" ", strip=True)
+            if name_el
+            else (card.get("title") or card.get_text(" ", strip=True))
+        )
+        title = clean_ott_title(str(raw_title or ""))
+        norm = normalize_key(title)
+        if not title or len(title) < 2 or not norm or norm in seen_titles:
+            continue
+        seen_titles.add(norm)
+        entries.append(
+            RawRankEntry(
+                title=title,
+                media_type="anime",
+                platform="巴哈姆特動畫瘋",
+                country="TW",
+                rank=len(entries) + 1,
+                url=urljoin("https://ani.gamer.com.tw/", href) if href else page_url,
+                source="bahamut_ani",
+            )
+        )
+        if len(entries) >= config.MAX_RANK_PER_SOURCE:
+            break
+
+    return entries
+
+
+def fetch_bahamut_ani(session: requests.Session) -> List[RawRankEntry]:
+    """抓取巴哈姆特動畫瘋台灣月人氣排行榜（真實觀看次數排序）。"""
+    url = config.BAHAMUT_ANI_RANKING_URL
+    try:
+        resp = session.get(url, timeout=config.HTTP_TIMEOUT_SECONDS)
+        if resp.status_code != 200:
+            logger.warning("巴哈姆特動畫瘋 HTTP %s: %s", resp.status_code, url)
+            return []
+        parsed = parse_bahamut_ani_html(resp.text, url)
+        logger.info("巴哈姆特動畫瘋 fetched %d entries from %s", len(parsed), url)
+        return parsed
+    except requests.RequestException as exc:
+        logger.warning("巴哈姆特動畫瘋 request failed: %s", exc)
+        return []
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("巴哈姆特動畫瘋 parse error: %s", exc)
+        return []
+
+
 # 模組化爬蟲註冊表（新增平台僅需於此註冊即可）
 ScraperFunc = Callable[[requests.Session], List[RawRankEntry]]
 
 SCRAPER_REGISTRY: Dict[str, ScraperFunc] = {
     "netflix_tudum": fetch_netflix_tudum_rankings,
     "flixpatrol": fetch_flixpatrol_rankings,
-    # 台灣本土 OTT 平台直接爬蟲
+    # 台灣本土 OTT 平台真實榜單爬蟲
+    "bahamut_ani": fetch_bahamut_ani,
     "friday_video": fetch_friday_video,
     "hami_video": fetch_hami_video,
     "iqiyi_tw": fetch_iqiyi_tw,
@@ -1209,11 +1270,18 @@ def get_platform_weight(platform: str) -> float:
 
 def _source_url_priority(source: str) -> int:
     """Prefer direct OTT / official title URLs over generic search links."""
-    if source in ("friday_video", "hami_video", "iqiyi_tw", "line_tv", "flixpatrol"):
+    if source in ("bahamut_ani", "friday_video", "hami_video", "iqiyi_tw", "line_tv", "flixpatrol"):
         return 0
     if source == "netflix_tudum":
         return 1
     return 2
+
+
+def _source_weight_factor(source: str) -> float:
+    """Give real viewership charts full weight (1.0) and TMDB catalog estimates a calibrated factor."""
+    if source == "tmdb_discover":
+        return config.TMDB_DISCOVER_WEIGHT_FACTOR
+    return 1.0
 
 
 def aggregate_and_score(
@@ -1230,25 +1298,31 @@ def aggregate_and_score(
     )
 
     for entry in raw_entries:
-        enriched = tmdb_client.enrich(entry.title, entry.media_type, tmdb_id=entry.tmdb_id)
+        search_type = "tv" if entry.media_type == "anime" else entry.media_type
+        enriched = tmdb_client.enrich(entry.title, search_type, tmdb_id=entry.tmdb_id)
         if enriched:
             item_id = enriched["id"]
             if item_id not in items_meta:
                 items_meta[item_id] = dict(enriched)
+            if entry.media_type == "anime" and items_meta[item_id]["type"] == "tv":
+                items_meta[item_id]["type"] = "anime"
         else:
             slug = normalize_key(entry.title) or "unknown"
             item_id = f"raw-{entry.media_type}-{slug}"
             if item_id not in items_meta:
                 clean_raw = clean_title_for_search(entry.title)
+                fallback_origin = (
+                    "jp" if entry.source == "bahamut_ani" else classify_origin(title_orig=clean_raw)
+                )
                 items_meta[item_id] = {
                     "id": item_id,
                     "tmdb_id": None,
                     "type": entry.media_type,
-                    "origin": classify_origin(title_orig=clean_raw),
+                    "origin": fallback_origin,
                     "title_zh": clean_raw,
                     "title_orig": clean_raw,
                     "year": entry.year,
-                    "genres": [],
+                    "genres": ["動畫"] if entry.media_type == "anime" else [],
                     "tmdb_rating": 0.0,
                     "poster_url": "",
                     "summary": "",
@@ -1268,8 +1342,13 @@ def aggregate_and_score(
         platform_records: Dict[str, Dict[str, Any]] = {}
 
         for (country, platform), slot_entries in item_slots[item_id].items():
-            # 同一 (國家, 平台) 若同時有多來源（如官網爬蟲 + TMDB Discover），取平均基礎分避免倍增
-            avg_base = sum(compute_base_score(e.rank) for e in slot_entries) / len(slot_entries)
+            # 同一 (國家, 平台) 若同時有多來源，先優先採用真實收視榜（若無再採用 TMDB 片庫估計）
+            real_entries = [e for e in slot_entries if e.source != "tmdb_discover"]
+            effective_entries = real_entries if real_entries else slot_entries
+            avg_base = sum(
+                compute_base_score(e.rank) * _source_weight_factor(e.source)
+                for e in effective_entries
+            ) / len(effective_entries)
             weighted = avg_base * get_platform_weight(platform)
 
             region_key = config.COUNTRY_TO_REGION.get(country)
