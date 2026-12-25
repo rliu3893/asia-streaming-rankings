@@ -203,6 +203,62 @@ def build_platform_fallback_url(platform: str, title: str) -> str:
 # ---------------------------------------------------------------------------
 
 
+WEST_ORIGIN_COUNTRIES: Set[str] = {
+    "US", "GB", "CA", "AU", "NZ", "IE", "FR", "DE", "ES", "IT",
+    "NL", "BE", "SE", "NO", "DK", "FI", "CH", "AT", "PL", "CZ",
+    "PT", "MX", "BR", "AR", "CO", "RU", "UA",
+}
+SEA_ORIGIN_COUNTRIES: Set[str] = {"TH", "ID", "SG", "MY", "VN", "PH"}
+WEST_LANGUAGES: Set[str] = {"en", "fr", "de", "es", "it", "pt", "nl", "sv", "da", "no", "pl", "ru"}
+SEA_LANGUAGES: Set[str] = {"th", "id", "ms", "vi", "tl"}
+
+
+def classify_origin(
+    origin_countries: Optional[List[str]] = None,
+    original_language: str = "",
+    title_orig: str = "",
+) -> str:
+    """Classify a title's production origin into tw/kr/jp/cn_hk/sea/west/other."""
+    codes = [str(c).upper() for c in (origin_countries or []) if c]
+    if "TW" in codes:
+        return "tw"
+    if "KR" in codes:
+        return "kr"
+    if "JP" in codes:
+        return "jp"
+    if any(c in ("CN", "HK", "MO") for c in codes):
+        return "cn_hk"
+    if any(c in SEA_ORIGIN_COUNTRIES for c in codes):
+        return "sea"
+    if any(c in WEST_ORIGIN_COUNTRIES for c in codes):
+        return "west"
+
+    lang = (original_language or "").lower().strip()
+    if lang == "ko":
+        return "kr"
+    if lang == "ja":
+        return "jp"
+    if lang in ("zh", "cn"):
+        return "cn_hk"
+    if lang in SEA_LANGUAGES:
+        return "sea"
+    if lang in WEST_LANGUAGES:
+        return "west"
+
+    # 若無 TMDB 語言/國家資訊，從原文文字推斷
+    if re.search(r"[\uac00-\ud7af]", title_orig or ""):
+        return "kr"
+    if re.search(r"[\u3040-\u30ff]", title_orig or ""):
+        return "jp"
+    if re.search(r"[\u0e00-\u0e7f]", title_orig or ""):
+        return "sea"
+    if re.search(r"[\u4e00-\u9fff]", title_orig or ""):
+        return "cn_hk"
+    if re.search(r"[A-Za-z]", title_orig or ""):
+        return "west"
+    return "other"
+
+
 class TMDBClient:
     """Lightweight TMDB v3 client for zh-TW metadata enrichment and Watch Provider rankings."""
 
@@ -291,6 +347,10 @@ class TMDBClient:
             elif 10764 in genre_ids or 10767 in genre_ids:
                 display_type = "variety"
 
+        origin_countries = raw_item.get("origin_country") or []
+        original_language = str(raw_item.get("original_language") or "")
+        origin = classify_origin(origin_countries, original_language, title_orig)
+
         vote_avg = raw_item.get("vote_average")
         tmdb_rating = round(float(vote_avg), 1) if isinstance(vote_avg, (int, float)) else 0.0
 
@@ -302,6 +362,7 @@ class TMDBClient:
             "id": f"tmdb-{actual_type}-{tmdb_id}",
             "tmdb_id": tmdb_id,
             "type": display_type,
+            "origin": origin,
             "title_zh": title_zh,
             "title_orig": title_orig,
             "year": year,
@@ -368,14 +429,35 @@ class TMDBClient:
         return enriched
 
     def backfill_english_summary(self, item: Dict[str, Any]) -> None:
-        """If zh-TW summary is blank on a final ranked item, try en-US overview fallback."""
-        if not self.enabled or item.get("summary") or not item.get("tmdb_id"):
+        """Backfill blank summary (en-US) and refine movie origin_country (e.g. TW vs CN/HK)."""
+        if not self.enabled or not item.get("tmdb_id"):
+            return
+        need_summary = not item.get("summary")
+        need_origin_refine = item.get("type") == "movie" and item.get("origin") in ("cn_hk", "other")
+        if not need_summary and not need_origin_refine:
             return
         api_type = "movie" if item.get("type") == "movie" else "tv"
-        en_detail = self._get(f"{api_type}/{item['tmdb_id']}", params={"language": "en-US"})
-        overview = re.sub(r"\s+", " ", ((en_detail or {}).get("overview") or "")).strip()
-        if overview:
-            item["summary"] = overview
+        detail = self._get(f"{api_type}/{item['tmdb_id']}", params={"language": "en-US"})
+        if not detail:
+            return
+        if need_summary:
+            overview = re.sub(r"\s+", " ", (detail.get("overview") or "")).strip()
+            if overview:
+                item["summary"] = overview
+        if need_origin_refine:
+            countries = list(detail.get("origin_country") or [])
+            if not countries:
+                countries = [
+                    str(c.get("iso_3166_1") or "")
+                    for c in (detail.get("production_countries") or [])
+                    if isinstance(c, dict)
+                ]
+            if countries:
+                item["origin"] = classify_origin(
+                    countries,
+                    str(detail.get("original_language") or ""),
+                    str(item.get("title_orig") or ""),
+                )
         time.sleep(0.08)
 
     def get_region_watch_providers(self, country: str, media_type: str) -> List[Dict[str, Any]]:
@@ -1122,12 +1204,14 @@ def aggregate_and_score(
             slug = normalize_key(entry.title) or "unknown"
             item_id = f"raw-{entry.media_type}-{slug}"
             if item_id not in items_meta:
+                clean_raw = clean_title_for_search(entry.title)
                 items_meta[item_id] = {
                     "id": item_id,
                     "tmdb_id": None,
                     "type": entry.media_type,
-                    "title_zh": clean_title_for_search(entry.title),
-                    "title_orig": clean_title_for_search(entry.title),
+                    "origin": classify_origin(title_orig=clean_raw),
+                    "title_zh": clean_raw,
+                    "title_orig": clean_raw,
                     "year": entry.year,
                     "genres": [],
                     "tmdb_rating": 0.0,
@@ -1200,6 +1284,7 @@ def aggregate_and_score(
 
         item_obj = {
             **meta,
+            "origin": meta.get("origin") or classify_origin(title_orig=meta.get("title_orig", "")),
             "ranks": {
                 region: {
                     "rank": None,
@@ -1212,51 +1297,64 @@ def aggregate_and_score(
         }
         scored_items.append(item_obj)
 
-    # Step 3: 計算各區域（asia_total, tw, jp_kr, sea）名次與 trend（對比上一版）
-    for region in config.REGIONS:
-        ranked_subset = [it for it in scored_items if it["ranks"][region]["score"] > 0]
-        ranked_subset.sort(
-            key=lambda it: (
-                -it["ranks"][region]["score"],
-                -(it["tmdb_rating"] or 0.0),
-                (it["title_orig"] or "").lower(),
+    # Step 3: 依作品類別（tv / movie / anime / variety）各自獨立計算各區域（asia_total, tw, jp_kr, sea）名次與 trend，絕不混排
+    items_by_type: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for it in scored_items:
+        items_by_type[it["type"]].append(it)
+
+    for item_type, group_items in items_by_type.items():
+        for region in config.REGIONS:
+            ranked_subset = [it for it in group_items if it["ranks"][region]["score"] > 0]
+            ranked_subset.sort(
+                key=lambda it: (
+                    -it["ranks"][region]["score"],
+                    -(it["tmdb_rating"] or 0.0),
+                    (it["title_orig"] or "").lower(),
+                )
             )
+            for idx, item in enumerate(ranked_subset, start=1):
+                item["ranks"][region]["rank"] = idx
+
+                prev_region_map = (
+                    previous_ranks.get(item["id"])
+                    or (previous_ranks.get(f"tmdb_id:{item['tmdb_id']}") if item["tmdb_id"] else None)
+                    or previous_ranks.get(f"title:{normalize_key(item['title_orig'])}")
+                    or {}
+                )
+                prev_rank = prev_region_map.get(region)
+                if isinstance(prev_rank, int) and prev_rank > 0:
+                    item["ranks"][region]["trend"] = prev_rank - idx
+                else:
+                    item["ranks"][region]["trend"] = "new"
+
+    # 最終保留聯集：各類別亞洲總榜配額 ∪ 各類別台灣分區配額 ∪ 各台灣本土 OTT（friDay影音/愛奇藝/Hami Video/LINE TV）前 3 名
+    type_order = {"tv": 0, "movie": 1, "anime": 2, "variety": 3}
+    selected_ids: Set[str] = set()
+
+    for item_type, group_items in items_by_type.items():
+        asia_cap = config.MAX_ITEMS_PER_TYPE.get(item_type, 15)
+        tw_cap = config.MAX_TW_ITEMS_PER_TYPE.get(item_type, 10)
+
+        asia_sorted = sorted(
+            (it for it in group_items if it["ranks"]["asia_total"]["rank"] is not None),
+            key=lambda it: it["ranks"]["asia_total"]["rank"],
         )
-        for idx, item in enumerate(ranked_subset, start=1):
-            item["ranks"][region]["rank"] = idx
+        selected_ids.update(it["id"] for it in asia_sorted[:asia_cap])
 
-            prev_region_map = (
-                previous_ranks.get(item["id"])
-                or (previous_ranks.get(f"tmdb_id:{item['tmdb_id']}") if item["tmdb_id"] else None)
-                or previous_ranks.get(f"title:{normalize_key(item['title_orig'])}")
-                or {}
-            )
-            prev_rank = prev_region_map.get(region)
-            if isinstance(prev_rank, int) and prev_rank > 0:
-                item["ranks"][region]["trend"] = prev_rank - idx
-            else:
-                item["ranks"][region]["trend"] = "new"
-
-    # 最終保留聯集：亞洲總榜 Top 50 ∪ 台灣分區 Top 20 ∪ 各台灣本土 OTT（friDay影音/愛奇藝/Hami Video/LINE TV）前 3 名
-    scored_items.sort(
-        key=lambda it: (
-            it["ranks"]["asia_total"]["rank"] or 9999,
-            -it["ranks"]["asia_total"]["score"],
+        tw_sorted = sorted(
+            (it for it in group_items if it["ranks"]["tw"]["rank"] is not None),
+            key=lambda it: it["ranks"]["tw"]["rank"],
         )
-    )
-    selected_ids: Set[str] = {it["id"] for it in scored_items[: config.MAX_OUTPUT_ITEMS]}
+        selected_ids.update(it["id"] for it in tw_sorted[:tw_cap])
 
-    tw_ranked = sorted(
+    all_tw_ranked = sorted(
         (it for it in scored_items if it["ranks"]["tw"]["rank"] is not None),
-        key=lambda it: it["ranks"]["tw"]["rank"],
+        key=lambda it: (it["ranks"]["tw"]["rank"], -it["ranks"]["tw"]["score"]),
     )
-    selected_ids.update(it["id"] for it in tw_ranked[: config.MAX_TW_OUTPUT_ITEMS])
-
-    # 確保各台灣本土 OTT 平台在「台灣」分頁至少各有代表作（避免因權重 0.5 被跨六國大作擠出名單）
     for local_plat in config.TAIWAN_LOCAL_OTT_PLATFORMS:
         plat_tw_items = [
             it
-            for it in tw_ranked
+            for it in all_tw_ranked
             if any(p["name"] == local_plat and p["rank_tw"] is not None for p in it["platforms"])
         ]
         plat_tw_items.sort(
@@ -1274,8 +1372,15 @@ def aggregate_and_score(
         )
 
     final_items = [it for it in scored_items if it["id"] in selected_ids]
+    final_items.sort(
+        key=lambda it: (
+            type_order.get(it["type"], 99),
+            it["ranks"]["asia_total"]["rank"] or 9999,
+            -it["ranks"]["asia_total"]["score"],
+        )
+    )
 
-    # 僅針對最終入榜作品補齊空白英文簡介，兼顧品質與執行速度
+    # 僅針對最終入榜作品補齊空白英文簡介與華語電影產地精確分類
     for item in final_items:
         tmdb_client.backfill_english_summary(item)
 
@@ -1283,6 +1388,7 @@ def aggregate_and_score(
     return {
         "updated_at": ts.replace(microsecond=0).isoformat(),
         "regions": dict(config.REGIONS),
+        "origins": dict(config.ORIGIN_LABELS),
         "items": final_items,
     }
 

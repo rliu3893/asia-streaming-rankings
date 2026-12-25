@@ -232,9 +232,32 @@ USER_AGENT: str = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 
-# 榜單上限設定（保留亞洲總榜 Top 50 ∪ 台灣分區 Top 20 ∪ 各本土 OTT 台灣前 3 名）
+# 作品產地（地區分類）對照
+ORIGIN_LABELS: Dict[str, str] = {
+    "tw": "台灣",
+    "kr": "韓國",
+    "jp": "日本",
+    "cn_hk": "陸港",
+    "sea": "東南亞",
+    "west": "歐美",
+    "other": "其他",
+}
+
+# 榜單上限設定（各類別獨立排名，不混排；保留各類別亞洲總榜 + 台灣分區 + 本土 OTT 代表作）
 MAX_RANK_PER_SOURCE: int = 10
-MAX_OUTPUT_ITEMS: int = 50
+MAX_OUTPUT_ITEMS: int = 80
+MAX_ITEMS_PER_TYPE: Dict[str, int] = {
+    "tv": 25,
+    "movie": 25,
+    "anime": 15,
+    "variety": 15,
+}
+MAX_TW_ITEMS_PER_TYPE: Dict[str, int] = {
+    "tv": 15,
+    "movie": 15,
+    "anime": 10,
+    "variety": 10,
+}
 MAX_TW_OUTPUT_ITEMS: int = 20
 MAX_LOCAL_OTT_GUARANTEED: int = 3
 TAIWAN_LOCAL_OTT_PLATFORMS: List[str] = [

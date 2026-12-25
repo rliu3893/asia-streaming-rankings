@@ -61,11 +61,22 @@ h1 .thin{color:var(--region);transition:color .25s}
 .tab{min-height:38px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);
   color:var(--sub);font-weight:700;font-size:.92rem;transition:all .18s;white-space:nowrap}
 .tab[aria-selected="true"]{background:var(--accent);color:#0f1822;border-color:var(--accent)}
-.pills{display:flex;gap:5px;margin-top:7px;align-items:center;flex-wrap:nowrap}
+.pills{display:flex;gap:5px;margin-top:7px;align-items:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.pills::-webkit-scrollbar{display:none}
 .pill{min-height:34px;padding:0 12px;flex:none;white-space:nowrap;border-radius:999px;border:1px solid var(--line);
-  background:transparent;color:var(--muted);font-weight:600;font-size:.86rem;transition:all .18s}
+  background:transparent;color:var(--muted);font-weight:600;font-size:.86rem;transition:all .18s;display:inline-flex;align-items:center;gap:4px}
 .pill[aria-pressed="true"]{color:var(--region);border-color:var(--region);background:color-mix(in srgb,var(--region) 13%,transparent)}
-#count{margin-left:auto;font-size:.72rem;color:var(--muted);white-space:nowrap}
+.pill.fav-pill[aria-pressed="true"]{color:#d4b06a;border-color:rgba(212,176,106,.65);background:rgba(212,176,106,.14)}
+.pill .fcount{font-family:"JetBrains Mono",monospace;font-size:.72rem;padding:0 5px;border-radius:999px;
+  background:rgba(212,176,106,.18);color:#d4b06a}
+.subpills{display:flex;gap:5px;margin-top:6px;align-items:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.subpills::-webkit-scrollbar{display:none}
+.sublabel{flex:none;font-size:.72rem;font-weight:700;color:var(--muted);padding-right:2px;white-space:nowrap}
+.subpill{min-height:28px;padding:0 10px;flex:none;white-space:nowrap;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.02);color:var(--muted);font-weight:600;font-size:.78rem;transition:all .16s}
+.subpill[aria-pressed="true"]{color:var(--text);border-color:color-mix(in srgb,var(--region) 70%,transparent);
+  background:color-mix(in srgb,var(--region) 18%,transparent)}
+#count{margin-left:auto;padding-left:6px;flex:none;font-size:.72rem;color:var(--muted);white-space:nowrap}
 #count b{color:var(--sub)}
 
 /* ---------- cards ---------- */
@@ -75,14 +86,18 @@ h1 .thin{color:var(--region);transition:color .25s}
   transition:border-color .18s}
 .card:hover{border-color:var(--line2)}
 .card.top{border-color:color-mix(in srgb,var(--region) 38%,var(--line))}
+.card.fav-card{border-color:rgba(212,176,106,.34)}
 .rankbox{text-align:center}
 .rank{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums;
   font-size:1.55rem;font-weight:800;line-height:1;color:var(--sub)}
 .rank.r1{color:var(--gold);font-size:1.8rem}.rank.r2{color:var(--silver);font-size:1.7rem}.rank.r3{color:var(--bronze);font-size:1.65rem}
+.rank.favstar{color:#d4b06a;font-size:1.35rem}
 .trend{margin-top:5px;font-size:.72rem;font-weight:800;font-family:"JetBrains Mono",monospace;white-space:nowrap}
 .trend .up{color:var(--green)}.trend .down{color:var(--red)}.trend .flat{color:var(--muted)}
 .trend .new{display:inline-block;padding:1px 6px;border-radius:999px;background:rgba(122,162,196,.14);
   border:1px solid rgba(122,162,196,.55);color:#a9c4dc;font-size:.64rem;letter-spacing:.06em}
+.trend .off{display:inline-block;padding:1px 5px;border-radius:999px;border:1px solid var(--line2);
+  color:var(--muted);font-size:.62rem;font-weight:700}
 .poster{width:56px;height:84px;border-radius:8px;overflow:hidden;position:relative;flex:none;
   background:#0c121a;border:1px solid var(--line)}
 .poster .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -92,12 +107,17 @@ h1 .thin{color:var(--region);transition:color .25s}
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .info{min-width:0}
-.titlerow{display:flex;align-items:baseline;gap:8px}
+.titlerow{display:flex;align-items:center;gap:6px}
 .title{font-size:1.04rem;font-weight:800;line-height:1.3;min-width:0;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rating{margin-left:auto;flex:none;color:var(--gold);font-weight:800;font-size:.9rem;
   font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
 .rating small{color:var(--muted);font-weight:600;font-size:.66rem}
+.favbtn{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(255,255,255,.02);color:var(--muted);font-size:.95rem;line-height:1;
+  display:inline-grid;place-items:center;transition:all .16s}
+.favbtn:hover{border-color:rgba(212,176,106,.55);color:#d4b06a}
+.favbtn[aria-pressed="true"]{color:#d4b06a;border-color:rgba(212,176,106,.55);background:rgba(212,176,106,.15)}
 .origrow{display:flex;align-items:baseline;gap:5px;margin-top:1px}
 .year{flex:none;font-size:.76rem;color:var(--muted)}
 .orig{flex:0 1 auto;min-width:0;font-size:.76rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -112,6 +132,7 @@ h1 .thin{color:var(--region);transition:color .25s}
 .tag{font-size:.68rem;font-weight:700;color:var(--sub);border:1px solid var(--line2);
   border-radius:6px;padding:2px 7px;line-height:1.4}
 .tag.type{color:var(--region);border-color:color-mix(in srgb,var(--region) 55%,transparent)}
+.tag.origin{color:#b8cbe0;border-color:rgba(122,162,196,.4);background:rgba(122,162,196,.09)}
 .heat{display:flex;align-items:center;gap:8px;margin-top:6px}
 .heat .bar{flex:1;height:5px;border-radius:99px;background:#263242;overflow:hidden}
 .heat .fill{height:100%;border-radius:99px;background:var(--region);transition:width .4s ease}
@@ -147,7 +168,11 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
   animation:pop .22s ease}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.modal{animation:none}*{transition:none!important}}
+.m-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .m-kicker{font-size:.78rem;font-weight:800;color:var(--amber);letter-spacing:.08em}
+#mFavBtn{min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);
+  color:var(--sub);font-size:.8rem;font-weight:700;display:inline-flex;align-items:center;gap:4px;transition:all .16s}
+#mFavBtn[aria-pressed="true"]{color:#d4b06a;border-color:rgba(212,176,106,.6);background:rgba(212,176,106,.15)}
 .m-flex{display:flex;gap:16px;margin-top:14px}
 .m-poster{width:118px;height:177px;border-radius:12px;overflow:hidden;position:relative;flex:none;
   background:#0c121a;border:1px solid var(--line)}
@@ -204,8 +229,9 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
   </header>
 
   <div class="filters">
-    <nav class="tabs" id="regionTabs" aria-label="地區"></nav>
-    <div class="pills" id="typePills" aria-label="類型"></div>
+    <nav class="tabs" id="regionTabs" aria-label="榜單區域"></nav>
+    <div class="pills" id="typePills" aria-label="作品類別"></div>
+    <div class="subpills" id="originPills" aria-label="作品地區"></div>
   </div>
 
   <main>
@@ -218,7 +244,7 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
   </main>
 
   <footer>
-    綜合熱度為跨平台榜單彙整分數（滿分 100）· 點平台徽章前往觀看
+    各類別獨立排名 · 綜合熱度為跨平台榜單彙整分數（滿分 100）· 點平台徽章前往觀看
     <div class="attribution">
       <a href="https://www.themoviedb.org" target="_blank" rel="noopener noreferrer" aria-label="TMDB（The Movie Database）">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 273.42 35.52" role="img" aria-label="TMDB"><defs><linearGradient id="tmdb-gradient" y1="17.76" x2="273.42" y2="17.76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#90cea1"/><stop offset="0.56" stop-color="#3cbec9"/><stop offset="1" stop-color="#00b3e5"/></linearGradient></defs><path fill="url(#tmdb-gradient)" d="M191.85,35.37h63.9A17.67,17.67,0,0,0,273.42,17.7h0A17.67,17.67,0,0,0,255.75,0h-63.9A17.67,17.67,0,0,0,174.18,17.7h0A17.67,17.67,0,0,0,191.85,35.37ZM10.1,35.42h7.8V6.92H28V0H0v6.9H10.1Zm28.1,0H46V8.25h.1L55.05,35.4h6L70.3,8.25h.1V35.4h7.8V0H66.45l-8.2,23.1h-.1L50,0H38.2ZM89.14.12h11.7a33.56,33.56,0,0,1,8.08,1,18.52,18.52,0,0,1,6.67,3.08,15.09,15.09,0,0,1,4.53,5.52,18.5,18.5,0,0,1,1.67,8.25,16.91,16.91,0,0,1-1.62,7.58,16.3,16.3,0,0,1-4.38,5.5,19.24,19.24,0,0,1-6.35,3.37,24.53,24.53,0,0,1-7.55,1.15H89.14Zm7.8,28.2h4a21.66,21.66,0,0,0,5-.55A10.58,10.58,0,0,0,110,26a8.73,8.73,0,0,0,2.68-3.35,11.9,11.9,0,0,0,1-5.08,9.87,9.87,0,0,0-1-4.52,9.17,9.17,0,0,0-2.63-3.18A11.61,11.61,0,0,0,106.22,8a17.06,17.06,0,0,0-4.68-.63h-4.6ZM133.09.12h13.2a32.87,32.87,0,0,1,4.63.33,12.66,12.66,0,0,1,4.17,1.3,7.94,7.94,0,0,1,3,2.72,8.34,8.34,0,0,1,1.15,4.65,7.48,7.48,0,0,1-1.67,5,9.13,9.13,0,0,1-4.43,2.82V17a10.28,10.28,0,0,1,3.18,1,8.51,8.51,0,0,1,2.45,1.85,7.79,7.79,0,0,1,1.57,2.62,9.16,9.16,0,0,1,.55,3.2,8.52,8.52,0,0,1-1.2,4.68,9.32,9.32,0,0,1-3.1,3A13.38,13.38,0,0,1,152.32,35a22.5,22.5,0,0,1-4.73.5h-14.5Zm7.8,14.15h5.65a7.65,7.65,0,0,0,1.78-.2,4.78,4.78,0,0,0,1.57-.65,3.43,3.43,0,0,0,1.13-1.2,3.63,3.63,0,0,0,.42-1.8A3.3,3.3,0,0,0,151,8.6a3.42,3.42,0,0,0-1.23-1.13A6.07,6.07,0,0,0,148,6.9a9.9,9.9,0,0,0-1.85-.18h-5.3Zm0,14.65h7a8.27,8.27,0,0,0,1.83-.2,4.67,4.67,0,0,0,1.67-.7,3.93,3.93,0,0,0,1.23-1.3,3.8,3.8,0,0,0,.47-1.95,3.16,3.16,0,0,0-.62-2,4,4,0,0,0-1.58-1.18,8.23,8.23,0,0,0-2-.55,15.12,15.12,0,0,0-2.05-.15h-5.9Z"/></svg>
@@ -231,7 +257,10 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
 
 <div id="mask" role="dialog" aria-modal="true" aria-labelledby="mTitle">
   <div class="modal">
-    <div class="m-kicker">🎲 今晚就看這部</div>
+    <div class="m-head">
+      <div class="m-kicker">🎲 今晚就看這部</div>
+      <button id="mFavBtn" type="button" aria-pressed="false">☆ 收藏</button>
+    </div>
     <div class="m-flex">
       <div class="m-poster" id="mPoster"></div>
       <div class="m-info">
@@ -327,7 +356,10 @@ var MOCK_DATA = {
 
 /* ================= 常數 ================= */
 var REGION_COLORS = { asia_total:"#7aa2c4", tw:"#7aa2c4", jp_kr:"#7aa2c4", sea:"#7aa2c4" };
-var TYPE_LABELS = { all:"全部", tv:"影集", movie:"電影", anime:"動漫", variety:"綜藝" };
+var TYPE_LABELS = { tv:"影集", movie:"電影", anime:"動漫", variety:"綜藝", favorites:"收藏" };
+var ORIGIN_LABELS = {
+  all:"全部地區", tw:"台灣", kr:"韓國", jp:"日本", cn_hk:"陸港", sea:"東南亞", west:"歐美", other:"其他"
+};
 var PLATFORM_COLORS = {
   "Netflix":"#c97b7b", "Disney+":"#7f9fc4", "friDay影音":"#c2a468", "MyVideo":"#7aa8c4",
   "Hami Video":"#c4936e", "LINE TV":"#86b58e", "公視+":"#6fa8a0", "巴哈姆特動畫瘋":"#c48aa8",
@@ -335,9 +367,33 @@ var PLATFORM_COLORS = {
   "愛奇藝":"#9db57c", "WeTV":"#c4929e", "Viu":"#c9bb7a"
 };
 var POSTER_HUES = [222,16,340,262,190,36,318,150,4,205,44,128];
+var FAV_STORAGE_KEY = "asia_rankings_favs_v1";
+
+/* ================= 收藏管理（localStorage） ================= */
+function loadFavorites(){
+  try {
+    var raw = localStorage.getItem(FAV_STORAGE_KEY);
+    if (!raw) return {};
+    var parsed = JSON.parse(raw);
+    return (parsed && typeof parsed === "object" && !Array.isArray(parsed)) ? parsed : {};
+  } catch(e){ return {}; }
+}
+function saveFavorites(map){
+  try { localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify(map)); } catch(e){}
+}
 
 /* ================= 狀態 ================= */
-var state = { data:null, region:"asia_total", type:"all", query:"", isSample:false, drawnIds:[] };
+var state = {
+  data: null,
+  region: "asia_total",
+  type: "tv",
+  origin: "all",
+  query: "",
+  isSample: false,
+  drawnIds: [],
+  favs: loadFavorites(),
+  modalItemId: null
+};
 
 /* ================= 工具 ================= */
 function esc(s){
@@ -355,8 +411,72 @@ function fmtTime(iso){
   var p = function(n){ return String(n).padStart(2,"0"); };
   return d.getFullYear() + "/" + p(d.getMonth()+1) + "/" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes());
 }
+function getItemOrigin(item){
+  if (item && item.origin && ORIGIN_LABELS[item.origin]) return item.origin;
+  var orig = String((item && item.title_orig) || "");
+  if (/[\uac00-\ud7af]/.test(orig)) return "kr";
+  if (/[\u3040-\u30ff]/.test(orig)) return "jp";
+  if (/[\u0e00-\u0e7f]/.test(orig)) return "sea";
+  if (/[\u4e00-\u9fff]/.test(orig)) {
+    var plats = (item && item.platforms) || [];
+    if (plats.some(function(p){ return p.name === "公視+" || p.name === "Hami Video" || p.name === "MyVideo"; })) return "tw";
+    return "cn_hk";
+  }
+  if (/[A-Za-z]/.test(orig)) return "west";
+  return "other";
+}
+function isFav(id){
+  return !!(id && state.favs && state.favs[id]);
+}
+function favCount(){
+  return Object.keys(state.favs || {}).length;
+}
+function findItemById(id){
+  if (state.data && Array.isArray(state.data.items)) {
+    for (var i = 0; i < state.data.items.length; i++) {
+      if (state.data.items[i].id === id) return state.data.items[i];
+    }
+  }
+  return (state.favs && state.favs[id] && state.favs[id].item) ? state.favs[id].item : null;
+}
+function toggleFavorite(id){
+  if (!id) return;
+  if (isFav(id)) {
+    delete state.favs[id];
+  } else {
+    var item = findItemById(id);
+    if (!item) return;
+    state.favs[id] = {
+      savedAt: Date.now(),
+      item: {
+        id: item.id,
+        tmdb_id: item.tmdb_id,
+        type: item.type,
+        origin: getItemOrigin(item),
+        title_zh: item.title_zh,
+        title_orig: item.title_orig,
+        year: item.year,
+        genres: item.genres || [],
+        tmdb_rating: item.tmdb_rating || 0,
+        poster_url: item.poster_url || "",
+        summary: item.summary || "",
+        platforms: item.platforms || []
+      }
+    };
+  }
+  saveFavorites(state.favs);
+  syncModalFavBtn();
+  render();
+}
+function syncModalFavBtn(){
+  var btn = document.getElementById("mFavBtn");
+  if (!btn || !state.modalItemId) return;
+  var saved = isFav(state.modalItemId);
+  btn.setAttribute("aria-pressed", String(saved));
+  btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+}
 function posterHTML(item, idx){
-  var hue = POSTER_HUES[idx % POSTER_HUES.length];
+  var hue = POSTER_HUES[Math.abs(idx) % POSTER_HUES.length];
   var first = esc(String(item.title_zh || "?").charAt(0));
   var html = '<div class="ph" style="background:linear-gradient(160deg,hsl(' + hue + ',24%,27%),hsl(' + ((hue+40)%360) + ',28%,15%))">' +
     '<span class="big">' + first + '</span><span class="pt">' + esc(item.title_zh) + '</span></div>';
@@ -387,23 +507,49 @@ function platformHTML(platforms){
   }).join("");
 }
 function tagsHTML(item){
+  var originKey = getItemOrigin(item);
   var tags = ['<span class="tag type">' + esc(TYPE_LABELS[item.type] || item.type) + '</span>'];
+  if (originKey && ORIGIN_LABELS[originKey]) {
+    tags.push('<span class="tag origin">' + esc(ORIGIN_LABELS[originKey]) + '</span>');
+  }
   (item.genres || []).slice(0,2).forEach(function(g){ tags.push('<span class="tag">' + esc(g) + '</span>'); });
   return tags.join("");
 }
 
 /* ================= 篩選 ================= */
+function favoriteItems(){
+  var liveById = {};
+  if (state.data && Array.isArray(state.data.items)) {
+    state.data.items.forEach(function(it){ liveById[it.id] = it; });
+  }
+  return Object.keys(state.favs || {})
+    .map(function(id){
+      var entry = state.favs[id];
+      var live = liveById[id];
+      var item = live ? live : (entry && entry.item ? entry.item : null);
+      if (!item) return null;
+      return { item: item, savedAt: (entry && entry.savedAt) || 0, isLive: !!live };
+    })
+    .filter(Boolean)
+    .sort(function(a, b){ return b.savedAt - a.savedAt; })
+    .map(function(w){ return w.item; });
+}
+function matchesQueryAndOrigin(it){
+  if (state.origin !== "all" && getItemOrigin(it) !== state.origin) return false;
+  var q = state.query.trim().toLowerCase();
+  if (!q) return true;
+  return String(it.title_zh || "").toLowerCase().indexOf(q) >= 0 ||
+         String(it.title_orig || "").toLowerCase().indexOf(q) >= 0;
+}
 function currentPool(){
   if (!state.data) return [];
-  var q = state.query.trim().toLowerCase();
+  if (state.type === "favorites") {
+    return favoriteItems().filter(matchesQueryAndOrigin);
+  }
   return state.data.items
     .filter(function(it){ return it.ranks && it.ranks[state.region] && it.ranks[state.region].rank != null; })
-    .filter(function(it){ return state.type === "all" || it.type === state.type; })
-    .filter(function(it){
-      if (!q) return true;
-      return String(it.title_zh||"").toLowerCase().indexOf(q) >= 0 ||
-             String(it.title_orig||"").toLowerCase().indexOf(q) >= 0;
-    })
+    .filter(function(it){ return it.type === state.type; })
+    .filter(matchesQueryAndOrigin)
     .sort(function(a,b){ return a.ranks[state.region].rank - b.ranks[state.region].rank; });
 }
 
@@ -414,45 +560,98 @@ function renderFilters(){
     return '<button type="button" class="tab" role="tab" data-region="' + esc(key) + '" aria-selected="' +
       (state.region === key) + '">' + esc(regions[key]) + '</button>';
   }).join("");
+
+  var fc = favCount();
   document.getElementById("typePills").innerHTML = Object.keys(TYPE_LABELS).map(function(key){
-    return '<button type="button" class="pill" data-type="' + key + '" aria-pressed="' +
-      (state.type === key) + '">' + TYPE_LABELS[key] + '</button>';
+    var isFavTab = key === "favorites";
+    var label = isFavTab
+      ? '★ ' + TYPE_LABELS[key] + (fc > 0 ? ' <span class="fcount">' + fc + '</span>' : '')
+      : TYPE_LABELS[key];
+    return '<button type="button" class="pill' + (isFavTab ? ' fav-pill' : '') + '" data-type="' + key +
+      '" aria-pressed="' + (state.type === key) + '">' + label + '</button>';
   }).join("") + '<span id="count"></span>';
+
+  document.getElementById("originPills").innerHTML =
+    '<span class="sublabel">地區</span>' +
+    Object.keys(ORIGIN_LABELS).map(function(key){
+      return '<button type="button" class="subpill" data-origin="' + key + '" aria-pressed="' +
+        (state.origin === key) + '">' + ORIGIN_LABELS[key] + '</button>';
+    }).join("");
+
   document.documentElement.style.setProperty("--region", REGION_COLORS[state.region] || "#7aa2c4");
 }
 function render(){
   renderFilters();
   var pool = currentPool();
   var regionName = (state.data.regions || {})[state.region] || state.region;
+  var originTag = state.origin === "all" ? "" : " " + ORIGIN_LABELS[state.origin];
+  var isFavView = state.type === "favorites";
+
   document.getElementById("count").innerHTML = "<b>" + pool.length + "</b> 部";
-  document.getElementById("randomScope").textContent =
-    "· " + regionName + (state.type === "all" ? "" : " " + TYPE_LABELS[state.type]) + " " + pool.length + " 部";
+  document.getElementById("randomScope").textContent = isFavView
+    ? "· 我的收藏" + originTag + " " + pool.length + " 部"
+    : "· " + regionName + originTag + " " + TYPE_LABELS[state.type] + " " + pool.length + " 部";
+
   document.getElementById("list").innerHTML = pool.map(function(item, i){
-    var r = item.ranks[state.region];
-    /* 選單一類別時以類別內連續名次顯示（1、2、3…），不混總榜名次；選「全部」維持總榜排名 */
-    var dispRank = state.type === "all" ? r.rank : i + 1;
-    var rankCls = dispRank <= 3 ? " r" + dispRank : "";
-    var score = Math.max(0, Math.min(100, Number(r.score) || 0));
-    return '<article class="card' + (dispRank <= 3 ? " top" : "") + '">' +
-      '<div class="rankbox"><div class="rank' + rankCls + '">' + esc(dispRank) + '</div>' +
-      '<div class="trend">' + trendHTML(r.trend) + '</div></div>' +
-      '<div class="poster">' + posterHTML(item, state.data.items.indexOf(item)) + '</div>' +
+    var r = item.ranks && item.ranks[state.region];
+    var hasRank = !!(r && r.rank != null);
+    var saved = isFav(item.id);
+    var score = hasRank ? Math.max(0, Math.min(100, Number(r.score) || 0)) : 0;
+    var posterIdx = state.data.items.indexOf(item);
+    if (posterIdx < 0) posterIdx = i;
+
+    var rankBoxHTML;
+    var cardCls = "card";
+    if (isFavView) {
+      cardCls += " fav-card";
+      var subRank = hasRank
+        ? '<span class="flat">' + esc(TYPE_LABELS[item.type] || item.type) + ' #' + esc(r.rank) + '</span>'
+        : '<span class="off">已下榜</span>';
+      rankBoxHTML = '<div class="rankbox"><div class="rank favstar">★</div><div class="trend">' + subRank + '</div></div>';
+    } else {
+      /* 各類別獨立連續排名（1、2、3…），不混排也不會出現跳號 */
+      var dispRank = i + 1;
+      var rankCls = dispRank <= 3 ? " r" + dispRank : "";
+      if (dispRank <= 3) cardCls += " top";
+      rankBoxHTML = '<div class="rankbox"><div class="rank' + rankCls + '">' + esc(dispRank) + '</div>' +
+        '<div class="trend">' + trendHTML(r.trend) + '</div></div>';
+    }
+
+    return '<article class="' + cardCls + '">' +
+      rankBoxHTML +
+      '<div class="poster">' + posterHTML(item, posterIdx) + '</div>' +
       '<div class="info">' +
         '<div class="titlerow"><span class="title">' + esc(item.title_zh) + '</span>' +
-        '<span class="rating">★ ' + esc(Number(item.tmdb_rating || 0).toFixed(1)) + ' <small>TMDB</small></span></div>' +
+        '<span class="rating">★ ' + esc(Number(item.tmdb_rating || 0).toFixed(1)) + ' <small>TMDB</small></span>' +
+        '<button type="button" class="favbtn" data-fav="' + esc(item.id) + '" aria-pressed="' + saved +
+        '" aria-label="' + (saved ? '取消收藏 ' : '收藏 ') + esc(item.title_zh) + '" title="' + (saved ? '取消收藏' : '加入收藏') + '">' +
+        (saved ? '★' : '☆') + '</button></div>' +
         '<div class="origrow"><span class="orig">' + esc(item.title_orig) + '</span>' +
         (item.year ? '<span class="year">· ' + esc(item.year) + '</span>' : '') +
         '<div class="tags">' + tagsHTML(item) + '</div></div>' +
         '<div class="platheat"><div class="platforms">' + platformHTML(item.platforms) + '</div>' +
-        '<span class="score">' + score.toFixed(1) + ' <small>熱度</small></span></div>' +
-      '</div><div class="heatbar" style="width:' + score + '%"></div></article>';
+        (hasRank ? '<span class="score">' + score.toFixed(1) + ' <small>熱度</small></span>' : '') + '</div>' +
+      '</div>' + (hasRank ? '<div class="heatbar" style="width:' + score + '%"></div>' : '') + '</article>';
   }).join("");
+
   var empty = document.getElementById("empty");
   empty.classList.toggle("show", pool.length === 0);
   if (pool.length === 0) {
-    document.getElementById("emptyText").textContent = state.query
-      ? "找不到符合「" + state.query + "」的作品，換個關鍵字試試。"
-      : regionName + "的" + (state.type === "all" ? "" : TYPE_LABELS[state.type]) + "目前沒有作品上榜。";
+    if (isFavView && favCount() === 0) {
+      document.getElementById("emptyText").textContent = "目前還沒有收藏的作品，點卡片右上角的 ☆ 即可加入我的片單。";
+      document.getElementById("resetBtn").textContent = "回到影集榜";
+    } else if (state.query) {
+      document.getElementById("emptyText").textContent = "找不到符合「" + state.query + "」的作品，換個關鍵字試試。";
+      document.getElementById("resetBtn").textContent = "重設篩選";
+    } else if (isFavView) {
+      document.getElementById("emptyText").textContent = "你的收藏裡目前沒有「" + ORIGIN_LABELS[state.origin] + "」的作品。";
+      document.getElementById("resetBtn").textContent = "顯示全部收藏";
+    } else {
+      document.getElementById("emptyText").textContent =
+        regionName + "的" + (state.origin === "all" ? "" : ORIGIN_LABELS[state.origin]) +
+        TYPE_LABELS[state.type] + "目前沒有作品上榜。";
+      document.getElementById("resetBtn").textContent = "重設篩選";
+    }
   }
 }
 function applyData(data, isSample){
@@ -485,24 +684,38 @@ function draw(){
   if (!remaining.length) { state.drawnIds = []; remaining = pool; }
   var item = remaining[Math.floor(Math.random() * remaining.length)];
   state.drawnIds.push(item.id);
-  var r = item.ranks[state.region];
+  state.modalItemId = item.id;
+
+  var r = item.ranks && item.ranks[state.region];
+  var hasRank = !!(r && r.rank != null);
   var regionName = (state.data.regions || {})[state.region] || state.region;
-  document.getElementById("mPoster").innerHTML = posterHTML(item, state.data.items.indexOf(item));
-  var dispRank = state.type === "all" ? r.rank : pool.indexOf(item) + 1;
-  document.getElementById("mRank").textContent =
-    regionName + (state.type === "all" ? "" : " " + TYPE_LABELS[state.type]) + " 第 " + dispRank + " 名";
+  var posterIdx = state.data.items.indexOf(item);
+  document.getElementById("mPoster").innerHTML = posterHTML(item, posterIdx >= 0 ? posterIdx : 0);
+
+  if (state.type === "favorites") {
+    document.getElementById("mRank").textContent = hasRank
+      ? "★ 我的收藏 · " + regionName + " " + (TYPE_LABELS[item.type] || item.type) + " 第 " + r.rank + " 名"
+      : "★ 我的收藏 · " + (TYPE_LABELS[item.type] || item.type);
+  } else {
+    var dispRank = pool.indexOf(item) + 1;
+    var originPrefix = state.origin === "all" ? "" : ORIGIN_LABELS[state.origin] + " ";
+    document.getElementById("mRank").textContent =
+      regionName + " · " + originPrefix + TYPE_LABELS[state.type] + " 第 " + dispRank + " 名";
+  }
+
   document.getElementById("mTitle").textContent = item.title_zh || "";
   document.getElementById("mOrig").textContent =
     (item.title_orig || "") + (item.year ? " · " + item.year : "") +
     " · ★ " + Number(item.tmdb_rating || 0).toFixed(1) + " TMDB";
   document.getElementById("mTags").innerHTML = tagsHTML(item);
-  var score = Math.max(0, Math.min(100, Number(r.score) || 0));
+  var score = hasRank ? Math.max(0, Math.min(100, Number(r.score) || 0)) : 0;
   document.getElementById("mFill").style.width = score + "%";
-  document.getElementById("mScore").innerHTML = score.toFixed(1) + " <small>熱度</small>";
+  document.getElementById("mScore").innerHTML = hasRank ? (score.toFixed(1) + " <small>熱度</small>") : "<small>未在目前榜單</small>";
   document.getElementById("mSummary").textContent = item.summary || "";
   document.getElementById("mPlatforms").innerHTML = platformHTML(item.platforms);
   document.getElementById("poolNote").textContent =
     "目前篩選池 " + pool.length + " 部 · 本輪已抽 " + state.drawnIds.length + " 部（不重複）";
+  syncModalFavBtn();
   mask.classList.add("open");
   document.body.classList.add("locked");
   document.getElementById("againBtn").focus();
@@ -521,6 +734,18 @@ document.getElementById("typePills").addEventListener("click", function(e){
   var btn = e.target.closest("[data-type]"); if (!btn) return;
   state.type = btn.dataset.type; state.drawnIds = []; render();
 });
+document.getElementById("originPills").addEventListener("click", function(e){
+  var btn = e.target.closest("[data-origin]"); if (!btn) return;
+  state.origin = btn.dataset.origin; state.drawnIds = []; render();
+});
+document.getElementById("list").addEventListener("click", function(e){
+  var btn = e.target.closest("[data-fav]"); if (!btn) return;
+  e.preventDefault();
+  toggleFavorite(btn.dataset.fav);
+});
+document.getElementById("mFavBtn").addEventListener("click", function(){
+  if (state.modalItemId) toggleFavorite(state.modalItemId);
+});
 document.getElementById("randomBtn").addEventListener("click", draw);
 document.getElementById("againBtn").addEventListener("click", draw);
 document.getElementById("closeBtn").addEventListener("click", closeModal);
@@ -529,7 +754,10 @@ document.addEventListener("keydown", function(e){
   if (e.key === "Escape" && mask.classList.contains("open")) closeModal();
 });
 document.getElementById("resetBtn").addEventListener("click", function(){
-  state.type = "all"; state.query = ""; state.drawnIds = [];
+  if (state.type === "favorites" && favCount() === 0) {
+    state.type = "tv";
+  }
+  state.origin = "all"; state.query = ""; state.drawnIds = [];
   document.getElementById("searchInput").value = ""; render();
 });
 document.getElementById("sampleTag").addEventListener("click", loadData);
