@@ -1,0 +1,23 @@
+{
+  "name": "亞洲熱播總榜",
+  "short_name": "熱播總榜",
+  "description": "亞洲跨平台影劇熱播總榜（影集 / 電影 / 動漫 / 綜藝 / 我的收藏）",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f141b",
+  "theme_color": "#0f141b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
