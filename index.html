@@ -191,7 +191,13 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
 #closeBtn{border:1px solid var(--line2);color:var(--sub)}
 #poolNote{margin-top:10px;text-align:center;font-size:.74rem;color:var(--muted)}
 
-@media (max-width:640px){.rating small{display:none}.title{font-size:1rem}}
+@media (max-width:640px){
+  .rating small{display:none}
+  .title{font-size:1rem}
+  .origrow{flex-wrap:wrap;row-gap:4px}
+  .origrow .orig{flex:1 1 auto}
+  .origrow .tags{margin-left:0;width:100%}
+}
 @media (min-width:900px){
   .wrap{max-width:1180px}
   #list{display:grid;grid-template-columns:1fr 1fr;gap:10px}

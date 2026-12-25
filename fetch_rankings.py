@@ -306,7 +306,7 @@ class TMDBClient:
             return None
 
     def load_genres(self) -> None:
-        """Fetch zh-TW genre ID -> name mappings once per run."""
+        """Fetch zh-TW genre ID -> name mappings once per run (preserving zh-TW fallback names)."""
         if not self.enabled or self._genres_loaded:
             return
         for media_type in ("tv", "movie"):
@@ -315,7 +315,8 @@ class TMDBClient:
                 for item in data["genres"]:
                     gid = item.get("id")
                     name = item.get("name")
-                    if isinstance(gid, int) and isinstance(name, str) and name:
+                    # 已知類型優先保留內建正體中文名稱，避免 TMDB 偶爾回傳簡體（如 动作/惊悚/喜剧）
+                    if isinstance(gid, int) and isinstance(name, str) and name and gid not in FALLBACK_GENRE_MAP_ZH:
                         self._genre_maps[media_type][gid] = name
         self._genres_loaded = True
 
@@ -420,6 +421,10 @@ class TMDBClient:
             return None
 
         best = self._pick_best_candidate(results, query)
+        if best is None:
+            logger.warning("TMDB 無精確符合的候選片名，保留原始片名: title=%r (type=%s)", title, media_type)
+            self._search_cache[cache_key] = None
+            return None
         actual_type = (
             best.get("media_type") if best.get("media_type") in ("tv", "movie") else resolved_type
         )
@@ -481,10 +486,11 @@ class TMDBClient:
         media_type: str,
         limit: int = config.MAX_RANK_PER_SOURCE,
     ) -> List[Dict[str, Any]]:
-        """Fetch top popular streaming items on specific TMDB Watch Providers in a country."""
+        """Fetch top recent/active streaming items on specific TMDB Watch Providers in a country."""
         if not self.enabled or not provider_ids:
             return []
-        params = {
+        today = datetime.now(TZ_TAIPEI).date()
+        params: Dict[str, Any] = {
             "watch_region": country,
             "with_watch_providers": "|".join(str(pid) for pid in sorted(set(provider_ids))),
             "with_watch_monetization_types": "flatrate|free|ads",
@@ -492,27 +498,56 @@ class TMDBClient:
             "include_adult": "false",
             "page": 1,
         }
+        # 加上近期上映／播出時間窗，避免把 1990 年代常駐老片（如小鬼當家、法網遊龍）排進熱播榜
+        if media_type == "movie":
+            params["primary_release_date.gte"] = (today - timedelta(days=730)).isoformat()
+            params["primary_release_date.lte"] = today.isoformat()
+        else:
+            params["air_date.gte"] = (today - timedelta(days=270)).isoformat()
+            params["first_air_date.lte"] = today.isoformat()
+
         data = self._get(f"discover/{media_type}", params=params)
         time.sleep(0.08)
         return ((data or {}).get("results") or [])[:limit]
 
     @staticmethod
-    def _pick_best_candidate(results: List[Dict[str, Any]], query: str) -> Dict[str, Any]:
-        """Select the best matching TMDB result by exact title match then popularity."""
-        q_norm = query.lower().strip()
+    def _pick_best_candidate(results: List[Dict[str, Any]], query: str) -> Optional[Dict[str, Any]]:
+        """Select the best matching TMDB result: exact title match + recency + popularity.
 
-        def score_candidate(item: Dict[str, Any]) -> Tuple[int, float]:
-            names = [
+        For ultra-short titles (<= 2 chars, e.g. 'V'), require an exact title match so
+        a new title never gets mis-matched to an unrelated classic like 'V for Vendetta'.
+        """
+        q_norm = query.lower().strip()
+        current_year = datetime.now(TZ_TAIPEI).year
+
+        def parse_year(item: Dict[str, Any]) -> int:
+            d = (item.get("first_air_date") or item.get("release_date") or "").strip()
+            return int(d[:4]) if len(d) >= 4 and d[:4].isdigit() else 0
+
+        def is_exact(item: Dict[str, Any]) -> bool:
+            names = {
                 (item.get("name") or "").lower().strip(),
                 (item.get("title") or "").lower().strip(),
                 (item.get("original_name") or "").lower().strip(),
                 (item.get("original_title") or "").lower().strip(),
-            ]
-            exact = 1 if q_norm in names else 0
-            popularity = float(item.get("popularity") or 0.0)
-            return (exact, popularity)
+            }
+            return q_norm in names
 
-        return max(results[:5], key=score_candidate)
+        exact_matches = [r for r in results if is_exact(r)]
+        if len(q_norm) <= 2 and not exact_matches:
+            return None
+
+        pool = exact_matches if exact_matches else results[:8]
+
+        def score_candidate(item: Dict[str, Any]) -> Tuple[int, int, float]:
+            yr = parse_year(item)
+            # 榜單作品絕大多數為近 3 年新作，優先避免誤配 10～20 年前的同名/相似舊片
+            recent_bucket = 2 if yr >= current_year - 2 else (1 if yr >= current_year - 6 else 0)
+            popularity = float(item.get("popularity") or 0.0)
+            has_votes = 1 if (item.get("vote_count") or 0) >= 5 else 0
+            return (recent_bucket, has_votes, popularity)
+
+        return max(pool, key=score_candidate)
 
 
 # ---------------------------------------------------------------------------
