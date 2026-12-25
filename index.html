@@ -7,12 +7,12 @@
 <meta name="theme-color" content="#141517">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="熱播總榜">
+<meta name="apple-mobile-web-app-title" content="KOMA">
 <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <link rel="manifest" href="./manifest.json">
-<title>亞洲熱播總榜</title>
+<title>KOMA · 亞洲熱播總榜</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -40,8 +40,8 @@ button:active{transform:scale(.97)}
 /* ---------- header ---------- */
 header{padding:11px 0 9px}
 .hrow{display:flex;align-items:flex-start;gap:10px}
-h1{margin:0;font-size:1.32rem;font-weight:800;letter-spacing:.04em;line-height:1.15;color:#fff}
-h1 .thin{font-weight:400;color:rgba(255,255,255,.82);transition:color .25s}
+h1{margin:0;display:flex;align-items:baseline;gap:10px;font-size:1.45rem;font-weight:500;letter-spacing:.2em;line-height:1.1;color:#fff}
+h1 .thin{font-size:.78rem;font-weight:400;letter-spacing:.12em;color:rgba(255,255,255,.68);transition:color .25s}
 .meta{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:.76rem;color:var(--muted);flex-wrap:nowrap;white-space:nowrap}
 .meta .dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.72);flex:none}
 #sampleTag{display:none;align-items:center;gap:4px;min-height:26px;padding:2px 9px;border-radius:999px;
@@ -240,7 +240,7 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
       <div class="grow">
         <div class="hrow">
           <div>
-            <h1>亞洲<span class="thin">熱播</span>總榜</h1>
+            <h1>KOMA<span class="thin">亞洲熱播總榜</span></h1>
             <div class="meta">
               <span class="dot" aria-hidden="true"></span>
               <span>最後更新 <span id="updatedAt" class="mono">載入中…</span></span>
