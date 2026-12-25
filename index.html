@@ -87,6 +87,20 @@ h1 .thin{color:var(--region);transition:color .25s}
 .subpill.recent-toggle[aria-pressed="true"]{color:#a9c4dc;border-color:rgba(122,162,196,.75);
   background:rgba(122,162,196,.2)}
 .subsep{flex:none;width:1px;height:16px;background:var(--line2);margin:0 2px}
+.sortrow{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:nowrap}
+.sortpills{display:flex;align-items:center;gap:4px;flex:none}
+.sortpill{min-height:28px;padding:0 10px;flex:none;white-space:nowrap;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.02);color:var(--muted);font-weight:700;font-size:.78rem;transition:all .16s}
+.sortpill[aria-pressed="true"]{color:#0f1822;background:var(--accent);border-color:var(--accent)}
+.year-select{margin-left:auto;min-height:28px;padding:0 24px 0 10px;border-radius:999px;border:1px solid var(--line2);
+  background:var(--surface2);color:var(--sub);font-family:inherit;font-size:.78rem;font-weight:700;
+  appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%238494a8' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 9px center}
+.year-select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.year-select.active{color:#a9c4dc;border-color:rgba(122,162,196,.75);background-color:rgba(122,162,196,.18)}
+.trend .metric{color:var(--gold);font-weight:800}
+.trend .metric-yr{color:#a9c4dc;font-weight:800}
 #count{margin-left:auto;padding-left:6px;flex:none;font-size:.72rem;color:var(--muted);white-space:nowrap}
 #count b{color:var(--sub)}
 
@@ -249,6 +263,11 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
     <nav class="tabs" id="regionTabs" aria-label="榜單區域"></nav>
     <div class="pills" id="typePills" aria-label="作品類別"></div>
     <div class="subpills" id="originPills" aria-label="作品地區"></div>
+    <div class="sortrow">
+      <span class="sublabel">排序</span>
+      <div class="sortpills" id="sortPills" aria-label="排序方式"></div>
+      <select id="yearSelect" class="year-select" aria-label="年份篩選"></select>
+    </div>
   </div>
 
   <main>
@@ -412,12 +431,14 @@ function saveFavorites(map){
 }
 
 /* ================= 狀態 ================= */
+var SORT_LABELS = { heat:"熱度", rating:"評價", year:"最新" };
 var state = {
   data: null,
   region: "asia_total",
   type: "tv",
   origin: "all",
-  recentOnly: false,
+  sort: "heat",
+  yearFilter: "all",
   query: "",
   isSample: false,
   drawnIds: [],
@@ -564,15 +585,32 @@ function favoriteItems(){
     .sort(function(a, b){ return b.savedAt - a.savedAt; })
     .map(function(w){ return w.item; });
 }
-function getMinRecentYear(){
+function getRefYear(){
   var d = state.data && state.data.updated_at ? new Date(state.data.updated_at) : new Date();
-  var yr = isNaN(d.getTime()) ? new Date().getFullYear() : d.getFullYear();
-  return yr - 2;
+  return isNaN(d.getTime()) ? new Date().getFullYear() : d.getFullYear();
+}
+function getMinRecentYear(){
+  return getRefYear() - 2;
+}
+function getOlderCutoffYear(){
+  return getRefYear() - 4;
+}
+function yearFilterLabel(val){
+  if (val === "all") return "";
+  if (val === "recent3") return "近3年";
+  if (val === "older") return getOlderCutoffYear() + "前";
+  return val + "年";
 }
 function matchesQueryAndOrigin(it){
-  if (state.recentOnly) {
+  if (state.yearFilter !== "all") {
     var y = Number(it.year);
-    if (!y || y < getMinRecentYear()) return false;
+    if (state.yearFilter === "recent3") {
+      if (!y || y < getMinRecentYear()) return false;
+    } else if (state.yearFilter === "older") {
+      if (!y || y >= getOlderCutoffYear()) return false;
+    } else {
+      if (y !== Number(state.yearFilter)) return false;
+    }
   }
   if (state.origin !== "all" && getItemOrigin(it) !== state.origin) return false;
   var q = state.query.trim().toLowerCase();
@@ -580,16 +618,60 @@ function matchesQueryAndOrigin(it){
   return String(it.title_zh || "").toLowerCase().indexOf(q) >= 0 ||
          String(it.title_orig || "").toLowerCase().indexOf(q) >= 0;
 }
+function sortPool(list){
+  var copy = list.slice();
+  if (state.sort === "rating") {
+    copy.sort(function(a, b){
+      var ra = Number(a.tmdb_rating) || 0;
+      var rb = Number(b.tmdb_rating) || 0;
+      if (rb !== ra) return rb - ra;
+      var sa = (a.ranks && a.ranks[state.region] && Number(a.ranks[state.region].score)) || 0;
+      var sb = (b.ranks && b.ranks[state.region] && Number(b.ranks[state.region].score)) || 0;
+      return sb - sa;
+    });
+    return copy;
+  }
+  if (state.sort === "year") {
+    copy.sort(function(a, b){
+      var ya = Number(a.year) || 0;
+      var yb = Number(b.year) || 0;
+      if (yb !== ya) return yb - ya;
+      var sa = (a.ranks && a.ranks[state.region] && Number(a.ranks[state.region].score)) || 0;
+      var sb = (b.ranks && b.ranks[state.region] && Number(b.ranks[state.region].score)) || 0;
+      return sb - sa;
+    });
+    return copy;
+  }
+  if (state.type === "favorites") return copy;
+  copy.sort(function(a, b){
+    return a.ranks[state.region].rank - b.ranks[state.region].rank;
+  });
+  return copy;
+}
 function currentPool(){
   if (!state.data) return [];
-  if (state.type === "favorites") {
-    return favoriteItems().filter(matchesQueryAndOrigin);
-  }
-  return state.data.items
-    .filter(function(it){ return it.ranks && it.ranks[state.region] && it.ranks[state.region].rank != null; })
-    .filter(function(it){ return it.type === state.type; })
-    .filter(matchesQueryAndOrigin)
-    .sort(function(a,b){ return a.ranks[state.region].rank - b.ranks[state.region].rank; });
+  var base = state.type === "favorites"
+    ? favoriteItems().filter(matchesQueryAndOrigin)
+    : state.data.items
+        .filter(function(it){ return it.ranks && it.ranks[state.region] && it.ranks[state.region].rank != null; })
+        .filter(function(it){ return it.type === state.type; })
+        .filter(matchesQueryAndOrigin);
+  return sortPool(base);
+}
+function availableYears(){
+  var src = (state.type === "favorites" ? favoriteItems() : (state.data ? state.data.items : []));
+  var set = {};
+  var hasOlder = false;
+  var cutoff = getOlderCutoffYear();
+  src.forEach(function(it){
+    if (state.type !== "favorites" && it.type !== state.type) return;
+    var y = Number(it.year);
+    if (!y) return;
+    if (y >= cutoff) set[y] = true;
+    else hasOlder = true;
+  });
+  var years = Object.keys(set).map(Number).sort(function(a, b){ return b - a; });
+  return { years: years, hasOlder: hasOlder, cutoff: cutoff };
 }
 
 /* ================= 渲染 ================= */
@@ -612,14 +694,36 @@ function renderFilters(){
 
   var subTitle = state.type === "tv" ? "劇種" : "產地";
   document.getElementById("originPills").innerHTML =
-    '<button type="button" class="subpill recent-toggle" data-recent="1" aria-pressed="' +
-      state.recentOnly + '" title="只顯示 ' + getMinRecentYear() + ' 年以後的作品">僅近 3 年</button>' +
-    '<span class="subsep" aria-hidden="true"></span>' +
     '<span class="sublabel">' + subTitle + '</span>' +
     ORIGIN_KEYS.map(function(key){
       return '<button type="button" class="subpill" data-origin="' + key + '" aria-pressed="' +
         (state.origin === key) + '">' + esc(originLabel(key, state.type)) + '</button>';
     }).join("");
+
+  document.getElementById("sortPills").innerHTML = Object.keys(SORT_LABELS).map(function(key){
+    return '<button type="button" class="sortpill" data-sort="' + key + '" aria-pressed="' +
+      (state.sort === key) + '">' + SORT_LABELS[key] + '</button>';
+  }).join("");
+
+  var yrInfo = availableYears();
+  var yrSel = document.getElementById("yearSelect");
+  var options = [
+    '<option value="all">全部年份</option>',
+    '<option value="recent3">近 3 年 (' + getMinRecentYear() + '–' + getRefYear() + ')</option>'
+  ];
+  yrInfo.years.forEach(function(y){
+    options.push('<option value="' + y + '">' + y + ' 年</option>');
+  });
+  if (yrInfo.hasOlder) {
+    options.push('<option value="older">經典 (' + yrInfo.cutoff + ' 以前)</option>');
+  }
+  yrSel.innerHTML = options.join("");
+  if (state.yearFilter !== "all" && state.yearFilter !== "recent3" && state.yearFilter !== "older" &&
+      yrInfo.years.indexOf(Number(state.yearFilter)) < 0) {
+    state.yearFilter = "all";
+  }
+  yrSel.value = state.yearFilter;
+  yrSel.classList.toggle("active", state.yearFilter !== "all");
 
   document.documentElement.style.setProperty("--region", REGION_COLORS[state.region] || "#7aa2c4");
 }
@@ -629,13 +733,14 @@ function render(){
   var regionName = (state.data.regions || {})[state.region] || state.region;
   var curOriginLabel = originLabel(state.origin, state.type);
   var originTag = state.origin === "all" ? "" : " " + curOriginLabel;
-  var recentTag = state.recentOnly ? " 近3年" : "";
+  var yearTag = state.yearFilter === "all" ? "" : " " + yearFilterLabel(state.yearFilter);
+  var sortTag = state.sort === "heat" ? "" : " · " + SORT_LABELS[state.sort] + "序";
   var isFavView = state.type === "favorites";
 
   document.getElementById("count").innerHTML = "<b>" + pool.length + "</b> 部";
   document.getElementById("randomScope").textContent = isFavView
-    ? "· 我的收藏" + recentTag + originTag + " " + pool.length + " 部"
-    : "· " + regionName + recentTag + (state.origin === "all" ? " " + TYPE_LABELS[state.type] : originTag) + " " + pool.length + " 部";
+    ? "· 我的收藏" + yearTag + originTag + " " + pool.length + " 部"
+    : "· " + regionName + yearTag + (state.origin === "all" ? " " + TYPE_LABELS[state.type] : originTag) + sortTag + " " + pool.length + " 部";
 
   document.getElementById("list").innerHTML = pool.map(function(item, i){
     var r = item.ranks && item.ranks[state.region];
@@ -654,12 +759,21 @@ function render(){
         : '<span class="off">已下榜</span>';
       rankBoxHTML = '<div class="rankbox"><div class="rank favstar">★</div><div class="trend">' + subRank + '</div></div>';
     } else {
-      /* 各類別獨立連續排名（1、2、3…），不混排也不會出現跳號 */
+      /* 各類別獨立連續排名（1、2、3…），並依目前視角顯示趨勢／評分／年份 */
       var dispRank = i + 1;
       var rankCls = dispRank <= 3 ? " r" + dispRank : "";
       if (dispRank <= 3) cardCls += " top";
+      var subMetricHTML;
+      if (state.sort === "rating") {
+        var rt = Number(item.tmdb_rating) || 0;
+        subMetricHTML = rt > 0 ? '<span class="metric">★ ' + rt.toFixed(1) + '</span>' : '<span class="flat">無評分</span>';
+      } else if (state.sort === "year") {
+        subMetricHTML = item.year ? '<span class="metric-yr">' + esc(item.year) + '</span>' : '<span class="flat">—</span>';
+      } else {
+        subMetricHTML = trendHTML(r.trend);
+      }
       rankBoxHTML = '<div class="rankbox"><div class="rank' + rankCls + '">' + esc(dispRank) + '</div>' +
-        '<div class="trend">' + trendHTML(r.trend) + '</div></div>';
+        '<div class="trend">' + subMetricHTML + '</div></div>';
     }
 
     return '<article class="' + cardCls + '">' +
@@ -779,15 +893,15 @@ document.getElementById("typePills").addEventListener("click", function(e){
   state.type = btn.dataset.type; state.drawnIds = []; render();
 });
 document.getElementById("originPills").addEventListener("click", function(e){
-  var recentBtn = e.target.closest("[data-recent]");
-  if (recentBtn) {
-    state.recentOnly = !state.recentOnly;
-    state.drawnIds = [];
-    render();
-    return;
-  }
   var btn = e.target.closest("[data-origin]"); if (!btn) return;
   state.origin = btn.dataset.origin; state.drawnIds = []; render();
+});
+document.getElementById("sortPills").addEventListener("click", function(e){
+  var btn = e.target.closest("[data-sort]"); if (!btn) return;
+  state.sort = btn.dataset.sort; state.drawnIds = []; render();
+});
+document.getElementById("yearSelect").addEventListener("change", function(e){
+  state.yearFilter = e.target.value; state.drawnIds = []; render();
 });
 document.getElementById("list").addEventListener("click", function(e){
   var btn = e.target.closest("[data-fav]"); if (!btn) return;
@@ -808,7 +922,7 @@ document.getElementById("resetBtn").addEventListener("click", function(){
   if (state.type === "favorites" && favCount() === 0) {
     state.type = "tv";
   }
-  state.origin = "all"; state.recentOnly = false; state.query = ""; state.drawnIds = [];
+  state.origin = "all"; state.yearFilter = "all"; state.sort = "heat"; state.query = ""; state.drawnIds = [];
   document.getElementById("searchInput").value = ""; render();
 });
 document.getElementById("sampleTag").addEventListener("click", loadData);
