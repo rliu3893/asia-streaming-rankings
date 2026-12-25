@@ -275,4 +275,39 @@ TAIWAN_LOCAL_OTT_PLATFORMS: List[str] = [
     "Hami Video",
     "LINE TV",
 ]
+
+# 各產地最低保留名額（確保韓片/日片/台片不會被好萊塢大片洗出最終名單）
+MAX_PER_ORIGIN_GUARANTEED: Dict[str, int] = {
+    "movie": 5,
+    "tv": 4,
+}
+GUARANTEED_ORIGINS: List[str] = ["kr", "jp", "tw"]
+
+# 針對亞洲本土電影補抓近期高熱度串流作品（避免 TMDB 依全球熱度排序時幾乎全是好萊塢大片）
+REGIONAL_ORIGIN_DISCOVER_SPECS: List[Dict[str, object]] = [
+    {
+        "label": "韓國電影 (KR)",
+        "media_type": "movie",
+        "original_language": "ko",
+        "origin_country": "KR",
+        "countries": ["KR", "TW"],
+        "limit": 6,
+    },
+    {
+        "label": "日本電影 (JP)",
+        "media_type": "movie",
+        "original_language": "ja",
+        "origin_country": "JP",
+        "countries": ["JP", "TW"],
+        "limit": 6,
+    },
+    {
+        "label": "台灣電影 (TW)",
+        "media_type": "movie",
+        "original_language": "zh",
+        "origin_country": "TW",
+        "countries": ["TW"],
+        "limit": 6,
+    },
+]
 TARGET_COUNTRIES: List[str] = ["TW", "JP", "KR", "SG", "TH", "ID"]

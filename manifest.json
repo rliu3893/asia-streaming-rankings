@@ -4,8 +4,8 @@
   "description": "亞洲跨平台影劇熱播總榜（影集 / 電影 / 動漫 / 綜藝 / 我的收藏）",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0f141b",
-  "theme_color": "#0f141b",
+  "background_color": "#141517",
+  "theme_color": "#141517",
   "icons": [
     {
       "src": "./icons/icon-192.png",

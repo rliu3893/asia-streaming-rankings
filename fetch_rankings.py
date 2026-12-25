@@ -849,6 +849,63 @@ def fetch_tmdb_watch_provider_rankings(tmdb_client: TMDBClient) -> List[RawRankE
                         exc,
                     )
 
+    # 補充抓取近期高熱度的韓國／日本／台灣本土電影（避免全球熱度排序被好萊塢大片霸佔）
+    today = datetime.now(TZ_TAIPEI).date()
+    major_provider_ids = "8|337|119|350|159|158"  # Netflix, Disney+, Prime, Apple TV+, CatchPlay+, Viu
+    for rspec in getattr(config, "REGIONAL_ORIGIN_DISCOVER_SPECS", []):
+        media_type = str(rspec["media_type"])
+        orig_lang = str(rspec["original_language"])
+        orig_country = str(rspec["origin_country"])
+        limit = int(rspec.get("limit", 6))  # type: ignore[arg-type]
+        countries = [str(c) for c in rspec.get("countries", [])]  # type: ignore[arg-type]
+        for country in countries:
+            try:
+                params: Dict[str, Any] = {
+                    "watch_region": country,
+                    "with_watch_providers": major_provider_ids,
+                    "with_watch_monetization_types": "flatrate|free|ads",
+                    "with_original_language": orig_lang,
+                    "with_origin_country": orig_country,
+                    "primary_release_date.gte": (today - timedelta(days=730)).isoformat(),
+                    "primary_release_date.lte": today.isoformat(),
+                    "sort_by": "popularity.desc",
+                    "include_adult": "false",
+                    "page": 1,
+                }
+                data = tmdb_client._get(f"discover/{media_type}", params=params)
+                time.sleep(0.08)
+                results = ((data or {}).get("results") or [])[:limit]
+                for rank_idx, raw_item in enumerate(results, start=1):
+                    enriched = tmdb_client.build_enriched_from_raw(raw_item, media_type)
+                    # 確保原生語言／產地標籤正確
+                    if not enriched.get("origin") or enriched["origin"] in ("other", "cn_hk"):
+                        if orig_country == "TW":
+                            enriched["origin"] = "tw"
+                        elif orig_country == "KR":
+                            enriched["origin"] = "kr"
+                        elif orig_country == "JP":
+                            enriched["origin"] = "jp"
+                    title = enriched["title_zh"] or enriched["title_orig"]
+                    if not title:
+                        continue
+                    plat_name = "Netflix" if country in ("KR", "JP") else "Disney+"
+                    all_entries.append(
+                        RawRankEntry(
+                            title=title,
+                            media_type=media_type,
+                            platform=plat_name,
+                            country=country,
+                            rank=rank_idx,
+                            url=build_platform_fallback_url(plat_name, title),
+                            source="tmdb_discover",
+                            year=enriched.get("year"),
+                            tmdb_id=enriched["tmdb_id"],
+                        )
+                    )
+                    platform_totals[f"{rspec['label']}:{country}"] += 1
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("TMDB regional origin discover failed for %s [%s]: %s", rspec["label"], country, exc)
+
     logger.info("TMDB Watch Provider Discover totals: %s", dict(platform_totals))
     return all_entries
 
@@ -1484,6 +1541,18 @@ def aggregate_and_score(
         selected_ids.update(
             it["id"] for it in plat_tw_items[: config.MAX_LOCAL_OTT_GUARANTEED]
         )
+
+    # 確保韓國／日本／台灣本土電影與戲劇都有代表作保留，不被好萊塢大片洗掉
+    origin_caps = getattr(config, "MAX_PER_ORIGIN_GUARANTEED", {})
+    guaranteed_origins = getattr(config, "GUARANTEED_ORIGINS", [])
+    for item_type, origin_cap in origin_caps.items():
+        group_items = items_by_type.get(item_type, [])
+        for orig in guaranteed_origins:
+            orig_items = sorted(
+                (it for it in group_items if it.get("origin") == orig and it["ranks"]["asia_total"]["rank"] is not None),
+                key=lambda it: (it["ranks"]["asia_total"]["rank"], -(it["tmdb_rating"] or 0.0)),
+            )
+            selected_ids.update(it["id"] for it in orig_items[:origin_cap])
 
     final_items = [it for it in scored_items if it["id"] in selected_ids]
     final_items.sort(
