@@ -76,6 +76,10 @@ h1 .thin{color:var(--region);transition:color .25s}
   background:rgba(255,255,255,.02);color:var(--muted);font-weight:600;font-size:.78rem;transition:all .16s}
 .subpill[aria-pressed="true"]{color:var(--text);border-color:color-mix(in srgb,var(--region) 70%,transparent);
   background:color-mix(in srgb,var(--region) 18%,transparent)}
+.subpill.recent-toggle{color:var(--sub);border-color:var(--line2)}
+.subpill.recent-toggle[aria-pressed="true"]{color:#a9c4dc;border-color:rgba(122,162,196,.75);
+  background:rgba(122,162,196,.2)}
+.subsep{flex:none;width:1px;height:16px;background:var(--line2);margin:0 2px}
 #count{margin-left:auto;padding-left:6px;flex:none;font-size:.72rem;color:var(--muted);white-space:nowrap}
 #count b{color:var(--sub)}
 
@@ -406,6 +410,7 @@ var state = {
   region: "asia_total",
   type: "tv",
   origin: "all",
+  recentOnly: false,
   query: "",
   isSample: false,
   drawnIds: [],
@@ -552,7 +557,16 @@ function favoriteItems(){
     .sort(function(a, b){ return b.savedAt - a.savedAt; })
     .map(function(w){ return w.item; });
 }
+function getMinRecentYear(){
+  var d = state.data && state.data.updated_at ? new Date(state.data.updated_at) : new Date();
+  var yr = isNaN(d.getTime()) ? new Date().getFullYear() : d.getFullYear();
+  return yr - 2;
+}
 function matchesQueryAndOrigin(it){
+  if (state.recentOnly) {
+    var y = Number(it.year);
+    if (!y || y < getMinRecentYear()) return false;
+  }
   if (state.origin !== "all" && getItemOrigin(it) !== state.origin) return false;
   var q = state.query.trim().toLowerCase();
   if (!q) return true;
@@ -591,6 +605,9 @@ function renderFilters(){
 
   var subTitle = state.type === "tv" ? "劇種" : "產地";
   document.getElementById("originPills").innerHTML =
+    '<button type="button" class="subpill recent-toggle" data-recent="1" aria-pressed="' +
+      state.recentOnly + '" title="只顯示 ' + getMinRecentYear() + ' 年以後的作品">僅近 3 年</button>' +
+    '<span class="subsep" aria-hidden="true"></span>' +
     '<span class="sublabel">' + subTitle + '</span>' +
     ORIGIN_KEYS.map(function(key){
       return '<button type="button" class="subpill" data-origin="' + key + '" aria-pressed="' +
@@ -605,12 +622,13 @@ function render(){
   var regionName = (state.data.regions || {})[state.region] || state.region;
   var curOriginLabel = originLabel(state.origin, state.type);
   var originTag = state.origin === "all" ? "" : " " + curOriginLabel;
+  var recentTag = state.recentOnly ? " 近3年" : "";
   var isFavView = state.type === "favorites";
 
   document.getElementById("count").innerHTML = "<b>" + pool.length + "</b> 部";
   document.getElementById("randomScope").textContent = isFavView
-    ? "· 我的收藏" + originTag + " " + pool.length + " 部"
-    : "· " + regionName + (state.origin === "all" ? " " + TYPE_LABELS[state.type] : originTag) + " " + pool.length + " 部";
+    ? "· 我的收藏" + recentTag + originTag + " " + pool.length + " 部"
+    : "· " + regionName + recentTag + (state.origin === "all" ? " " + TYPE_LABELS[state.type] : originTag) + " " + pool.length + " 部";
 
   document.getElementById("list").innerHTML = pool.map(function(item, i){
     var r = item.ranks && item.ranks[state.region];
@@ -754,6 +772,13 @@ document.getElementById("typePills").addEventListener("click", function(e){
   state.type = btn.dataset.type; state.drawnIds = []; render();
 });
 document.getElementById("originPills").addEventListener("click", function(e){
+  var recentBtn = e.target.closest("[data-recent]");
+  if (recentBtn) {
+    state.recentOnly = !state.recentOnly;
+    state.drawnIds = [];
+    render();
+    return;
+  }
   var btn = e.target.closest("[data-origin]"); if (!btn) return;
   state.origin = btn.dataset.origin; state.drawnIds = []; render();
 });
@@ -776,7 +801,7 @@ document.getElementById("resetBtn").addEventListener("click", function(){
   if (state.type === "favorites" && favCount() === 0) {
     state.type = "tv";
   }
-  state.origin = "all"; state.query = ""; state.drawnIds = [];
+  state.origin = "all"; state.recentOnly = false; state.query = ""; state.drawnIds = [];
   document.getElementById("searchInput").value = ""; render();
 });
 document.getElementById("sampleTag").addEventListener("click", loadData);
