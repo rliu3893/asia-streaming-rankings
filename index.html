@@ -195,8 +195,8 @@ footer{margin-top:26px;font-size:.74rem;color:var(--muted);line-height:1.7;text-
   .rating small{display:none}
   .title{font-size:1rem}
   .origrow{flex-wrap:wrap;row-gap:4px}
-  .origrow .orig{flex:1 1 auto}
-  .origrow .tags{margin-left:0;width:100%}
+  .origrow .orig{flex:0 1 auto;max-width:calc(100% - 46px)}
+  .origrow .tags{flex:1 0 100%;margin-left:0}
 }
 @media (min-width:900px){
   .wrap{max-width:1180px}
@@ -363,9 +363,21 @@ var MOCK_DATA = {
 /* ================= 常數 ================= */
 var REGION_COLORS = { asia_total:"#7aa2c4", tw:"#7aa2c4", jp_kr:"#7aa2c4", sea:"#7aa2c4" };
 var TYPE_LABELS = { tv:"影集", movie:"電影", anime:"動漫", variety:"綜藝", favorites:"收藏" };
+var ORIGIN_KEYS = ["all", "tw", "kr", "jp", "cn_hk", "west", "sea", "other"];
 var ORIGIN_LABELS = {
-  all:"全部地區", tw:"台灣", kr:"韓國", jp:"日本", cn_hk:"陸港", sea:"東南亞", west:"歐美", other:"其他"
+  all:"全部", tw:"台劇", kr:"韓劇", jp:"日劇", cn_hk:"陸劇", west:"歐美", sea:"東南亞", other:"其他"
 };
+var ORIGIN_LABELS_BY_TYPE = {
+  tv:        { all:"全部", tw:"台劇", kr:"韓劇", jp:"日劇", cn_hk:"陸劇", west:"歐美", sea:"東南亞", other:"其他" },
+  movie:     { all:"全部", tw:"台片", kr:"韓片", jp:"日片", cn_hk:"陸港", west:"歐美", sea:"東南亞", other:"其他" },
+  anime:     { all:"全部", tw:"台灣", kr:"韓國", jp:"日漫", cn_hk:"陸漫", west:"歐美", sea:"東南亞", other:"其他" },
+  variety:   { all:"全部", tw:"台綜", kr:"韓綜", jp:"日綜", cn_hk:"陸綜", west:"歐美", sea:"東南亞", other:"其他" },
+  favorites: { all:"全部", tw:"台劇", kr:"韓劇", jp:"日劇", cn_hk:"陸劇", west:"歐美", sea:"東南亞", other:"其他" }
+};
+function originLabel(originKey, typeKey){
+  var map = ORIGIN_LABELS_BY_TYPE[typeKey] || ORIGIN_LABELS;
+  return map[originKey] || ORIGIN_LABELS[originKey] || originKey;
+}
 var PLATFORM_COLORS = {
   "Netflix":"#c97b7b", "Disney+":"#7f9fc4", "friDay影音":"#c2a468", "MyVideo":"#7aa8c4",
   "Hami Video":"#c4936e", "LINE TV":"#86b58e", "公視+":"#6fa8a0", "巴哈姆特動畫瘋":"#c48aa8",
@@ -516,7 +528,7 @@ function tagsHTML(item){
   var originKey = getItemOrigin(item);
   var tags = ['<span class="tag type">' + esc(TYPE_LABELS[item.type] || item.type) + '</span>'];
   if (originKey && ORIGIN_LABELS[originKey]) {
-    tags.push('<span class="tag origin">' + esc(ORIGIN_LABELS[originKey]) + '</span>');
+    tags.push('<span class="tag origin">' + esc(originLabel(originKey, item.type)) + '</span>');
   }
   (item.genres || []).slice(0,2).forEach(function(g){ tags.push('<span class="tag">' + esc(g) + '</span>'); });
   return tags.join("");
@@ -577,11 +589,12 @@ function renderFilters(){
       '" aria-pressed="' + (state.type === key) + '">' + label + '</button>';
   }).join("") + '<span id="count"></span>';
 
+  var subTitle = state.type === "tv" ? "劇種" : "產地";
   document.getElementById("originPills").innerHTML =
-    '<span class="sublabel">地區</span>' +
-    Object.keys(ORIGIN_LABELS).map(function(key){
+    '<span class="sublabel">' + subTitle + '</span>' +
+    ORIGIN_KEYS.map(function(key){
       return '<button type="button" class="subpill" data-origin="' + key + '" aria-pressed="' +
-        (state.origin === key) + '">' + ORIGIN_LABELS[key] + '</button>';
+        (state.origin === key) + '">' + esc(originLabel(key, state.type)) + '</button>';
     }).join("");
 
   document.documentElement.style.setProperty("--region", REGION_COLORS[state.region] || "#7aa2c4");
@@ -590,13 +603,14 @@ function render(){
   renderFilters();
   var pool = currentPool();
   var regionName = (state.data.regions || {})[state.region] || state.region;
-  var originTag = state.origin === "all" ? "" : " " + ORIGIN_LABELS[state.origin];
+  var curOriginLabel = originLabel(state.origin, state.type);
+  var originTag = state.origin === "all" ? "" : " " + curOriginLabel;
   var isFavView = state.type === "favorites";
 
   document.getElementById("count").innerHTML = "<b>" + pool.length + "</b> 部";
   document.getElementById("randomScope").textContent = isFavView
     ? "· 我的收藏" + originTag + " " + pool.length + " 部"
-    : "· " + regionName + originTag + " " + TYPE_LABELS[state.type] + " " + pool.length + " 部";
+    : "· " + regionName + (state.origin === "all" ? " " + TYPE_LABELS[state.type] : originTag) + " " + pool.length + " 部";
 
   document.getElementById("list").innerHTML = pool.map(function(item, i){
     var r = item.ranks && item.ranks[state.region];
@@ -650,12 +664,11 @@ function render(){
       document.getElementById("emptyText").textContent = "找不到符合「" + state.query + "」的作品，換個關鍵字試試。";
       document.getElementById("resetBtn").textContent = "重設篩選";
     } else if (isFavView) {
-      document.getElementById("emptyText").textContent = "你的收藏裡目前沒有「" + ORIGIN_LABELS[state.origin] + "」的作品。";
+      document.getElementById("emptyText").textContent = "你的收藏裡目前沒有「" + curOriginLabel + "」的作品。";
       document.getElementById("resetBtn").textContent = "顯示全部收藏";
     } else {
       document.getElementById("emptyText").textContent =
-        regionName + "的" + (state.origin === "all" ? "" : ORIGIN_LABELS[state.origin]) +
-        TYPE_LABELS[state.type] + "目前沒有作品上榜。";
+        regionName + "目前沒有「" + (state.origin === "all" ? TYPE_LABELS[state.type] : curOriginLabel) + "」上榜。";
       document.getElementById("resetBtn").textContent = "重設篩選";
     }
   }
@@ -704,9 +717,9 @@ function draw(){
       : "★ 我的收藏 · " + (TYPE_LABELS[item.type] || item.type);
   } else {
     var dispRank = pool.indexOf(item) + 1;
-    var originPrefix = state.origin === "all" ? "" : ORIGIN_LABELS[state.origin] + " ";
+    var scopeLabel = state.origin === "all" ? TYPE_LABELS[state.type] : originLabel(state.origin, state.type);
     document.getElementById("mRank").textContent =
-      regionName + " · " + originPrefix + TYPE_LABELS[state.type] + " 第 " + dispRank + " 名";
+      regionName + " · " + scopeLabel + " 第 " + dispRank + " 名";
   }
 
   document.getElementById("mTitle").textContent = item.title_zh || "";
