@@ -232,7 +232,15 @@ USER_AGENT: str = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 
-# 榜單上限設定
+# 榜單上限設定（保留亞洲總榜 Top 50 ∪ 台灣分區 Top 20 ∪ 各本土 OTT 台灣前 3 名）
 MAX_RANK_PER_SOURCE: int = 10
 MAX_OUTPUT_ITEMS: int = 50
+MAX_TW_OUTPUT_ITEMS: int = 20
+MAX_LOCAL_OTT_GUARANTEED: int = 3
+TAIWAN_LOCAL_OTT_PLATFORMS: List[str] = [
+    "friDay影音",
+    "愛奇藝",
+    "Hami Video",
+    "LINE TV",
+]
 TARGET_COUNTRIES: List[str] = ["TW", "JP", "KR", "SG", "TH", "ID"]

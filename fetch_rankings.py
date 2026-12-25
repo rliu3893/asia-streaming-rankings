@@ -818,18 +818,28 @@ def parse_hami_video_html(
     entries: List[RawRankEntry] = []
     seen_titles: Set[str] = set()
 
-    # Hami Video 卡片通常包含 /product/ 連結或帶 alt 的縮圖
-    candidates = soup.select('a[href*="product/"], a[href*="vod/"], .card a, .vodList a')
+    # Hami Video 卡片通常包含 product/ 或 vod/ 連結、data-title 屬性或帶 alt 的縮圖
+    candidates = soup.select(
+        'a[href*="product"], a[href*="vod"], a[href*="content"], '
+        '.card a, .vodList a, .vod-card a, .list_box a'
+    )
+    skip_labels = {
+        "更多", "最新", "人氣", "評分", "推薦", "影劇館+", "影劇館⁺", "戲劇", "電影",
+        "動漫", "兒童", "登入", "免費看", "搜尋", "首頁", "排行榜",
+    }
     for link in candidates:
         href = str(link.get("href") or "")
+        if "more.do" in href or href.startswith("#") or href.startswith("javascript"):
+            continue
         img = link.find("img")
         raw_title = (
-            link.get("title")
+            link.get("data-title")
+            or link.get("title")
             or (img.get("alt") if img and img.get("alt") else "")
             or link.get_text(" ", strip=True)
         )
         title = clean_ott_title(str(raw_title or ""))
-        if not title or len(title) < 2 or title in ("更多", "最新", "人氣", "評分", "推薦"):
+        if not title or len(title) < 2 or title in skip_labels:
             continue
         norm = normalize_key(title)
         if not norm or norm in seen_titles:
@@ -1227,16 +1237,45 @@ def aggregate_and_score(
             else:
                 item["ranks"][region]["trend"] = "new"
 
-    # 最終依亞洲總榜排序並截斷至 MAX_OUTPUT_ITEMS
+    # 最終保留聯集：亞洲總榜 Top 50 ∪ 台灣分區 Top 20 ∪ 各台灣本土 OTT（friDay影音/愛奇藝/Hami Video/LINE TV）前 3 名
     scored_items.sort(
         key=lambda it: (
             it["ranks"]["asia_total"]["rank"] or 9999,
             -it["ranks"]["asia_total"]["score"],
         )
     )
-    final_items = scored_items[: config.MAX_OUTPUT_ITEMS]
+    selected_ids: Set[str] = {it["id"] for it in scored_items[: config.MAX_OUTPUT_ITEMS]}
 
-    # 僅針對最終入榜的 Top 50 作品補齊空白英文簡介，兼顧品質與執行速度
+    tw_ranked = sorted(
+        (it for it in scored_items if it["ranks"]["tw"]["rank"] is not None),
+        key=lambda it: it["ranks"]["tw"]["rank"],
+    )
+    selected_ids.update(it["id"] for it in tw_ranked[: config.MAX_TW_OUTPUT_ITEMS])
+
+    # 確保各台灣本土 OTT 平台在「台灣」分頁至少各有代表作（避免因權重 0.5 被跨六國大作擠出名單）
+    for local_plat in config.TAIWAN_LOCAL_OTT_PLATFORMS:
+        plat_tw_items = [
+            it
+            for it in tw_ranked
+            if any(p["name"] == local_plat and p["rank_tw"] is not None for p in it["platforms"])
+        ]
+        plat_tw_items.sort(
+            key=lambda it: (
+                min(
+                    p["rank_tw"]
+                    for p in it["platforms"]
+                    if p["name"] == local_plat and p["rank_tw"] is not None
+                ),
+                it["ranks"]["tw"]["rank"] or 9999,
+            )
+        )
+        selected_ids.update(
+            it["id"] for it in plat_tw_items[: config.MAX_LOCAL_OTT_GUARANTEED]
+        )
+
+    final_items = [it for it in scored_items if it["id"] in selected_ids]
+
+    # 僅針對最終入榜作品補齊空白英文簡介，兼顧品質與執行速度
     for item in final_items:
         tmdb_client.backfill_english_summary(item)
 
