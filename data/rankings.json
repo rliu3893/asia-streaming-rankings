@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:55:03+08:00",
+ "updated_at": "2026-12-26T22:12:49+08:00",
  "regions": {
   "asia_total": "亞洲總榜",
   "tw": "台灣",
@@ -30,7 +30,7 @@
      "score": 23.7
     },
     "tw": {
-     "rank": 2,
+     "rank": 1,
      "trend": 0,
      "score": 10.9
     },
@@ -59,52 +59,6 @@
    ]
   },
   {
-   "id": "tmdb-tv-37854",
-   "tmdb_id": 37854,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "航海王",
-   "title_orig": "ワンピース",
-   "year": 1999,
-   "genres": [
-    "动作冒险",
-    "喜剧",
-    "动画"
-   ],
-   "tmdb_rating": 8.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg",
-   "summary": "有財富、名聲、勢力、擁有世界上的一切的「海賊王」哥爾·D·羅傑在即將遭到處刑前說了一段話：「想要我的財寶嗎？想要的話可以全部給你。去找吧！我把所有的財寶都放在那裡！」後來世界上的人們將這個寶藏稱作「大秘寶」（ONE PIECE），為了爭奪大秘寶「ONE PIECE」，而先後爭相出海成為海賊，因此造就了「大海賊時代」。主角蒙其·D·魯夫為了要實現與紅髮傑克的約定而出海，在遙遠的路途上找尋著志同道合的夥伴，進入「偉大的航道」，目標是得到「ONE PIECE」與成為「海賊王」。",
-   "ranks": {
-    "asia_total": {
-     "rank": 2,
-     "trend": 0,
-     "score": 23.4
-    },
-    "tw": {
-     "rank": 3,
-     "trend": 0,
-     "score": 10.7
-    },
-    "jp_kr": {
-     "rank": 2,
-     "trend": 0,
-     "score": 8.8
-    },
-    "sea": {
-     "rank": 2,
-     "trend": 0,
-     "score": 5.9
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
    "id": "tmdb-tv-46260",
    "tmdb_id": 46260,
    "type": "anime",
@@ -122,14 +76,65 @@
    "summary": "一隻名為九尾妖狐的強大魔獸襲擊了忍者五大國之一的火之國木葉忍者村。為了解決這場災難，木葉忍者村的首領「第四代火影」將九尾妖狐封印在剛出生的兒子漩渦鳴人體內，讓鳴人成為九尾妖狐的祭品之力；鳴人的父親在戰鬥中殉職身亡，而原本已經退休的第三代火影則再次成為木葉忍者村的領導者。鳴人從小就被木葉忍者村的村民們視為破壞村子奪走無數人命的九尾妖狐的化身而無視並排擠他。由於第三代火影禁止任何人提及這起事件，鳴人對於九尾妖狐一無所知，因此鳴人為了得到大家的認同而以成為歷代最強的火影為目標。直到12年後，背叛村子的忍者水木向鳴人透露了真相。隨後鳴人在戰鬥中擊敗了水木，得到他的老師伊魯卡的認同。\n\n不久之後，鳴人終於成為一名忍者，與他視為競爭對手的宇智波佐助以及暗戀的春野櫻一起組成了由上忍旗木卡卡西帶領的第七班。佐助是宇智波一族的倖存者，在小時候，他的哥哥宇智波鼬將除了自己以外的族人全部殺死，自從那時候起佐助就以殺死哥哥為目標；小櫻是喜歡佐助的少女；卡卡西是木葉忍者村第一的高手，人稱「寫輪眼的卡卡西」。鳴人在第七班開始忍者的生涯並執行各式各樣的任務。\n\n第七班在經過數次任務，包括在波之國進行的重大任務之後，卡卡西認同第七班能參加可以晉升到中忍級別並執行困難任務的中忍考試。在考試期間，被通緝的逃亡忍者大蛇丸入侵了木葉忍者村並殺死了第三代火影。傳說的三忍之一的自來也拒絕擔任「第五代火影」的職位，並與鳴人一同尋找了他所推薦適合擔任「第五代火影」的綱手。中間與尋求鋼手治療自己的大蛇丸發生衝突並得知大蛇丸之所以想得到佐助是因為佐助所擁有的寫輪眼的力量。\n\n在尋找綱手的過程中，遇到目的是九尾妖狐的「曉」的成員宇智波鼬與干柿鬼鮫，而鼬是屠殺宇智波一族的兇手，佐助遇到鼬想要為一族復仇不成反被打成重傷。對此感到無力的佐助離開村子而前去找大蛇丸尋求能殺死鼬的力量。在佐助離開村子時小櫻前去處阻止卻被打暈，鋼手從小櫻得知事情經過後派出包含鳴人在內的五名忍者找回佐助，但是鳴人最後還是無法奪回佐助。鳴人與小櫻還是不放棄佐助。為了三年後能將佐助帶回木葉忍者村，鳴人成為自來也的徒弟並離開木葉忍者村進行修行之旅，而小櫻則成為綱手的徒弟。",
    "ranks": {
     "asia_total": {
-     "rank": 3,
+     "rank": 2,
      "trend": 0,
      "score": 23.2
     },
     "tw": {
-     "rank": 4,
+     "rank": 3,
      "trend": 0,
      "score": 10.7
+    },
+    "jp_kr": {
+     "rank": 2,
+     "trend": 0,
+     "score": 8.7
+    },
+    "sea": {
+     "rank": 2,
+     "trend": 0,
+     "score": 5.8
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    },
+    {
+     "name": "LINE TV",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/46260-naruto/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-37854",
+   "tmdb_id": 37854,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "航海王",
+   "title_orig": "ワンピース",
+   "year": 1999,
+   "genres": [
+    "动作冒险",
+    "喜剧",
+    "动画"
+   ],
+   "tmdb_rating": 8.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg",
+   "summary": "有財富、名聲、勢力、擁有世界上的一切的「海賊王」哥爾·D·羅傑在即將遭到處刑前說了一段話：「想要我的財寶嗎？想要的話可以全部給你。去找吧！我把所有的財寶都放在那裡！」後來世界上的人們將這個寶藏稱作「大秘寶」（ONE PIECE），為了爭奪大秘寶「ONE PIECE」，而先後爭相出海成為海賊，因此造就了「大海賊時代」。主角蒙其·D·魯夫為了要實現與紅髮傑克的約定而出海，在遙遠的路途上找尋著志同道合的夥伴，進入「偉大的航道」，目標是得到「ONE PIECE」與成為「海賊王」。",
+   "ranks": {
+    "asia_total": {
+     "rank": 3,
+     "trend": 0,
+     "score": 23.0
+    },
+    "tw": {
+     "rank": 4,
+     "trend": 0,
+     "score": 10.6
     },
     "jp_kr": {
      "rank": 3,
@@ -147,11 +152,6 @@
      "name": "Netflix",
      "rank_tw": null,
      "url": "https://www.netflix.com"
-    },
-    {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/46260-naruto/watch?locale=TW"
     }
    ]
   },
@@ -268,52 +268,6 @@
    ]
   },
   {
-   "id": "tmdb-tv-220542",
-   "tmdb_id": 220542,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "藥師少女的獨語",
-   "title_orig": "薬屋のひとりごと",
-   "year": 2023,
-   "genres": [
-    "动画",
-    "悬疑",
-    "剧情"
-   ],
-   "tmdb_rating": 8.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/woiIhg5ccepHROYWRjy9A0f562A.jpg",
-   "summary": "出身煙花巷的貓貓是善於推理和具豐富藥理知識的少女，原本在煙花巷擔任藥師，但由於外出採藥時遭人口販子拐賣至後宮作下級侍女（宮女），意外被管理後宮的宦官壬氏發現其才能。憑藉自身的學識和技能，貓貓在勾心鬥角的宮廷中排憂解難、逐漸建立人脈對宮廷產生影響力，也發掘出宮廷裡不為人知的一面。",
-   "ranks": {
-    "asia_total": {
-     "rank": 6,
-     "trend": 0,
-     "score": 22.2
-    },
-    "tw": {
-     "rank": 1,
-     "trend": 0,
-     "score": 11.1
-    },
-    "jp_kr": {
-     "rank": 19,
-     "trend": 0,
-     "score": 7.7
-    },
-    "sea": {
-     "rank": 19,
-     "trend": 0,
-     "score": 5.3
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 5,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
    "id": "tmdb-tv-31911",
    "tmdb_id": 31911,
    "type": "anime",
@@ -332,7 +286,7 @@
    "summary": "背景設定在鍊金術相當發達的世界。愛德華·愛力克和他的弟弟阿爾馮斯十分思念亡故的母親，為了再次見到母親的微笑，而進行鍊金術中最大的禁忌「人體鍊成」──亦即讓死者復活的鍊成術──可是鍊成失敗時的反彈效應，愛德付出「過路費」左腳、阿爾則失去全身。為救回弟弟，愛德犧牲自己的右臂作為代價，將弟弟的靈魂固定在一副鎧甲上；而失去的右臂和左腿則由鋼製義肢「機械鎧」來替代，因此在取得國家鍊金術師資格時、大總統給予「鋼」的稱號，人們稱之為「鋼之鍊金術師」。大陸曆（相當於公曆）1911年，愛力克兄弟為取回他們所失去的一切，開始踏上了旅程。",
    "ranks": {
     "asia_total": {
-     "rank": 7,
+     "rank": 6,
      "trend": 0,
      "score": 21.9
     },
@@ -383,7 +337,7 @@
    "summary": "在東京街頭，一切成謎的吃人怪人「喰種」正悄悄在人類世界擴張他們的勢力。\n\n平凡的大學生金木研因為遭到喰種獵食而性命垂危，醫生為他進行了器官移植手術，但是器官提供者其實是獵食他的喰種。在病床上醒來的金木很快就感覺到身體不對勁，原本記憶中美味的食物全都走味到難以下嚥。\n\n一開始，即使好幾天不吃東西他也不會餓，但不久，激烈的空腹感開始折磨他。當他意識到，能引起他食慾的對象只剩下街上擦身而過的男男女女，他絕望的日子也就此開始──",
    "ranks": {
     "asia_total": {
-     "rank": 8,
+     "rank": 7,
      "trend": 0,
      "score": 21.8
     },
@@ -434,7 +388,7 @@
    "summary": "每一個人，都有不能展現給任何人看的一面──這是個世界各國都在檯面下進行激烈情報戰的時代。東國與西國，兩國之間已持續冷戰了十多年。隸屬於西國情報局對東課〈WISE〉的幹練間諜〈黃昏〉，被指派一項極機密任務，奉命接近威脅東西和平的危險人物，要刺探出東國國家統一黨黨魁──唐納文‧戴斯蒙德的戰爭計畫。其任務名為──行動代號〈梟〉。任務內容是：「在一週內組好家庭，並潛入戴斯蒙德兒子所就讀的名校。」於是〈黃昏〉扮起精神科醫生──洛伊德‧佛傑，開始組織家庭。然而，他找到的女兒‧安妮亞是會讀心的超能力者，妻子‧約兒則是位暗殺者！由於利害一致，三人便互相隱瞞真實身分，並展開共同生活。世界的和平，就這樣被託付給狀況百出的臨時家庭──",
    "ranks": {
     "asia_total": {
-     "rank": 9,
+     "rank": 8,
      "trend": 0,
      "score": 21.7
     },
@@ -500,7 +454,7 @@
    "summary": "在現世，死神朽木露琪亞突然闖進了從小就有強大靈力的少年—黑崎一護的臥室，緊接著一隻名為虛的怪物攻擊了一護的家人，一護和露琪亞一起投入了消滅虛的戰鬥中。露琪亞在戰鬥中受傷並無法行動，所以她只得把斬魄刀插進一護的身體裡，藉此把死神的靈力給一護，讓他變成一位死神。從此，擁有了「為了守護」所需力量的少年，他的生活，發生了翻天覆地的變化……",
    "ranks": {
     "asia_total": {
-     "rank": 10,
+     "rank": 9,
      "trend": 0,
      "score": 21.7
     },
@@ -546,7 +500,7 @@
    "summary": "故事主怎是一個名叫小智的男孩，今年剛滿10歲，住在真新鎮中，與母親相依為命。原來在那裡，任何人只要一滿十歲，就可以獲得神奇寶貝使用執照，並從神奇寶貝博士大木博士手中領取一隻神奇寶貝。小智為了要成為一流的神奇寶貝大師，而必須踏上修行的旅程接受考驗，不料出發的當天，小智卻因為睡懶覺而誤了時間，比其他人晚了一步，好不容易從博士那裡領來沒人要的「皮卡丘」，誰知「皮卡丘」卻難以照料又特別固執。就在前往下一站常盤市的途中，他們遇上了麻煩！皮卡丘被野生神奇寶貝襲擊，危在旦夕……成功是必須靠團隊的努力與默契……就這樣，小智和皮卡丘就此展開他們艱辛的冒險旅程……",
    "ranks": {
     "asia_total": {
-     "rank": 11,
+     "rank": 10,
      "trend": 0,
      "score": 21.6
     },
@@ -592,7 +546,7 @@
    "summary": "《獵人×獵人》（Hunter x Hunter）劇情圍繞著少年小傑為了尋找下落不明的傳奇獵人父親金·富力士，而立志成為獵人並踏上冒險旅程的故事，他結識了摯友奇犽、酷拉皮卡與雷歐力等夥伴，一起經歷了包括獵人試験、天空競技場、友克鑫市的幻影旅團篇、貪婪之島、嵌合蟻篇等章節，探索未知世界、挑戰強大敵人、解開身世之謎，並學習和運用「念能力」來成長，最終揭示了關於獵人世界的廣闊與黑暗",
    "ranks": {
     "asia_total": {
-     "rank": 12,
+     "rank": 11,
      "trend": 0,
      "score": 21.6
     },
@@ -643,7 +597,7 @@
    "summary": "2000年，一個科學探險隊在南極洲針對被稱作「第一使徒」亞當的「光之巨人」進行探險。在對其進行接觸實驗時，「光之巨人」自毀，從而發生了「第二次衝擊」，還導致到世界大戰。最後，世界人口減半，地軸偏轉、氣候改變。根據對「第二次衝擊」的調查，聯合國在日本箱根成立人工進化研究所（即GEHIRN）從事EVA（指機器人）的發展研究，後GEHIRN利用在人工進化研究所下方發現的巨大空洞建造了總部。 另一方面，聯合國屬下的秘密組織SEELE為了使人類進化，開始實行人類補完計劃，就是將所有人的靈魂匯集在一起，通過中和每個人的AT力場，使每個人回歸LCL之海。\n\n2004年，EVA初號機進行啟動試驗時發生事故，碇真嗣的母親碇唯消失，碇源堂開始執行「碇源堂版本的人類補完計劃」。2010年，GEHIRN被改建成NERV。\n\n在2015年，十五年被稱為第二次衝擊的全球大災難後，根據SEELE人類補完計劃劇本的安排，一種不明巨型生物「使徒 」開始在日本登陸，並向NERV總部進攻。 NERV組織EVA消滅使徒。碇真嗣被他日益疏遠的父親碇源堂，特別準軍事部隊NERV主任召集到未來城市東京3 。真嗣見證了NERV與使徒的作戰：在死海古卷中預言將會覺醒的一種巨型怪物。 NERV的新世紀福音戰士生物機器，能同步到飛行員的神經系統，是人類用以消滅使徒的唯一武器。 NERV官葛城美里接引真嗣進入NERV地下複雜的碉堡，真嗣在他的父親壓力下駕駛一號機與使徒對抗。在沒有受過任何訓練的情況下，真嗣是在戰鬥中很快不堪重負，導致新世紀福音戰士進入狂亂的狀態，並以殘酷野蠻的方式自己殺死使徒。\n\n接著碇真嗣並結識綾波零等人。在NERV與使徒作戰的同時，碇源堂秘密地執行他自己的計劃。隨著時間推移，碇源堂的計劃逐漸被SEELE發現，NERV與SEELE產生了矛盾並不斷惡化。這一矛盾在電視版中沒有得到解決。在劇場版中，NERV於SEELE的矛盾激化，SEELE訛稱NERV企圖引發第三次衝擊，挑動國聯派出軍隊抹殺NERV，在國聯部隊占領了NERV後，SEELE發動了人類補完計畫。",
    "ranks": {
     "asia_total": {
-     "rank": 13,
+     "rank": 12,
      "trend": 0,
      "score": 21.6
     },
@@ -690,7 +644,7 @@
    "summary": "在貪墨成風的反烏托邦世界中，四處都是生化改造植入體。一個在街頭長大的魯莽天才少年努力想成為邊緣行者：拿錢辦事的法外之徒。",
    "ranks": {
     "asia_total": {
-     "rank": 14,
+     "rank": 13,
      "trend": 0,
      "score": 21.6
     },
@@ -736,7 +690,7 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 15,
+     "rank": 14,
      "trend": 0,
      "score": 21.5
     },
@@ -783,7 +737,7 @@
    "summary": "史派克和傑特是駕駛飛船Bebop號在宇宙中以捉拿逃犯獲取獎金為生的賞金獵人。兩人在星際間的旅程中，結識了身負巨債、嗜財如命的美女菲和電腦神童艾德，並收養了擁有高智商的數據狗愛因。從此，四人一狗遊蕩在廣闊的宇宙之中，在自己與他人的生活中經歷著種種悲歡離合，也尋找著各自的過去。",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
      "score": 21.5
     },
@@ -807,6 +761,52 @@
     {
      "name": "Netflix",
      "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-220542",
+   "tmdb_id": 220542,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "藥師少女的獨語",
+   "title_orig": "薬屋のひとりごと",
+   "year": 2023,
+   "genres": [
+    "动画",
+    "悬疑",
+    "剧情"
+   ],
+   "tmdb_rating": 8.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/woiIhg5ccepHROYWRjy9A0f562A.jpg",
+   "summary": "出身煙花巷的貓貓是善於推理和具豐富藥理知識的少女，原本在煙花巷擔任藥師，但由於外出採藥時遭人口販子拐賣至後宮作下級侍女（宮女），意外被管理後宮的宦官壬氏發現其才能。憑藉自身的學識和技能，貓貓在勾心鬥角的宮廷中排憂解難、逐漸建立人脈對宮廷產生影響力，也發掘出宮廷裡不為人知的一面。",
+   "ranks": {
+    "asia_total": {
+     "rank": 16,
+     "trend": 0,
+     "score": 21.4
+    },
+    "tw": {
+     "rank": 2,
+     "trend": 0,
+     "score": 10.7
+    },
+    "jp_kr": {
+     "rank": 19,
+     "trend": 0,
+     "score": 7.4
+    },
+    "sea": {
+     "rank": 19,
+     "trend": 0,
+     "score": 5.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 5,
      "url": "https://www.netflix.com"
     }
    ]
@@ -1368,6 +1368,52 @@
    ]
   },
   {
+   "id": "tmdb-tv-73223",
+   "tmdb_id": 73223,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "黑色五葉草",
+   "title_orig": "ブラッククローバー",
+   "year": 2017,
+   "genres": [
+    "动画",
+    "动作冒险",
+    "Sci-Fi & Fantasy"
+   ],
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg",
+   "summary": "描述在一個魔法等於一切的世界裡，身為孤兒的亞斯塔雖然天生就沒有魔力，但仍毫不怠懈地努力鍛鍊自己。他和同為孤兒的好友尤諾立志要一起競爭魔法帝的寶座。在魔法書授與儀式中，尤諾得到了傳說中的四葉魔導書，而亞斯塔則得到了反魔法的五葉魔導書。之後兩人還一起去參加魔法騎士團的入團考試，亞斯塔在歷經一番波折後，總算是成為「黑色暴牛騎士團」的一員……",
+   "ranks": {
+    "asia_total": {
+     "rank": 27,
+     "trend": 0,
+     "score": 13.1
+    },
+    "tw": {
+     "rank": 27,
+     "trend": 0,
+     "score": 6.0
+    },
+    "jp_kr": {
+     "rank": 27,
+     "trend": 0,
+     "score": 4.9
+    },
+    "sea": {
+     "rank": 27,
+     "trend": 0,
+     "score": 3.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "LINE TV",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/73223-buratkukuroba/watch?locale=TW"
+    }
+   ]
+  },
+  {
    "id": "tmdb-tv-63926",
    "tmdb_id": 63926,
    "type": "anime",
@@ -1386,22 +1432,22 @@
    "summary": "主角埼玉於求職無門時碰到怪人、決定依循兒時成為英雄的夢想而當上「因為興趣使然的英雄」；苦練了三年、以掉光所有頭髮為代價，化身成毫無弱點的超級英雄，只需一拳便能輕鬆地擊敗怪獸。然而，他變得如此強大，甚至從災禍中拯救了多個城市，卻竟然無人知曉，一直在一個破爛小鎮當一個無名英雄，在他意外間收下的徒弟傑諾斯的提議下，埼玉決定申請加入英雄協會，期望獲得更多尊重與認同。",
    "ranks": {
     "asia_total": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
      "score": 13.0
     },
     "tw": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
      "score": 6.0
     },
     "jp_kr": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
      "score": 4.9
     },
     "sea": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
      "score": 3.3
     }
@@ -1442,22 +1488,22 @@
    "summary": "世界上有七顆名為七龍珠的東西散布在各地，只要集齊七龍珠可以召喚出神龍實現願望。孫悟空被布瑪帶出深山一起尋找七龍珠，在結束搜尋後與克林一起拜龜仙人為師學習武術，索巴行完畢後兩人參加第21屆天下第一武道會，最後悟空在決賽敗給由龜仙人假扮的陳龍後又在此開始尋找七龍珠，但是在搜尋途中卻遇上意圖利用七龍珠征服世界的紅領巾軍。由於悟空打倒紅領巾軍多個將領，紅領巾軍聘用桃白白來應對，悟空也因此被打敗，後來接受凱里神的索巴練，成功打倒桃白白並且消滅紅領巾軍。\n\n3年後悟空與飲茶及克林參加第22屆天下第一武道會，但卻遇上也有參加武道會的鶴仙人徒弟天津飯及餃子，最後悟空在決賽被打敗，天津飯取得優勝，但此時克林卻被比克大魔王的手下殺害，悟空為此挑戰比克大魔王但是卻戰敗。後來悟空接受凱里神的試煉後，最後用龍拳成功打倒比克大魔王，但是比克大魔王卻在臨死前產下自己的兒子比克，悟空也因此接受神的索巴練。三年後悟空等人一起參加第23屆天下第一武道會，比克也為父仇而參加，最後悟空在決賽打敗比克取得優勝。",
    "ranks": {
     "asia_total": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
      "score": 12.7
     },
     "tw": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
      "score": 5.9
     },
     "jp_kr": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
      "score": 4.8
     },
     "sea": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
      "score": 3.2
     }
@@ -1488,22 +1534,22 @@
    "summary": "超級激烈戰在一個神秘的「監獄星球」中展開！\n\nSon Goku：Xeno（超級賽亞人4）Yu Goku（超級賽亞人神超級賽亞人）！\n\n被監獄行星監禁的命運是......！？\n\n監獄星球的故事從這裡開始！",
    "ranks": {
     "asia_total": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
      "score": 12.6
     },
     "tw": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
      "score": 5.8
     },
     "jp_kr": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
      "score": 4.7
     },
     "sea": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
      "score": 3.2
     }
@@ -1534,22 +1580,22 @@
    "summary": "《慕留人 - 火影新世代 -》（日語：BORUTO-ボルト- -NARUTO NEXT GENERATIONS-）是在《火影忍者》於2014年11月結束連載後，自2016年12月起在每個月第一週的《週刊少年Jump》上進行連載的火影忍者後傳漫畫。作者搭檔為負責劇本的小說家小太刀右京（曾協助製作《火影忍者劇場版：慕留人》劇本）與負責原稿的岸本齊史助手池本幹雄，此外原作者岸本齊史也會對劇本進行監修。故事主軸是描繪《火影忍者》完結的10多年、漩渦鳴人成為第七代火影之後，其長子、本作男主角漩渦慕留人及其新世代忍者們如何在現代化程度突飛猛進的時代中，走出不同於前代主角們的忍道",
    "ranks": {
     "asia_total": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 12.2
     },
     "tw": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 5.6
     },
     "jp_kr": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 4.6
     },
     "sea": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 3.1
     }
@@ -1591,22 +1637,22 @@
    "summary": "淀治是個背負了父親遺留下的龐大債務，因此過著極端負窮生活的少年，他救了惡魔波奇塔，並與牠一起以惡魔獵人的身分斬殺低階惡魔來換取酬勞。有一天，流氓騙了淀治，讓他成為一堆惡魔的祭品，淀治在臨死之際，波奇塔犧牲自己，把心臟給了他，讓他復活並擁有了惡魔的力量，只要一拉位在心臟那邊的鏈子就能發動。之後淀治被警察人員看上，因此成為警察的惡魔獵人…",
    "ranks": {
     "asia_total": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 12.1
     },
     "tw": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 5.6
     },
     "jp_kr": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 4.6
     },
     "sea": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 3.0
     }
@@ -1631,52 +1677,6 @@
      "name": "Crunchyroll",
      "rank_tw": null,
      "url": "https://www.crunchyroll.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-73223",
-   "tmdb_id": 73223,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "黑色五葉草",
-   "title_orig": "ブラッククローバー",
-   "year": 2017,
-   "genres": [
-    "动画",
-    "动作冒险",
-    "Sci-Fi & Fantasy"
-   ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg",
-   "summary": "描述在一個魔法等於一切的世界裡，身為孤兒的亞斯塔雖然天生就沒有魔力，但仍毫不怠懈地努力鍛鍊自己。他和同為孤兒的好友尤諾立志要一起競爭魔法帝的寶座。在魔法書授與儀式中，尤諾得到了傳說中的四葉魔導書，而亞斯塔則得到了反魔法的五葉魔導書。之後兩人還一起去參加魔法騎士團的入團考試，亞斯塔在歷經一番波折後，總算是成為「黑色暴牛騎士團」的一員……",
-   "ranks": {
-    "asia_total": {
-     "rank": 32,
-     "trend": 0,
-     "score": 12.1
-    },
-    "tw": {
-     "rank": 32,
-     "trend": 0,
-     "score": 5.6
-    },
-    "jp_kr": {
-     "rank": 32,
-     "trend": 0,
-     "score": 4.6
-    },
-    "sea": {
-     "rank": 32,
-     "trend": 0,
-     "score": 3.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/73223-buratkukuroba/watch?locale=TW"
     }
    ]
   },
@@ -2365,22 +2365,22 @@
     "asia_total": {
      "rank": 1,
      "trend": 0,
-     "score": 26.5
+     "score": 27.0
     },
     "tw": {
      "rank": 3,
      "trend": "new",
-     "score": 8.3
+     "score": 8.5
     },
     "jp_kr": {
-     "rank": 13,
+     "rank": 11,
      "trend": 0,
-     "score": 3.8
+     "score": 4.0
     },
     "sea": {
      "rank": 1,
      "trend": 0,
-     "score": 18.4
+     "score": 18.5
     }
    },
    "platforms": [
@@ -2939,7 +2939,7 @@
      "score": 4.7
     },
     "jp_kr": {
-     "rank": 11,
+     "rank": 12,
      "trend": 0,
      "score": 3.9
     },
@@ -2995,7 +2995,7 @@
      "score": 4.7
     },
     "jp_kr": {
-     "rank": 12,
+     "rank": 13,
      "trend": 0,
      "score": 3.9
     },
@@ -4291,22 +4291,22 @@
     "asia_total": {
      "rank": 1,
      "trend": 0,
-     "score": 33.0
+     "score": 32.6
     },
     "tw": {
      "rank": 1,
      "trend": 0,
-     "score": 10.3
+     "score": 10.1
     },
     "jp_kr": {
      "rank": 1,
      "trend": 0,
-     "score": 7.1
+     "score": 6.9
     },
     "sea": {
      "rank": 1,
      "trend": 0,
-     "score": 20.4
+     "score": 20.3
     }
    },
    "platforms": [
@@ -4487,12 +4487,12 @@
     "asia_total": {
      "rank": 5,
      "trend": 0,
-     "score": 14.6
+     "score": 14.8
     },
     "tw": {
      "rank": 6,
      "trend": 0,
-     "score": 6.2
+     "score": 6.3
     },
     "jp_kr": {
      "rank": 2,
@@ -4502,7 +4502,7 @@
     "sea": {
      "rank": 7,
      "trend": 0,
-     "score": 3.4
+     "score": 3.5
     }
    },
    "platforms": [
@@ -6376,6 +6376,96 @@
    ]
   },
   {
+   "id": "tmdb-tv-66647",
+   "tmdb_id": 66647,
+   "type": "variety",
+   "origin": "jp",
+   "title_zh": "雙層公寓：都會男女",
+   "title_orig": "テラスハウス Boys & Girls in the City",
+   "year": 2015,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 7.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/nMjIzMTjjio7CIpPuL17f0l6n1o.jpg",
+   "summary": "六張新面孔，這群男女在同一個屋簷下開始一起生活。他們共同擁有一棟豪宅和一部車。如同以往，本節目寫實，全無腳本。",
+   "ranks": {
+    "asia_total": {
+     "rank": 6,
+     "trend": 0,
+     "score": 12.1
+    },
+    "tw": {
+     "rank": 6,
+     "trend": 0,
+     "score": 5.6
+    },
+    "jp_kr": {
+     "rank": 7,
+     "trend": 0,
+     "score": 4.5
+    },
+    "sea": {
+     "rank": 6,
+     "trend": 0,
+     "score": 3.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-88850",
+   "tmdb_id": 88850,
+   "type": "variety",
+   "origin": "jp",
+   "title_zh": "雙層公寓：東京 2019-2020",
+   "title_orig": "テラスハウス Tokyo 2019-2020",
+   "year": 2019,
+   "genres": [
+    "真人秀",
+    "剧情",
+    "肥皂剧"
+   ],
+   "tmdb_rating": 6.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/AgPrMXUxcJVuJqNt6iA9iRVtWqW.jpg",
+   "summary": "六位互不相識的男女住進東京的一所宅邸，在同個屋簷下探索人生並尋覓愛情。為表對一位參與者家屬的尊重，部分集數已被移除。",
+   "ranks": {
+    "asia_total": {
+     "rank": 7,
+     "trend": 0,
+     "score": 11.6
+    },
+    "tw": {
+     "rank": 7,
+     "trend": 0,
+     "score": 5.3
+    },
+    "jp_kr": {
+     "rank": 8,
+     "trend": 0,
+     "score": 4.4
+    },
+    "sea": {
+     "rank": 7,
+     "trend": 0,
+     "score": 2.9
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
    "id": "tmdb-tv-77696",
    "tmdb_id": 77696,
    "type": "variety",
@@ -6391,22 +6481,22 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 6,
+     "rank": 8,
      "trend": 0,
      "score": 11.2
     },
     "tw": {
-     "rank": 6,
+     "rank": 8,
      "trend": 0,
      "score": 5.2
     },
     "jp_kr": {
-     "rank": 7,
+     "rank": 9,
      "trend": 0,
      "score": 4.2
     },
     "sea": {
-     "rank": 6,
+     "rank": 8,
      "trend": 0,
      "score": 2.8
     }
@@ -6437,22 +6527,22 @@
    "summary": "魅力十足的單身男女來到荒島上尋覓對象，唯有順利成為一對，才能離開這座島，在天堂度過浪漫約會夜。",
    "ranks": {
     "asia_total": {
-     "rank": 7,
+     "rank": 9,
      "trend": 0,
      "score": 10.8
     },
     "tw": {
-     "rank": 7,
+     "rank": 9,
      "trend": 0,
      "score": 5.0
     },
     "jp_kr": {
-     "rank": 8,
+     "rank": 10,
      "trend": 0,
      "score": 4.1
     },
     "sea": {
-     "rank": 7,
+     "rank": 9,
      "trend": 0,
      "score": 2.7
     }
@@ -6481,22 +6571,22 @@
    "summary": "在這場由“惡魔”主持的燒腦生存遊戲中，參賽者們將用一周的時間角逐最強大腦桂冠，並贏取終極大獎",
    "ranks": {
     "asia_total": {
-     "rank": 8,
+     "rank": 10,
      "trend": 0,
      "score": 10.0
     },
     "tw": {
-     "rank": 8,
+     "rank": 10,
      "trend": 0,
      "score": 4.6
     },
     "jp_kr": {
-     "rank": 9,
+     "rank": 11,
      "trend": 0,
      "score": 3.8
     },
     "sea": {
-     "rank": 8,
+     "rank": 10,
      "trend": 0,
      "score": 2.5
     }
@@ -6525,22 +6615,22 @@
    "summary": "一群包括主廚、滑雪板好手和冰上曲棍球員在內的年輕人齊聚輕井澤的森林，並追求自己的夢想。",
    "ranks": {
     "asia_total": {
-     "rank": 9,
+     "rank": 11,
      "trend": 0,
      "score": 9.3
     },
     "tw": {
-     "rank": 9,
+     "rank": 11,
      "trend": 0,
      "score": 4.3
     },
     "jp_kr": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 3.5
     },
     "sea": {
-     "rank": 9,
+     "rank": 11,
      "trend": 0,
      "score": 2.3
     }
@@ -6569,22 +6659,22 @@
    "summary": "80 位對美味有獨到見解的「黑湯匙」無名廚師對上 20 位「白湯匙」菁英主廚，共 100 名參賽者將展開激烈的料理對決。",
    "ranks": {
     "asia_total": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 9.2
     },
     "tw": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 4.2
     },
     "jp_kr": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 3.5
     },
     "sea": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 2.3
     }
@@ -6613,22 +6703,22 @@
    "summary": "十個人在一座暗藏危險的島嶼上醒來，沒人能記起自己是誰，也不知道是如何來到這裡。他們隨即開始跋涉冒險，試圖找到回家的路，但沒過多久，他們便發現眼前的這個世界並沒有表面看來那麼簡單。面對 I 島上嚴峻的心理煎熬與生理挑戰，他們必須努力提升自我，不然就會因自己的缺失而死去。",
    "ranks": {
     "asia_total": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 8.9
     },
     "tw": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 4.1
     },
     "jp_kr": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 3.4
     },
     "sea": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 2.2
     }
@@ -6657,22 +6747,22 @@
    "summary": "六位默契絕佳的「謎案偵探」必須靠著敏銳思考和團隊合作，在六小時內破解超乎尋常的謎案。",
    "ranks": {
     "asia_total": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 8.0
     },
     "tw": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 3.7
     },
     "jp_kr": {
-     "rank": 13,
+     "rank": 15,
      "trend": 0,
      "score": 3.0
     },
     "sea": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 2.0
     }
@@ -6701,22 +6791,22 @@
    "summary": "在七色湖環繞的一個墨西哥如寶石般美麗的村莊巴卡拉爾開了一家小吃店《瑞鎮家》。韓國街頭小吃紫菜包飯、炒年糕、熱狗！透過這些簡單又親民，同時還引領韓流的選單，尋找像炙熱的陽光一樣熱情的人。對經營餐廳比任何人都真摯的社長李瑞鎮，晉升為理事的鄭裕美和成為廚房掌權人的樸敘俊，還有仍然是實習生的崔宇植和覬覦正式員工職位的新實習生金泰亨! 歡迎大家光臨一起度過美味又愉快的時間。",
    "ranks": {
     "asia_total": {
-     "rank": 13,
+     "rank": 15,
      "trend": 0,
      "score": 7.9
     },
     "tw": {
-     "rank": 13,
+     "rank": 15,
      "trend": 0,
      "score": 3.6
     },
     "jp_kr": {
-     "rank": 14,
+     "rank": 16,
      "trend": 0,
      "score": 3.0
     },
     "sea": {
-     "rank": 13,
+     "rank": 15,
      "trend": 0,
      "score": 2.0
     }
@@ -6745,22 +6835,22 @@
    "summary": "一群男生同居一個月，共同經營行動咖啡車來培養感情，同時也希望能遇到真正適合自己的男友。",
    "ranks": {
     "asia_total": {
-     "rank": 14,
+     "rank": 16,
      "trend": 0,
      "score": 7.7
     },
     "tw": {
-     "rank": 14,
+     "rank": 16,
      "trend": 0,
      "score": 3.5
     },
     "jp_kr": {
-     "rank": 15,
+     "rank": 17,
      "trend": 0,
      "score": 2.9
     },
     "sea": {
-     "rank": 14,
+     "rank": 16,
      "trend": 0,
      "score": 1.9
     }
@@ -6789,22 +6879,22 @@
    "summary": "喪屍病毒在韓國徹底失控！重重艱難的考驗隨即迎面而來，有誰能夠智取喪屍，活著走出來？",
    "ranks": {
     "asia_total": {
-     "rank": 15,
+     "rank": 17,
      "trend": 0,
      "score": 7.5
     },
     "tw": {
-     "rank": 15,
+     "rank": 17,
      "trend": 0,
      "score": 3.5
     },
     "jp_kr": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 2.8
     },
     "sea": {
-     "rank": 15,
+     "rank": 17,
      "trend": 0,
      "score": 1.9
     }
@@ -6833,22 +6923,22 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 7.4
     },
     "tw": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 3.4
     },
     "jp_kr": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 2.8
     },
     "sea": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 1.9
     }
@@ -6877,22 +6967,22 @@
    "summary": "BTS的釜山陣線Jimin和Jung Kook每次見面都吵吵鬧鬧的，繼2017年東京之旅後，為了留下難忘的回憶，他們於2023年夏天展開了美國之旅！一份記錄了兩人入伍前珍貴時光的遊記，《Are You Sure?!》就這樣毫無計畫地開始了，並且如節目名稱般反覆發生許多令人存疑的事情，Jimin和Jung Kook究竟能否順利結束旅行呢？",
    "ranks": {
     "asia_total": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 6.6
     },
     "tw": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 3.0
     },
     "jp_kr": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 2.5
     },
     "sea": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 1.7
     }
@@ -6921,114 +7011,24 @@
    "summary": "一百名體格頂尖的男女來參賽，在嚴苛的重重挑戰中爭個高下，只有最後屹立不倒的那個人，才能榮耀加身，抱回現金大獎。",
    "ranks": {
     "asia_total": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 6.5
     },
     "tw": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 3.0
     },
     "jp_kr": {
-     "rank": 19,
+     "rank": 21,
      "trend": 0,
      "score": 2.4
     },
     "sea": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 1.6
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-225072",
-   "tmdb_id": 225072,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "風雲！たけし城",
-   "title_orig": "風雲！たけし城",
-   "year": 2023,
-   "genres": [
-    "真人秀",
-    "喜剧",
-    "家庭"
-   ],
-   "tmdb_rating": 6.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/vRZWBFK49Na3vsYuYCZxWaPPEEL.jpg",
-   "summary": "",
-   "ranks": {
-    "asia_total": {
-     "rank": 19,
-     "trend": 0,
-     "score": 6.4
-    },
-    "tw": {
-     "rank": 19,
-     "trend": 0,
-     "score": 2.9
-    },
-    "jp_kr": {
-     "rank": 20,
-     "trend": 0,
-     "score": 2.4
-    },
-    "sea": {
-     "rank": 19,
-     "trend": 0,
-     "score": 1.6
-    }
-   },
-   "platforms": [
-    {
-     "name": "Prime Video",
-     "rank_tw": null,
-     "url": "https://www.primevideo.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-218475",
-   "tmdb_id": 218475,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "19/20 成年初體驗",
-   "title_orig": "19/20",
-   "year": 2023,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/9tvDoxAUpoj64ujlQ8H2ezzdyFi.jpg",
-   "summary": "從青少年時期的尾聲步入成年的 20 歲大關，一群年輕男女共度轉大人前後一週的變化，一起體驗自由，解開各種成人「初體驗」。",
-   "ranks": {
-    "asia_total": {
-     "rank": 20,
-     "trend": 0,
-     "score": 6.1
-    },
-    "tw": {
-     "rank": 20,
-     "trend": 0,
-     "score": 2.8
-    },
-    "jp_kr": {
-     "rank": 22,
-     "trend": 0,
-     "score": 2.3
-    },
-    "sea": {
-     "rank": 20,
-     "trend": 0,
-     "score": 1.5
     }
    },
    "platforms": [
@@ -7084,50 +7084,6 @@
    ]
   },
   {
-   "id": "tmdb-tv-66647",
-   "tmdb_id": 66647,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "雙層公寓：都會男女",
-   "title_orig": "テラスハウス Boys & Girls in the City",
-   "year": 2015,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/nMjIzMTjjio7CIpPuL17f0l6n1o.jpg",
-   "summary": "六張新面孔，這群男女在同一個屋簷下開始一起生活。他們共同擁有一棟豪宅和一部車。如同以往，本節目寫實，全無腳本。",
-   "ranks": {
-    "asia_total": {
-     "rank": 22,
-     "trend": 0,
-     "score": 6.0
-    },
-    "tw": {
-     "rank": 22,
-     "trend": 0,
-     "score": 2.8
-    },
-    "jp_kr": {
-     "rank": 24,
-     "trend": 0,
-     "score": 2.3
-    },
-    "sea": {
-     "rank": 22,
-     "trend": 0,
-     "score": 1.5
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
    "id": "tmdb-tv-243149",
    "tmdb_id": 243149,
    "type": "variety",
@@ -7143,68 +7099,22 @@
    "summary": "YouTube、TikTok、Instagram 等平台 77 位一流網紅無不使出渾身解數，在這檔緊張刺激的社群生存節目中努力吸引粉絲目光。",
    "ranks": {
     "asia_total": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
      "score": 5.9
     },
     "tw": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
      "score": 2.7
     },
     "jp_kr": {
-     "rank": 25,
+     "rank": 24,
      "trend": 0,
      "score": 2.2
     },
     "sea": {
-     "rank": 23,
-     "trend": 0,
-     "score": 1.5
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-88850",
-   "tmdb_id": 88850,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "雙層公寓：東京 2019-2020",
-   "title_orig": "テラスハウス Tokyo 2019-2020",
-   "year": 2019,
-   "genres": [
-    "真人秀",
-    "剧情",
-    "肥皂剧"
-   ],
-   "tmdb_rating": 6.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/AgPrMXUxcJVuJqNt6iA9iRVtWqW.jpg",
-   "summary": "六位互不相識的男女住進東京的一所宅邸，在同個屋簷下探索人生並尋覓愛情。為表對一位參與者家屬的尊重，部分集數已被移除。",
-   "ranks": {
-    "asia_total": {
-     "rank": 24,
-     "trend": 0,
-     "score": 5.8
-    },
-    "tw": {
-     "rank": 24,
-     "trend": 0,
-     "score": 2.7
-    },
-    "jp_kr": {
-     "rank": 26,
-     "trend": 0,
-     "score": 2.2
-    },
-    "sea": {
-     "rank": 24,
+     "rank": 22,
      "trend": 0,
      "score": 1.5
     }
@@ -7233,22 +7143,22 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 25,
+     "rank": 23,
      "trend": 0,
      "score": 5.4
     },
     "tw": {
-     "rank": 25,
+     "rank": 23,
      "trend": 0,
      "score": 2.5
     },
     "jp_kr": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 2.0
     },
     "sea": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 1.4
     }
@@ -7277,12 +7187,12 @@
    "summary": "純愛、不倫、感情詐騙、牛郎店。六位名人同時成了愛情騙局的目標，這些騙局逐漸彼此交織，並發生意想不到的轉折。",
    "ranks": {
     "asia_total": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 5.4
     },
     "tw": {
-     "rank": 30,
+     "rank": 29,
      "trend": 0,
      "score": 0
     },
@@ -7292,7 +7202,7 @@
      "score": 6.0
     },
     "sea": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 0
     }
@@ -7321,22 +7231,22 @@
    "summary": "三大男神同框演出，15位實力派演員總動員，以金成允導演為中心，邀請他曾執導過的三大作品《雲畫的月光》、《梨泰院Class》、《魔幻之音》裡的實力派演員們，一同前往興奮火熱的4天3夜MT現場。看他們如何在《青春MT》裡享受多樣的娛樂活動，展現各自私底下的模樣，跟他們之間的默契及魅力碰撞的化學反應！",
    "ranks": {
     "asia_total": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 5.3
     },
     "tw": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 2.4
     },
     "jp_kr": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 2.0
     },
     "sea": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 1.3
     }
@@ -7365,22 +7275,22 @@
    "summary": "在這部全無腳本的實境影集中，六名新登場的陌生人齊聚美麗的歐胡島，住進同一個屋簷下，並產生多起衝突。",
    "ranks": {
     "asia_total": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 5.0
     },
     "tw": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 2.3
     },
     "jp_kr": {
-     "rank": 29,
+     "rank": 27,
      "trend": 0,
      "score": 1.9
     },
     "sea": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 1.3
     }
@@ -7409,22 +7319,22 @@
    "summary": "這 24 名女性參賽者分別是警官、消防員、保鑣、軍人、運動員和特技演員，她們依照職業分組，在荒僻孤島上為了生存而戰。",
    "ranks": {
     "asia_total": {
-     "rank": 29,
+     "rank": 27,
      "trend": 0,
      "score": 4.4
     },
     "tw": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 2.0
     },
     "jp_kr": {
-     "rank": 30,
+     "rank": 28,
      "trend": 0,
      "score": 1.7
     },
     "sea": {
-     "rank": 29,
+     "rank": 27,
      "trend": 0,
      "score": 1.1
     }
@@ -7453,22 +7363,22 @@
    "summary": "Netflix 日本原創競技節目《最後復活戰》今日上線並一次上架，節目聚焦於 25 位來自不同運動領域的選手，他們曾在體壇叱吒一時，如今再度站上全新戰場。不僅爭奪 3,000 萬日圓高額獎金，更是為自己開拓第二人生的一次命運賭局。",
    "ranks": {
     "asia_total": {
-     "rank": 30,
+     "rank": 28,
      "trend": 0,
      "score": 2.7
     },
     "tw": {
-     "rank": 29,
+     "rank": 27,
      "trend": 0,
      "score": 1.2
     },
     "jp_kr": {
-     "rank": 31,
+     "rank": 29,
      "trend": 0,
      "score": 1.0
     },
     "sea": {
-     "rank": 31,
+     "rank": 29,
      "trend": 0,
      "score": 0.7
     }
@@ -7497,22 +7407,22 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 31,
+     "rank": 29,
      "trend": 0,
      "score": 2.2
     },
     "tw": {
-     "rank": 31,
+     "rank": 30,
      "trend": 0,
      "score": 0
     },
     "jp_kr": {
-     "rank": 21,
+     "rank": 22,
      "trend": 0,
      "score": 2.4
     },
     "sea": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
      "score": 0
     }
@@ -7522,6 +7432,51 @@
      "name": "Netflix",
      "rank_tw": null,
      "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-231620",
+   "tmdb_id": 231620,
+   "type": "variety",
+   "origin": "cn",
+   "title_zh": "现在就出发",
+   "title_orig": "现在就出发",
+   "year": 2023,
+   "genres": [
+    "真人秀",
+    "喜剧"
+   ],
+   "tmdb_rating": 6.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/dtW4geMnFX2YCx6n3Ao0LkR14Hu.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 30,
+     "trend": 0,
+     "score": 1.2
+    },
+    "tw": {
+     "rank": 28,
+     "trend": 0,
+     "score": 0.5
+    },
+    "jp_kr": {
+     "rank": 30,
+     "trend": 0,
+     "score": 0.4
+    },
+    "sea": {
+     "rank": 30,
+     "trend": 0,
+     "score": 0.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/231620"
     }
    ]
   },
@@ -7541,22 +7496,22 @@
    "summary": "歐本海姆集團的精英經紀人向洛杉磯的富裕買家推銷奢華的住宅環境。人際關係至關重要，這往往意味著有好戲可看了。",
    "ranks": {
     "asia_total": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 1.1
     },
     "tw": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 0
     },
     "jp_kr": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 0
     },
     "sea": {
-     "rank": 25,
+     "rank": 23,
      "trend": 0,
      "score": 1.4
     }
@@ -7585,22 +7540,22 @@
    "summary": "《WWE Raw》（全名為WWE Monday Night Raw，亦稱為Monday Night Raw，或簡稱Raw），是美國世界摔角娛樂（WWE）公司所製作的重頭節目之一，於美國時間禮拜一播出於USA，亦在全世界多個國家都有轉播。《WWE Raw》於1993年1月11日時在USA電視台首播。WWE Raw從開播到現在，被認為是世界摔角娛樂旗下的旗艦節目，再加上它的高收視率以及高人氣，以至於《WWE Raw》一次就播出三個小時。",
    "ranks": {
     "asia_total": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
      "score": 0.6
     },
     "tw": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
      "score": 0
     },
     "jp_kr": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
      "score": 0
     },
     "sea": {
-     "rank": 30,
+     "rank": 28,
      "trend": 0,
      "score": 0.7
     }
