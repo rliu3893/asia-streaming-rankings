@@ -8,15 +8,19 @@
    日韓台影集/電影熱門，確保每類別 >=20 部且長青作不消失。
 4. TMDB search/details/watch-providers 補中文片名、海報、評分、平台。
 FlixPatrol 與巴哈姆特動畫瘋於 2026-12-26 實測回 403（Cloudflare），依規則不繞過，記錄於 README。
-TMDB 憑證由 custom.tmdb-api 連接器 helper 注入，本檔不含任何 Key。
+[改版] TMDB 憑證改由環境變數 TMDB_API_KEY 注入並以 urllib 直連 TMDB v3 API，本檔不含任何 Key。
 """
-import csv, json, math, os, re, subprocess, sys, time, urllib.request
+# [改版 1] 移除 subprocess，改匯入 urllib.error 與 urllib.parse 以直連 TMDB API
+import csv, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# [改版 1] 腳本置於 repo 內 scripts/rankings_pipeline.py，故 repo 根目錄為上層目錄
+REPO_ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, ".cache"); os.makedirs(CACHE, exist_ok=True)
-HELPER = os.path.expanduser("~/workspace/custom-connectors/custom.tmdb-api/bin/tmdb.py")
+# [改版 1] 移除本機 helper 路徑，改定義 TMDB v3 API 基底網址
+TMDB_BASE = "https://api.themoviedb.org/3"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 NETFLIX_TSV = "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
 REGION_COUNTRIES = {"tw": ["Taiwan"], "jp_kr": ["Japan", "South Korea"],
@@ -37,19 +41,27 @@ ANIME_ORIGINS = {"JP", "KR", "CN", "TW"}
 log = []
 def note(msg): print(msg); log.append(msg)
 
-# ---------- TMDB via helper (cached) ----------
+# ---------- [改版 2] TMDB via urllib direct API (cached) ----------
 def tmdb(path, params=None):
     key = re.sub(r"[^A-Za-z0-9]+", "_", path + json.dumps(params or {}, sort_keys=True))[:180]
     fp = os.path.join(CACHE, key + ".json")
     if os.path.exists(fp) and time.time() - os.path.getmtime(fp) < 86400:
-        return json.load(open(fp))
-    out = subprocess.run([sys.executable, HELPER, "get", "--path", path,
-                          "--params", json.dumps(params or {})],
-                         capture_output=True, text=True, timeout=60)
-    if out.returncode != 0:
-        note(f"TMDB FAIL {path} {params}: {out.stderr.strip()[:200]}"); return {}
-    data = json.loads(out.stdout)
-    json.dump(data, open(fp, "w"), ensure_ascii=False)
+        with open(fp, encoding="utf-8") as f:
+            return json.load(f)
+    api_key = os.environ["TMDB_API_KEY"].strip()
+    if not api_key:
+        raise RuntimeError("TMDB_API_KEY is empty")
+    query_params = {"api_key": api_key, **(params or {})}
+    url = f"{TMDB_BASE}{path}?{urllib.parse.urlencode(query_params)}"
+    req = urllib.request.Request(url, headers={**UA, "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        err_msg = str(e).replace(api_key, "***")[:200]
+        note(f"TMDB FAIL {path} {params}: {err_msg}"); return {}
+    with open(fp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
     time.sleep(0.05)
     return data
 
@@ -205,6 +217,33 @@ def fill_platforms(it):
     plats.sort(key=lambda p: -PLATFORM_WEIGHT.get(p["name"], 0.2))
     it["platforms"] = plats[:5]
 
+# ---------- [改版 3] 寫死驗收規則（寫檔前檢查，失敗不覆蓋舊檔並回傳非零） ----------
+REQUIRED_ANIME = ("鬼滅之刃", "我獨自升級", "咒術迴戰")
+
+def validate_rankings(data):
+    errors = []
+    out_items = data.get("items") or []
+    categories = ("tv", "movie", "anime", "variety")
+    regions = ("asia_total", "tw", "jp_kr", "sea")
+    by_type = {t: [it for it in out_items if it.get("type") == t] for t in categories}
+    # 1. 每類別 >= 20 部
+    for t in categories:
+        if len(by_type[t]) < 20:
+            errors.append(f"類別 {t} 數量不足：{len(by_type[t])} < 20")
+    # 2. 各區各類別名次 1..N 連續無缺漏
+    for reg in regions:
+        for t in categories:
+            cat_items = by_type[t]
+            ranks = [it.get("ranks", {}).get(reg, {}).get("rank") for it in cat_items]
+            if any(r is None for r in ranks) or sorted(ranks) != list(range(1, len(cat_items) + 1)):
+                errors.append(f"類別 {t} 於地區 {reg} 名次不連續")
+    # 3. 動漫必含鬼滅之刃 / 我獨自升級 / 咒術迴戰
+    anime_titles = [it.get("title_zh") or "" for it in by_type["anime"]]
+    for kw in REQUIRED_ANIME:
+        if not any(kw in title for title in anime_titles):
+            errors.append(f"動漫類別缺少必含作品：{kw}")
+    return errors
+
 def main():
     fetch_netflix()
     fetch_tmdb_pools()
@@ -249,9 +288,23 @@ def main():
     data = {"updated_at": now.isoformat(timespec="seconds"),
             "regions": {"asia_total": "亞洲總榜", "tw": "台灣", "jp_kr": "日韓", "sea": "東南亞"},
             "items": out_items}
-    os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
-    with open(os.path.join(HERE, "data", "rankings.json"), "w", encoding="utf-8") as f:
+    # [改版 4] 寫檔前先驗收；驗收失敗寫 log 後 exit(1)，不覆蓋既有 data/rankings.json
+    errors = validate_rankings(data)
+    if errors:
+        for err in errors:
+            note(f"VALIDATION FAILED: {err}")
+        with open(os.path.join(HERE, "pipeline.log"), "w", encoding="utf-8") as f:
+            f.write("\n".join(log) + "\n")
+        sys.exit(1)
+    note("VALIDATION PASSED")
+    # [改版 4] 輸出路徑改為 repo 內 data/rankings.json，採暫存檔原子替換避免破壞舊檔
+    out_dir = os.path.join(REPO_ROOT, "data")
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, "rankings.json")
+    tmp_path = out_path + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp_path, out_path)
     with open(os.path.join(HERE, "pipeline.log"), "w", encoding="utf-8") as f:
         f.write("\n".join(log) + "\n")
     note(f"wrote {len(out_items)} items, no_tw_provider={sum(1 for i in keep if i.get('no_tw_provider'))}")
