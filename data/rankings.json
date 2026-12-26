@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:39:57+08:00",
+  "updated_at": "2026-12-26T09:53:27+08:00",
   "regions": {
     "asia_total": "亞洲總榜",
     "tw": "台灣",
@@ -373,7 +373,7 @@
         "劇情",
         "懸疑"
       ],
-      "tmdb_rating": 7.5,
+      "tmdb_rating": 7.6,
       "poster_url": "https://image.tmdb.org/t/p/w500/qnXWNuyvh2BUdvdYrkWagTpHHCn.jpg",
       "summary": "當惡名昭彰連續殺人狂尤瑞克瓦特手下的一名受害者意外倖存，警探喬納林恩分秒必爭想找出依舊失蹤的那個人，同時他的高徒賽嘉鮑爾充當臥底，想從殺人魔口中得到答案。",
       "ranks": {
@@ -383,8 +383,8 @@
           "score": 17.8
         },
         "tw": {
-          "rank": 25,
-          "trend": 0,
+          "rank": 26,
+          "trend": -1,
           "score": 3.0
         },
         "jp_kr": {
@@ -474,8 +474,8 @@
           "score": 15.9
         },
         "tw": {
-          "rank": 21,
-          "trend": 0,
+          "rank": 22,
+          "trend": -1,
           "score": 3.3
         },
         "jp_kr": {
@@ -570,8 +570,8 @@
           "score": 14.8
         },
         "tw": {
-          "rank": 36,
-          "trend": 0,
+          "rank": 37,
+          "trend": -1,
           "score": 2.3
         },
         "jp_kr": {
@@ -615,8 +615,8 @@
           "score": 13.9
         },
         "tw": {
-          "rank": 34,
-          "trend": 0,
+          "rank": 35,
+          "trend": -1,
           "score": 2.3
         },
         "jp_kr": {
@@ -686,55 +686,6 @@
       ]
     },
     {
-      "id": "tmdb-tv-329490",
-      "tmdb_id": 329490,
-      "type": "tv",
-      "origin": "jp",
-      "title_zh": "LOST10",
-      "title_orig": "LOST10",
-      "year": 2026,
-      "genres": [
-        "懸疑"
-      ],
-      "tmdb_rating": 8.6,
-      "poster_url": "https://image.tmdb.org/t/p/w500/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
-      "summary": "以北海道嚴酷的大自然為舞台，一場名為「支樺岳事件」的登山遇難事故揭開故事的序幕。刑警小駒與保險調查員聯手追查事故真相。然而，倖存遊客、導遊及相關人士的證詞卻相互矛盾。這起意外背後，隱藏著錯綜複雜的背叛、巨大權力介入與人性的嚴峻考驗。面對各懷鬼胎的關鍵人物，兩人能否在層層「迷失」中拼湊出殘酷真相？",
-      "ranks": {
-        "asia_total": {
-          "rank": 15,
-          "trend": 0,
-          "score": 12.5
-        },
-        "tw": {
-          "rank": 13,
-          "trend": 0,
-          "score": 4.5
-        },
-        "jp_kr": {
-          "rank": 5,
-          "trend": 0,
-          "score": 8.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "friDay影音",
-          "rank_tw": 1,
-          "url": "https://video.friday.tw/drama/detail/5353"
-        },
-        {
-          "name": "Netflix",
-          "rank_tw": null,
-          "url": "https://www.netflix.com/tudum/top10/japan/tv"
-        }
-      ]
-    },
-    {
       "id": "tmdb-tv-211288",
       "tmdb_id": 211288,
       "type": "tv",
@@ -751,8 +702,8 @@
       "summary": "一位生存主義者以尋求賞金的方式在全國各地遊蕩，同時與自己破碎的家庭抗爭。",
       "ranks": {
         "asia_total": {
-          "rank": 16,
-          "trend": 0,
+          "rank": 15,
+          "trend": 1,
           "score": 12.3
         },
         "tw": {
@@ -780,6 +731,55 @@
       ]
     },
     {
+      "id": "tmdb-tv-329490",
+      "tmdb_id": 329490,
+      "type": "tv",
+      "origin": "jp",
+      "title_zh": "LOST10",
+      "title_orig": "LOST10",
+      "year": 2026,
+      "genres": [
+        "懸疑"
+      ],
+      "tmdb_rating": 8.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
+      "summary": "以北海道嚴酷的大自然為舞台，一場名為「支樺岳事件」的登山遇難事故揭開故事的序幕。刑警小駒與保險調查員聯手追查事故真相。然而，倖存遊客、導遊及相關人士的證詞卻相互矛盾。這起意外背後，隱藏著錯綜複雜的背叛、巨大權力介入與人性的嚴峻考驗。面對各懷鬼胎的關鍵人物，兩人能否在層層「迷失」中拼湊出殘酷真相？",
+      "ranks": {
+        "asia_total": {
+          "rank": 16,
+          "trend": -1,
+          "score": 11.9
+        },
+        "tw": {
+          "rank": 17,
+          "trend": -4,
+          "score": 3.9
+        },
+        "jp_kr": {
+          "rank": 5,
+          "trend": 0,
+          "score": 8.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 2,
+          "url": "https://video.friday.tw/drama/detail/5353"
+        },
+        {
+          "name": "Netflix",
+          "rank_tw": null,
+          "url": "https://www.netflix.com/tudum/top10/japan/tv"
+        }
+      ]
+    },
+    {
       "id": "tmdb-tv-254630",
       "tmdb_id": 254630,
       "type": "tv",
@@ -792,7 +792,7 @@
         "犯罪",
         "劇情"
       ],
-      "tmdb_rating": 6.2,
+      "tmdb_rating": 6.1,
       "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "summary": "一場搶案需要12個月策劃，12小時執行，而竊賊若在12天內沒有落網，就再也抓不到了。故事跨越三條緊張刺激的時間線，一名聯調局探員與一名職業罪犯在歐洲展開一場致命的貓捉老鼠追逐戰。",
       "ranks": {
@@ -802,8 +802,8 @@
           "score": 11.9
         },
         "tw": {
-          "rank": 39,
-          "trend": 0,
+          "rank": 38,
+          "trend": 1,
           "score": 2.0
         },
         "jp_kr": {
@@ -838,7 +838,7 @@
         "劇情",
         "喜劇"
       ],
-      "tmdb_rating": 8.6,
+      "tmdb_rating": 8.7,
       "poster_url": "https://image.tmdb.org/t/p/w500/scTaQfpDxon6junpUPL1WVj7TcN.jpg",
       "summary": "經驗老道的紐奧良黑幫分子李華盛頓（山繆傑克森 飾）來到德州小鎮弗里斯科。在看似光鮮亮麗的美國郊區表面下，他發現了一座潛藏無限商機的「騙徒遊樂場」。李招募了一位野心勃勃的門徒、一名忠心耿耿的司機，以及一群性格古怪的夥伴，聯手將小規模的街頭騙局一步步擴張為龐大的地下商業版圖。然而，隨著每一次行動的賭注不斷升高、勢力日益壯大，隨之而來的危險也接踵而至，迫使他必須時時搶先對手一步。弗里斯科的新王者已悄然降臨。",
       "ranks": {
@@ -848,8 +848,8 @@
           "score": 11.8
         },
         "tw": {
-          "rank": 15,
-          "trend": 0,
+          "rank": 14,
+          "trend": 1,
           "score": 4.2
         },
         "jp_kr": {
@@ -888,7 +888,7 @@
         "喜劇",
         "劇情"
       ],
-      "tmdb_rating": 7.3,
+      "tmdb_rating": 7.4,
       "poster_url": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
       "summary": "普萊斯凱西爾原本有望成為偉大的高爾夫球員，但因為一次在球場上情緒崩潰，而斷送了他的職業生涯。現在，只能勉強維持生計的他，賭上一切指導一名潛力無限的青少年高球天才桑提，同時也試圖拯救自己。",
       "ranks": {
@@ -898,8 +898,8 @@
           "score": 11.5
         },
         "tw": {
-          "rank": 44,
-          "trend": 0,
+          "rank": 45,
+          "trend": -1,
           "score": 1.6
         },
         "jp_kr": {
@@ -948,8 +948,8 @@
           "score": 10.8
         },
         "tw": {
-          "rank": 29,
-          "trend": 0,
+          "rank": 28,
+          "trend": 1,
           "score": 2.7
         },
         "jp_kr": {
@@ -1081,8 +1081,8 @@
           "score": 9.4
         },
         "tw": {
-          "rank": 14,
-          "trend": 0,
+          "rank": 13,
+          "trend": 1,
           "score": 4.4
         },
         "jp_kr": {
@@ -1131,8 +1131,8 @@
           "score": 9.2
         },
         "tw": {
-          "rank": 35,
-          "trend": 0,
+          "rank": 36,
+          "trend": -1,
           "score": 2.3
         },
         "jp_kr": {
@@ -1165,7 +1165,7 @@
       "genres": [
         "劇情"
       ],
-      "tmdb_rating": 5.3,
+      "tmdb_rating": 5.6,
       "poster_url": "https://image.tmdb.org/t/p/w500/mThG1g4sGys1Os3kciE6VDwiErq.jpg",
       "summary": "在平行世界的日本，政府特許的問答節目《國民Quiz》已成為至高無上的權威。凡是在節目中獲勝的參賽者，政府都必須實現他們的任何願望，不論要求多麼荒誕。落敗者則面臨罰款、強制勞動或徵兵等嚴厲後果。",
       "ranks": {
@@ -1215,7 +1215,7 @@
       "ranks": {
         "asia_total": {
           "rank": 30,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         },
         "tw": {
@@ -1225,7 +1225,7 @@
         },
         "jp_kr": {
           "rank": 8,
-          "trend": "new",
+          "trend": 0,
           "score": 7.0
         },
         "sea": {
@@ -1289,28 +1289,28 @@
       ]
     },
     {
-      "id": "tmdb-tv-328708",
-      "tmdb_id": 328708,
+      "id": "tmdb-tv-335072",
+      "tmdb_id": 335072,
       "type": "tv",
-      "origin": "cn_hk",
-      "title_zh": "悠長假期",
-      "title_orig": "悠長假期",
+      "origin": "jp",
+      "title_zh": "朝日町夜女王",
+      "title_orig": "ヒマチの嬢王",
       "year": 2026,
       "genres": [
         "劇情"
       ],
       "tmdb_rating": 0.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/f9lgsOk3laEElo7EMQ1qH8q1pwB.jpg",
-      "summary": "黎明俊，一個個性內斂、缺乏自信的鋼琴家，正面臨事業與情感的停滯期。黃子男，一個性格豪爽直率、事業正走下坡的模特兒，在大婚之日遭新郎逃婚。陷入人生低潮的二人，在後疫情時期一同喘息片刻重整自我⋯「人生不如意的時候，就當作是上天賜給我們的一個長假吧！」",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tvnpGh5IhR1FyPS71ZwBQuXmUJ9.jpg",
+      "summary": "曾是歌舞伎町第一名的一條彩音，因故離開東京回到老家朝日町。原本過著悠閒懶散的生活，卻意外憑藉高超的待客技巧，讓家中冷清的小酒館一夕重獲人氣。此時，昔日同學阿俊找上門，兩人決定攜手合作，從地方小店出發，挑戰打造日本第一名店。面對強勁對手、夥伴間的衝突與意想不到的背叛，彩音將以過人的魅力與實力，展開一場痛快淋漓的逆襲之路！",
       "ranks": {
         "asia_total": {
           "rank": 46,
-          "trend": 0,
+          "trend": "new",
           "score": 5.0
         },
         "tw": {
           "rank": 9,
-          "trend": 0,
+          "trend": "new",
           "score": 5.0
         },
         "jp_kr": {
@@ -1328,51 +1328,7 @@
         {
           "name": "LINE TV",
           "rank_tw": 1,
-          "url": "https://www.linetv.tw/drama/23848"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-tv-334253",
-      "tmdb_id": 334253,
-      "type": "tv",
-      "origin": "jp",
-      "title_zh": "老派護理師",
-      "title_orig": "アナログナース～デジタルってなんなんだよ！？～",
-      "year": 2026,
-      "genres": [
-        "劇情"
-      ],
-      "tmdb_rating": 8.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/cTSVJm0Uf8tnRbF965XDiAH1BFN.jpg",
-      "summary": "故事講述在數位轉型與AI急速發展的現代醫療界，一名前往大醫院「百井醫療中心」任職的孤高自由職業護理師，堅持不盲信數據，僅憑藉手寫筆記本與人類的「五感」和直覺救治病患的故事。",
-      "ranks": {
-        "asia_total": {
-          "rank": 47,
-          "trend": 0,
-          "score": 4.8
-        },
-        "tw": {
-          "rank": 10,
-          "trend": 0,
-          "score": 4.8
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "friDay影音",
-          "rank_tw": 3,
-          "url": "https://video.friday.tw/drama/detail/5397"
+          "url": "https://www.linetv.tw/drama/23902"
         }
       ]
     },
@@ -1395,13 +1351,13 @@
       "summary": "為了生存而偽裝成家人的特殊能力者們，面對威脅他們的窮凶極惡的犯罪分子，用與眾不同的方式將其消滅的故事。",
       "ranks": {
         "asia_total": {
-          "rank": 48,
-          "trend": 0,
+          "rank": 47,
+          "trend": 1,
           "score": 4.8
         },
         "tw": {
-          "rank": 11,
-          "trend": 0,
+          "rank": 10,
+          "trend": 1,
           "score": 4.8
         },
         "jp_kr": {
@@ -1424,29 +1380,74 @@
       ]
     },
     {
-      "id": "tmdb-tv-325519",
-      "tmdb_id": 325519,
+      "id": "tmdb-tv-342307",
+      "tmdb_id": 342307,
       "type": "tv",
-      "origin": "tw",
-      "title_zh": "心機",
-      "title_orig": "心機",
+      "origin": "jp",
+      "title_zh": "告解",
+      "title_orig": "告解",
       "year": 2026,
       "genres": [
-        "劇情",
-        "科幻奇幻"
+        "犯罪",
+        "劇情"
       ],
-      "tmdb_rating": 9.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/s6dcNpxaTC7cf4KjIEiOP4V87yB.jpg",
-      "summary": "豪門繼承人范姜睿臣自幼陷於家族權力棋局中，擅以心計自保，偏執愛戀小一歲的七叔範維夏，是他唯一的失算。前世，維夏一再躲避抗拒，直到痛失睿臣後，才明白自己早已深陷其中。",
+      "tmdb_rating": 0.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
+      "summary": "大學生籬翔太酒駕撞死老婦後肇事逃逸，服刑期滿出獄後，仍得面對無法隨刑期結束而消失的罪惡感。失去愛妻的遺族法輪二三久始終難以放下，暗中追查翔太的下落，兩人的人生交錯，探討背負罪孽者究竟該如何贖罪。",
+      "ranks": {
+        "asia_total": {
+          "rank": 48,
+          "trend": "new",
+          "score": 4.8
+        },
+        "tw": {
+          "rank": 11,
+          "trend": "new",
+          "score": 4.8
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 3,
+          "url": "https://video.friday.tw/drama/detail/5501"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-287338",
+      "tmdb_id": 287338,
+      "type": "tv",
+      "origin": "jp",
+      "title_zh": "宛如粼光夫婦日和",
+      "title_orig": "波うららかに、めおと日和",
+      "year": 2025,
+      "genres": [
+        "劇情",
+        "喜劇"
+      ],
+      "tmdb_rating": 8.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/DHkQLS1Ol9zGGwuLcufssmt93w.jpg",
+      "summary": "以昭和11年（1936）為背景，講述一對零交往日結婚的新婚夫妻之間甜蜜而青澀的時光。",
       "ranks": {
         "asia_total": {
           "rank": 49,
-          "trend": 0,
+          "trend": "new",
           "score": 4.5
         },
         "tw": {
           "rank": 12,
-          "trend": 0,
+          "trend": "new",
           "score": 4.5
         },
         "jp_kr": {
@@ -1462,9 +1463,53 @@
       },
       "platforms": [
         {
-          "name": "LINE TV",
-          "rank_tw": 2,
-          "url": "https://www.linetv.tw/drama/23809"
+          "name": "friDay影音",
+          "rank_tw": 1,
+          "url": "https://video.friday.tw/drama/detail/5398"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-334253",
+      "tmdb_id": 334253,
+      "type": "tv",
+      "origin": "jp",
+      "title_zh": "老派護理師",
+      "title_orig": "アナログナース～デジタルってなんなんだよ！？～",
+      "year": 2026,
+      "genres": [
+        "劇情"
+      ],
+      "tmdb_rating": 8.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/cTSVJm0Uf8tnRbF965XDiAH1BFN.jpg",
+      "summary": "故事講述在數位轉型與AI急速發展的現代醫療界，一名前往大醫院「百井醫療中心」任職的孤高自由職業護理師，堅持不盲信數據，僅憑藉手寫筆記本與人類的「五感」和直覺救治病患的故事。",
+      "ranks": {
+        "asia_total": {
+          "rank": 50,
+          "trend": -3,
+          "score": 4.2
+        },
+        "tw": {
+          "rank": 15,
+          "trend": -5,
+          "score": 4.2
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 4,
+          "url": "https://video.friday.tw/drama/detail/5397"
         }
       ]
     },
@@ -1484,13 +1529,13 @@
       "summary": "央大醫院急診醫學部副主任周承俊（霍建華 飾）醫師做出一個大膽決定 —— 錄取成績平平的醫學系畢業生林耿明（蔡凡熙 飾）。資質平庸的他與其他菁英同時加入急診室成為住院醫師，並肩搶救生命。在資深主治醫師何宇華（楊謹華 飾）的帶領下，急診團隊在面對接連不斷的醫療危機、艱難的倫理抉擇，以及院內錯綜複雜的權力角力中，逐漸建立起深厚的情感與信任。",
       "ranks": {
         "asia_total": {
-          "rank": 88,
-          "trend": "new",
+          "rank": 90,
+          "trend": -2,
           "score": 1.0
         },
         "tw": {
-          "rank": 51,
-          "trend": "new",
+          "rank": 53,
+          "trend": -2,
           "score": 1.0
         },
         "jp_kr": {
@@ -1526,13 +1571,13 @@
         "奇幻",
         "驚悚"
       ],
-      "tmdb_rating": 6.7,
+      "tmdb_rating": 6.6,
       "poster_url": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
       "summary": "有一種東西，叫正義，正義需要高強功夫！兩個魯蛇高中生淵仔跟阿義遇上了身懷蓋世武功的流浪漢黃駿，他們不只要重建這個城市的正義，也要解開黃駿的身世之謎，還有「功夫」背後的顛覆性大祕密。",
       "ranks": {
         "asia_total": {
           "rank": 1,
-          "trend": 1,
+          "trend": 0,
           "score": 38.9
         },
         "tw": {
@@ -1583,7 +1628,7 @@
       "ranks": {
         "asia_total": {
           "rank": 2,
-          "trend": -1,
+          "trend": 0,
           "score": 38.0
         },
         "tw": {
@@ -1727,8 +1772,8 @@
           "score": 19.8
         },
         "tw": {
-          "rank": 20,
-          "trend": -5,
+          "rank": 19,
+          "trend": 1,
           "score": 3.3
         },
         "jp_kr": {
@@ -1772,8 +1817,8 @@
           "score": 19.8
         },
         "tw": {
-          "rank": 21,
-          "trend": -5,
+          "rank": 20,
+          "trend": 1,
           "score": 3.3
         },
         "jp_kr": {
@@ -1819,7 +1864,7 @@
         },
         "tw": {
           "rank": 29,
-          "trend": -9,
+          "trend": 0,
           "score": 3.0
         },
         "jp_kr": {
@@ -1865,8 +1910,8 @@
           "score": 16.2
         },
         "tw": {
-          "rank": 39,
-          "trend": -12,
+          "rank": 38,
+          "trend": 1,
           "score": 2.6
         },
         "jp_kr": {
@@ -1911,13 +1956,13 @@
           "score": 15.8
         },
         "tw": {
-          "rank": 38,
-          "trend": -12,
+          "rank": 37,
+          "trend": 1,
           "score": 2.6
         },
         "jp_kr": {
           "rank": 21,
-          "trend": -2,
+          "trend": 0,
           "score": 5.3
         },
         "sea": {
@@ -1957,8 +2002,8 @@
           "score": 15.4
         },
         "tw": {
-          "rank": 14,
-          "trend": -2,
+          "rank": 13,
+          "trend": 1,
           "score": 3.8
         },
         "jp_kr": {
@@ -2003,13 +2048,13 @@
           "score": 14.9
         },
         "tw": {
-          "rank": 28,
-          "trend": -9,
+          "rank": 27,
+          "trend": 1,
           "score": 3.0
         },
         "jp_kr": {
           "rank": 37,
-          "trend": -7,
+          "trend": 0,
           "score": 3.0
         },
         "sea": {
@@ -2044,7 +2089,7 @@
       "ranks": {
         "asia_total": {
           "rank": 12,
-          "trend": 1,
+          "trend": 0,
           "score": 14.0
         },
         "tw": {
@@ -2088,22 +2133,22 @@
       "ranks": {
         "asia_total": {
           "rank": 13,
-          "trend": -1,
+          "trend": 0,
           "score": 13.9
         },
         "tw": {
-          "rank": 45,
-          "trend": -12,
+          "rank": 43,
+          "trend": 2,
           "score": 2.3
         },
         "jp_kr": {
           "rank": 24,
-          "trend": -3,
+          "trend": 0,
           "score": 4.6
         },
         "sea": {
           "rank": 18,
-          "trend": 1,
+          "trend": 0,
           "score": 6.9
         }
       },
@@ -2138,8 +2183,8 @@
           "score": 13.9
         },
         "tw": {
-          "rank": 17,
-          "trend": -3,
+          "rank": 16,
+          "trend": 1,
           "score": 3.5
         },
         "jp_kr": {
@@ -2186,7 +2231,7 @@
         },
         "tw": {
           "rank": 23,
-          "trend": -5,
+          "trend": 0,
           "score": 3.1
         },
         "jp_kr": {
@@ -2196,7 +2241,7 @@
         },
         "sea": {
           "rank": 44,
-          "trend": -1,
+          "trend": 0,
           "score": 3.1
         }
       },
@@ -2277,13 +2322,13 @@
           "score": 11.9
         },
         "tw": {
-          "rank": 52,
-          "trend": -13,
+          "rank": 51,
+          "trend": 1,
           "score": 2.0
         },
         "jp_kr": {
           "rank": 28,
-          "trend": -4,
+          "trend": 0,
           "score": 4.0
         },
         "sea": {
@@ -2318,17 +2363,17 @@
       "ranks": {
         "asia_total": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 11.7
         },
         "tw": {
-          "rank": 36,
-          "trend": "new",
+          "rank": 35,
+          "trend": 1,
           "score": 2.7
         },
         "jp_kr": {
           "rank": 4,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         },
         "sea": {
@@ -2368,17 +2413,17 @@
       "ranks": {
         "asia_total": {
           "rank": 19,
-          "trend": -1,
+          "trend": 0,
           "score": 11.4
         },
         "tw": {
-          "rank": 41,
-          "trend": -12,
+          "rank": 40,
+          "trend": 1,
           "score": 2.5
         },
         "jp_kr": {
           "rank": 38,
-          "trend": -7,
+          "trend": 0,
           "score": 3.0
         },
         "sea": {
@@ -2421,17 +2466,17 @@
       "ranks": {
         "asia_total": {
           "rank": 20,
-          "trend": -1,
+          "trend": 0,
           "score": 10.8
         },
         "tw": {
-          "rank": 35,
-          "trend": -10,
+          "rank": 34,
+          "trend": 1,
           "score": 2.7
         },
         "jp_kr": {
           "rank": 20,
-          "trend": -2,
+          "trend": 0,
           "score": 5.4
         },
         "sea": {
@@ -2466,7 +2511,7 @@
       "ranks": {
         "asia_total": {
           "rank": 21,
-          "trend": -1,
+          "trend": 0,
           "score": 10.0
         },
         "tw": {
@@ -2512,7 +2557,7 @@
       "ranks": {
         "asia_total": {
           "rank": 22,
-          "trend": -1,
+          "trend": 0,
           "score": 10.0
         },
         "tw": {
@@ -2557,7 +2602,7 @@
       "ranks": {
         "asia_total": {
           "rank": 23,
-          "trend": -1,
+          "trend": 0,
           "score": 10.0
         },
         "tw": {
@@ -2603,22 +2648,22 @@
       "ranks": {
         "asia_total": {
           "rank": 24,
-          "trend": -1,
+          "trend": 0,
           "score": 9.9
         },
         "tw": {
-          "rank": 66,
-          "trend": -15,
+          "rank": 64,
+          "trend": 2,
           "score": 1.6
         },
         "jp_kr": {
           "rank": 35,
-          "trend": -7,
+          "trend": 0,
           "score": 3.3
         },
         "sea": {
           "rank": 31,
-          "trend": -1,
+          "trend": 0,
           "score": 4.9
         }
       },
@@ -2649,22 +2694,22 @@
       "ranks": {
         "asia_total": {
           "rank": 25,
-          "trend": -1,
+          "trend": 0,
           "score": 9.2
         },
         "tw": {
-          "rank": 46,
-          "trend": -12,
+          "rank": 44,
+          "trend": 2,
           "score": 2.3
         },
         "jp_kr": {
           "rank": 25,
-          "trend": -2,
+          "trend": 0,
           "score": 4.6
         },
         "sea": {
           "rank": 57,
-          "trend": -1,
+          "trend": 0,
           "score": 2.3
         }
       },
@@ -2695,17 +2740,17 @@
       "ranks": {
         "asia_total": {
           "rank": 27,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         },
         "tw": {
-          "rank": 16,
-          "trend": "new",
+          "rank": 15,
+          "trend": 1,
           "score": 3.5
         },
         "jp_kr": {
           "rank": 18,
-          "trend": "new",
+          "trend": 0,
           "score": 5.5
         },
         "sea": {
@@ -2745,7 +2790,7 @@
       "ranks": {
         "asia_total": {
           "rank": 30,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         },
         "tw": {
@@ -2755,7 +2800,7 @@
         },
         "jp_kr": {
           "rank": 5,
-          "trend": "new",
+          "trend": 0,
           "score": 9.0
         },
         "sea": {
@@ -2789,18 +2834,18 @@
       "summary": "天生跑得快的富樫，遇上為了逃避現實痛苦而拚命奔跑的轉學生小宮。透過100公尺短跑，他們不只成為競爭對手，更建立了深厚的羈絆。數年後，天才跑者富樫因必須持續勝利而感到迷惘與恐懼，而如今已是頂尖跑者的小宮再度出現在他面前……",
       "ranks": {
         "asia_total": {
-          "rank": 37,
-          "trend": "new",
+          "rank": 36,
+          "trend": 1,
           "score": 7.5
         },
         "tw": {
           "rank": 25,
-          "trend": "new",
+          "trend": 0,
           "score": 3.1
         },
         "jp_kr": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 4.4
         },
         "sea": {
@@ -2823,6 +2868,63 @@
       ]
     },
     {
+      "id": "tmdb-movie-1363974",
+      "tmdb_id": 1363974,
+      "type": "movie",
+      "origin": "jp",
+      "title_zh": "關於我轉生變成史萊姆這檔事 劇場版 蒼海之淚篇",
+      "title_orig": "劇場版 転生したらスライムだった件 蒼海の涙編",
+      "year": 2026,
+      "genres": [
+        "動畫",
+        "奇幻",
+        "冒險",
+        "喜劇"
+      ],
+      "tmdb_rating": 8.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/wfbQb2XmEwyqLi3htVyXAxFM2rN.jpg",
+      "summary": "【海淵國】是位於海底，奉水龍為守護神並加以崇拜的國家。那片土地，是過去與其他種族一同在地上生活的人們，為了追求和平之地而漂泊於世界，最終在追求安寧的盡頭，水龍賜給他們的、一個沒有紛爭的王國。然而，這樣的和平並未永遠持續下去—— 。長年為沉眠已久的水龍獻上祈禱的巫女尤菈，在得知有人意圖喚醒水龍，藉此攻打地上後，她帶著一族相傳的「笛子」，前往地上尋求救兵。尤菈來到了【魔導王朝薩里昂】的天帝艾爾梅西亞所統治的渡假島。出現在那裡的是剛結束【魔國聯邦】開國祭，正享受著短暫假期時光的利姆路一行人。利姆路等人接受了艾爾梅西亞的委託，為了拯救尤菈，動身前往【海淵國】。然而陰謀的漩渦早已在海底下悄悄形成…",
+      "ranks": {
+        "asia_total": {
+          "rank": 38,
+          "trend": 3,
+          "score": 7.3
+        },
+        "tw": {
+          "rank": 8,
+          "trend": 1,
+          "score": 4.8
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": 54,
+          "trend": 0,
+          "score": 2.5
+        }
+      },
+      "platforms": [
+        {
+          "name": "LINE TV",
+          "rank_tw": 2,
+          "url": "https://www.linetv.tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
+        },
+        {
+          "name": "Disney+",
+          "rank_tw": 5,
+          "url": "https://www.disneyplus.com/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
+        },
+        {
+          "name": "CatchPlay+",
+          "rank_tw": null,
+          "url": "https://www.catchplay.com/tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
+        }
+      ]
+    },
+    {
       "id": "tmdb-movie-982843",
       "tmdb_id": 982843,
       "type": "movie",
@@ -2841,17 +2943,17 @@
       "ranks": {
         "asia_total": {
           "rank": 39,
-          "trend": "new",
+          "trend": 0,
           "score": 7.3
         },
         "tw": {
-          "rank": 19,
-          "trend": "new",
+          "rank": 18,
+          "trend": 1,
           "score": 3.5
         },
         "jp_kr": {
           "rank": 31,
-          "trend": "new",
+          "trend": 0,
           "score": 3.9
         },
         "sea": {
@@ -2891,8 +2993,8 @@
       "summary": "擁有25年造紙經驗的資深技師萬洙（李炳憲 飾），一直以來對自己的人生感到十分滿意，甚至能發自內心地說：「我已經擁有一切了。」他與妻子美莉（孫藝真 飾）、兩個孩子和兩隻狗過著平凡幸福的日子。然而某天，公司卻突然通知他被解雇。 「很抱歉，我們別無選擇。」",
       "ranks": {
         "asia_total": {
-          "rank": 40,
-          "trend": "new",
+          "rank": 41,
+          "trend": -1,
           "score": 7.2
         },
         "tw": {
@@ -2902,12 +3004,12 @@
         },
         "jp_kr": {
           "rank": 27,
-          "trend": "new",
+          "trend": 0,
           "score": 4.4
         },
         "sea": {
           "rank": 51,
-          "trend": "new",
+          "trend": 0,
           "score": 2.8
         }
       },
@@ -2921,63 +3023,6 @@
           "name": "Viu",
           "rank_tw": null,
           "url": "https://www.viu.com/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-movie-1363974",
-      "tmdb_id": 1363974,
-      "type": "movie",
-      "origin": "jp",
-      "title_zh": "關於我轉生變成史萊姆這檔事 劇場版 蒼海之淚篇",
-      "title_orig": "劇場版 転生したらスライムだった件 蒼海の涙編",
-      "year": 2026,
-      "genres": [
-        "動畫",
-        "奇幻",
-        "冒險",
-        "喜劇"
-      ],
-      "tmdb_rating": 8.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/wfbQb2XmEwyqLi3htVyXAxFM2rN.jpg",
-      "summary": "【海淵國】是位於海底，奉水龍為守護神並加以崇拜的國家。那片土地，是過去與其他種族一同在地上生活的人們，為了追求和平之地而漂泊於世界，最終在追求安寧的盡頭，水龍賜給他們的、一個沒有紛爭的王國。然而，這樣的和平並未永遠持續下去—— 。長年為沉眠已久的水龍獻上祈禱的巫女尤菈，在得知有人意圖喚醒水龍，藉此攻打地上後，她帶著一族相傳的「笛子」，前往地上尋求救兵。尤菈來到了【魔導王朝薩里昂】的天帝艾爾梅西亞所統治的渡假島。出現在那裡的是剛結束【魔國聯邦】開國祭，正享受著短暫假期時光的利姆路一行人。利姆路等人接受了艾爾梅西亞的委託，為了拯救尤菈，動身前往【海淵國】。然而陰謀的漩渦早已在海底下悄悄形成…",
-      "ranks": {
-        "asia_total": {
-          "rank": 41,
-          "trend": "new",
-          "score": 7.0
-        },
-        "tw": {
-          "rank": 9,
-          "trend": "new",
-          "score": 4.5
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": 54,
-          "trend": "new",
-          "score": 2.5
-        }
-      },
-      "platforms": [
-        {
-          "name": "LINE TV",
-          "rank_tw": 3,
-          "url": "https://www.linetv.tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
-        },
-        {
-          "name": "Disney+",
-          "rank_tw": 5,
-          "url": "https://www.disneyplus.com/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
-        },
-        {
-          "name": "CatchPlay+",
-          "rank_tw": null,
-          "url": "https://www.catchplay.com/tw/search?q=%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%92%BC%E6%B5%B7%E4%B9%8B%E6%B7%9A%E7%AF%87"
         }
       ]
     },
@@ -2998,12 +3043,12 @@
       "ranks": {
         "asia_total": {
           "rank": 42,
-          "trend": -4,
+          "trend": 0,
           "score": 7.0
         },
         "tw": {
-          "rank": 6,
-          "trend": 0,
+          "rank": 7,
+          "trend": -1,
           "score": 5.0
         },
         "jp_kr": {
@@ -3013,7 +3058,7 @@
         },
         "sea": {
           "rank": 61,
-          "trend": 1,
+          "trend": 0,
           "score": 2.0
         }
       },
@@ -3043,7 +3088,7 @@
       "ranks": {
         "asia_total": {
           "rank": 46,
-          "trend": "new",
+          "trend": 0,
           "score": 6.9
         },
         "tw": {
@@ -3058,7 +3103,7 @@
         },
         "sea": {
           "rank": 20,
-          "trend": "new",
+          "trend": 0,
           "score": 6.9
         }
       },
@@ -3089,17 +3134,17 @@
       "ranks": {
         "asia_total": {
           "rank": 49,
-          "trend": "new",
+          "trend": 0,
           "score": 6.4
         },
         "tw": {
           "rank": 24,
-          "trend": "new",
+          "trend": 0,
           "score": 3.1
         },
         "jp_kr": {
           "rank": 34,
-          "trend": "new",
+          "trend": 0,
           "score": 3.3
         },
         "sea": {
@@ -3137,14 +3182,14 @@
       "summary": "在超大型颱風接連肆虐、國家陷入混亂的非常時期，內閣總理大臣長內洋次郎（石丸幹二飾演）竟在防災對策會議中遲到十分鐘。緊接著，對這段「空白的十分鐘」提出嚴厲控訴的暴徒森下弘道（佐佐木藏之介飾演）現身，引發震驚全日本的總理襲擊事件。為了迅速平息這場恐怖攻擊，警視廳緊急召集以真壁有希子（天海祐希飾演）等人共組的「緊急事件應對偵訊小組」展開偵訊。然而，森下對犯案動機絕口不提，甚至屢次提出「把總理大臣帶來偵訊室」的無理要求。就在偵訊陷入僵局之際，長內總理身上也逐漸浮現令人不安的疑點。為了揭開真相，真壁與小組成員們義無反顧，決定親自對總理展開偵訊，迎向這場前所未有的最終決戰…。",
       "ranks": {
         "asia_total": {
-          "rank": 66,
-          "trend": -9,
-          "score": 4.8
+          "rank": 63,
+          "trend": 3,
+          "score": 5.1
         },
         "tw": {
-          "rank": 7,
-          "trend": 0,
-          "score": 4.8
+          "rank": 6,
+          "trend": 1,
+          "score": 5.1
         },
         "jp_kr": {
           "rank": null,
@@ -3181,18 +3226,18 @@
       "summary": "罷工敗陣，浩錫失業後一蹶不振，全家生計由妻子美玉苦撐。紀錄片導演藝智被浩錫的悲傷吸引，欲助社會底層的失聲者發聲。她心懷善意，與高富帥丈夫尚佑走向階級彼岸，邀請共度夏日假期。兩段貧富懸殊、本無交集的婚姻，由鏡頭搭橋，隔岸靠近。然而往來越深，差異越明，當四人目光交錯，關懷與嚮往染上欲念，親近也失了分寸⋯⋯。",
       "ranks": {
         "asia_total": {
-          "rank": 67,
-          "trend": "new",
+          "rank": 68,
+          "trend": -1,
           "score": 4.8
         },
         "tw": {
-          "rank": 13,
-          "trend": "new",
+          "rank": 12,
+          "trend": 1,
           "score": 3.8
         },
         "jp_kr": {
           "rank": 60,
-          "trend": "new",
+          "trend": 0,
           "score": 1.0
         },
         "sea": {
@@ -3215,30 +3260,28 @@
       ]
     },
     {
-      "id": "tmdb-movie-610249",
-      "tmdb_id": 610249,
+      "id": "tmdb-movie-458083",
+      "tmdb_id": 458083,
       "type": "movie",
       "origin": "kr",
-      "title_zh": "超完美狗保姆",
-      "title_orig": "멍뭉이",
-      "year": 2023,
+      "title_zh": "縱慾島",
+      "title_orig": "탐하다: 욕망의 섬",
+      "year": 2017,
       "genres": [
-        "喜劇",
-        "劇情",
-        "家庭"
+        "愛情"
       ],
-      "tmdb_rating": 6.8,
-      "poster_url": "https://image.tmdb.org/t/p/w500/ybLgRfC8REp9SQw0McFwtm9UVQt.jpg",
-      "summary": "民秀跟女友求婚，竟爆出原來女友對狗狗的唾液過敏！民秀不得已只好幫愛犬魯尼尋找一個完美保姆！他找來想開咖啡廳卻落空，人生也同樣面臨危機的表哥真國協助，一起為魯尼尋找合適的新保姆。於是，兩個男人一隻狗，踏上從首爾到濟州的「狗保姆面試」之旅，也讓他們開始思考「家庭」究竟該是什麼模樣…。",
+      "tmdb_rating": 5.5,
+      "poster_url": "https://image.tmdb.org/t/p/w500/xnr7ad5006wMEIo6A0k3Rds6TB0.jpg",
+      "summary": "延續韓式大膽情色風格與懸疑佈局，南韓情慾名導盧鎮秀搭配豔星金花媛再續情緣，大膽挑戰灰色地帶。【情慾王朝】驚悚現代版，狂歡淫亂無下限、橫流的肉慾搭配詭譎的人性，不到最後關頭誰也無法分辨善惡之間的真相。一群人來到偏遠的小島冒險，在大自然的野性呼喚下，眾人的劣根性呼之欲出，神秘的謀殺案更引爆彼此之間的猜忌與仇恨，冷血兇手的身分與目的究竟為何？",
       "ranks": {
         "asia_total": {
-          "rank": 68,
-          "trend": -10,
+          "rank": 69,
+          "trend": "new",
           "score": 4.8
         },
         "tw": {
-          "rank": 8,
-          "trend": 0,
+          "rank": 9,
+          "trend": "new",
           "score": 4.8
         },
         "jp_kr": {
@@ -3256,34 +3299,35 @@
         {
           "name": "friDay影音",
           "rank_tw": 3,
-          "url": "https://video.friday.tw/movie/detail/94185"
+          "url": "https://video.friday.tw/movie/detail/151595"
         }
       ]
     },
     {
-      "id": "tmdb-movie-1537151",
-      "tmdb_id": 1537151,
+      "id": "tmdb-movie-1427833",
+      "tmdb_id": 1427833,
       "type": "movie",
-      "origin": "tw",
-      "title_zh": "明日的過客",
-      "title_orig": "Last Night in Taipei",
-      "year": 2026,
+      "origin": "west",
+      "title_zh": "聖誕鼠迷藏",
+      "title_orig": "Hvis ingen går i fella",
+      "year": 2025,
       "genres": [
-        "劇情",
-        "愛情"
+        "家庭",
+        "動畫",
+        "喜劇"
       ],
-      "tmdb_rating": 10.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/iw2b17PHcKUojuQ5uK4eo4Kv9Pu.jpg",
-      "summary": "臺北某夜，白玫和丈夫道別後，漫步西區街頭，無意間遇到了多年失聯的傑克。陌生卻熟悉的交談間，曖昧又帶點疏離。等到阿信的出現，這過去三名曾經為了演員夢形影不離，且在這城市一起打拼的年輕人，重新聚在一起了。然而，這六年來的失聯，是因為他們的友誼不堪一擊，還是繽紛閃爍的城市足以沖刷一切？他們該如何在這一夜重逢，搭夥意外加入的毛毛，瞭解未曾道出的秘密，以及留在這裡或離開這裡的理由？",
+      "tmdb_rating": 6.7,
+      "poster_url": "https://image.tmdb.org/t/p/w500/suVq9kNKTdlSFxMx7GMGxy3BvOj.jpg",
+      "summary": "人類家庭意外闖入老鼠盤據的鄉間老屋，兩方為了爭奪房屋主導權，在聖誕佳節爆發全面大戰！這場人鼠對決將溫馨假期演變成最瘋狂的生存戰場！聖誕鐘聲響起，究竟誰能贏得最終勝利，成為這間房子的真正主人？",
       "ranks": {
         "asia_total": {
-          "rank": 70,
-          "trend": -7,
+          "rank": 72,
+          "trend": 10,
           "score": 4.2
         },
         "tw": {
           "rank": 10,
-          "trend": -1,
+          "trend": 5,
           "score": 4.2
         },
         "jp_kr": {
@@ -3301,51 +3345,7 @@
         {
           "name": "friDay影音",
           "rank_tw": 4,
-          "url": "https://video.friday.tw/movie/detail/151753"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-movie-1291945",
-      "tmdb_id": 1291945,
-      "type": "movie",
-      "origin": "jp",
-      "title_zh": "戰爭俘虜",
-      "title_orig": "Hostages of War",
-      "year": 2022,
-      "genres": [
-        "劇情"
-      ],
-      "tmdb_rating": 8.1,
-      "poster_url": "https://image.tmdb.org/t/p/w500/lzOi0zw7Mf98YpYRQfdvXkZjY4y.jpg",
-      "summary": "在二戰結束前夕，青年原田宇池被蘇聯軍作為俘虜逮捕，被迫在哈薩克的礦山中進行苦勞。因為其日人身分，不斷受到蘇聯軍人和其他戰俘的欺壓，即便在戰後仍不得取回自由，於是他的大半生都在哈薩克的集中營裡度過。",
-      "ranks": {
-        "asia_total": {
-          "rank": 74,
-          "trend": -7,
-          "score": 4.0
-        },
-        "tw": {
-          "rank": 11,
-          "trend": -1,
-          "score": 4.0
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "LINE TV",
-          "rank_tw": 3,
-          "url": "https://www.linetv.tw/drama/20708"
+          "url": "https://video.friday.tw/movie/detail/150844"
         }
       ]
     },
@@ -3368,12 +3368,12 @@
       "ranks": {
         "asia_total": {
           "rank": 75,
-          "trend": -7,
+          "trend": 0,
           "score": 4.0
         },
         "tw": {
-          "rank": 12,
-          "trend": -1,
+          "rank": 11,
+          "trend": 1,
           "score": 4.0
         },
         "jp_kr": {
@@ -3396,30 +3396,29 @@
       ]
     },
     {
-      "id": "tmdb-movie-1427833",
-      "tmdb_id": 1427833,
+      "id": "tmdb-movie-1537151",
+      "tmdb_id": 1537151,
       "type": "movie",
-      "origin": "west",
-      "title_zh": "聖誕鼠迷藏",
-      "title_orig": "Hvis ingen går i fella",
-      "year": 2025,
+      "origin": "tw",
+      "title_zh": "明日的過客",
+      "title_orig": "Last Night in Taipei",
+      "year": 2026,
       "genres": [
-        "家庭",
-        "動畫",
-        "喜劇"
+        "劇情",
+        "愛情"
       ],
-      "tmdb_rating": 6.7,
-      "poster_url": "https://image.tmdb.org/t/p/w500/suVq9kNKTdlSFxMx7GMGxy3BvOj.jpg",
-      "summary": "人類家庭意外闖入老鼠盤據的鄉間老屋，兩方為了爭奪房屋主導權，在聖誕佳節爆發全面大戰！這場人鼠對決將溫馨假期演變成最瘋狂的生存戰場！聖誕鐘聲響起，究竟誰能贏得最終勝利，成為這間房子的真正主人？",
+      "tmdb_rating": 10.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/iw2b17PHcKUojuQ5uK4eo4Kv9Pu.jpg",
+      "summary": "臺北某夜，白玫和丈夫道別後，漫步西區街頭，無意間遇到了多年失聯的傑克。陌生卻熟悉的交談間，曖昧又帶點疏離。等到阿信的出現，這過去三名曾經為了演員夢形影不離，且在這城市一起打拼的年輕人，重新聚在一起了。然而，這六年來的失聯，是因為他們的友誼不堪一擊，還是繽紛閃爍的城市足以沖刷一切？他們該如何在這一夜重逢，搭夥意外加入的毛毛，瞭解未曾道出的秘密，以及留在這裡或離開這裡的理由？",
       "ranks": {
         "asia_total": {
-          "rank": 82,
-          "trend": -8,
+          "rank": 81,
+          "trend": -11,
           "score": 3.6
         },
         "tw": {
-          "rank": 15,
-          "trend": -2,
+          "rank": 14,
+          "trend": -4,
           "score": 3.6
         },
         "jp_kr": {
@@ -3437,7 +3436,7 @@
         {
           "name": "friDay影音",
           "rank_tw": 5,
-          "url": "https://video.friday.tw/movie/detail/150844"
+          "url": "https://video.friday.tw/movie/detail/151753"
         }
       ]
     },
@@ -3458,12 +3457,12 @@
       "ranks": {
         "asia_total": {
           "rank": 83,
-          "trend": "new",
+          "trend": 0,
           "score": 3.5
         },
         "tw": {
-          "rank": 18,
-          "trend": "new",
+          "rank": 17,
+          "trend": 1,
           "score": 3.5
         },
         "jp_kr": {
@@ -3502,13 +3501,13 @@
       "summary": "在遊戲公司工作的旭川（楊祐寧 飾），為開發一項新的恐怖VR遊戲，意外將一尊來自凶宅現場的殘破泥娃娃帶回家，沒想到懷有身孕、身為文物修護師的妻子慕華（蔡思韵 飾）對其產生異常執念，不斷進行修復。隨著家中怪事頻傳，慕華狀態也越來越虛弱，旭川無計可施，輾轉求助通靈驅魔人阿生（張軒睿 飾），而泥娃娃背後深埋的駭人祕密，也隨之浮出水面⋯⋯",
       "ranks": {
         "asia_total": {
-          "rank": 90,
-          "trend": "new",
+          "rank": 89,
+          "trend": 1,
           "score": 3.1
         },
         "tw": {
           "rank": 26,
-          "trend": "new",
+          "trend": 0,
           "score": 3.1
         },
         "jp_kr": {
@@ -3547,13 +3546,13 @@
       "summary": "雙胞胎兄弟哈爾和比爾（席歐詹姆斯分飾），找到一隻父親的舊玩具猴子，但兩人隨後發現，這隻猴子似乎伴隨著邪惡詛咒，每當發條轉動，身邊就會發生一連串駭人死亡事故，讓心愛的人一個個死去…。為了擺脫這場噩夢，兄弟兩人決定將它丟棄，並各自過上新的生活。沒想到多年過去，不明連環死亡事故再度發生，讓哈爾不得不與比爾再度聯手，試圖找到徹底摧毀這隻猴子的方法…。",
       "ranks": {
         "asia_total": {
-          "rank": 98,
-          "trend": -11,
+          "rank": 97,
+          "trend": 1,
           "score": 2.8
         },
         "tw": {
-          "rank": 33,
-          "trend": -9,
+          "rank": 32,
+          "trend": 1,
           "score": 2.8
         },
         "jp_kr": {
@@ -3593,13 +3592,13 @@
       "summary": "嘉銘（劉以豪 飾）、玉欣（袁澧林 飾）和安偉（曹佑寧 飾）是大學登山社的好友。某次登山途中，他們意外迷失方向，儘管沿路綁上白布條作記號，卻不斷繞回原處，彷彿陷入無盡迴圈。荒亂之際，濃霧中隱約出現一個身穿黃色雨衣的身影，讓三人燃起希望。沒想到，詭異現象卻接連發生，真正的噩夢才剛剛開始……。",
       "ranks": {
         "asia_total": {
-          "rank": 100,
-          "trend": "new",
+          "rank": 99,
+          "trend": 1,
           "score": 2.7
         },
         "tw": {
-          "rank": 37,
-          "trend": "new",
+          "rank": 36,
+          "trend": 1,
           "score": 2.7
         },
         "jp_kr": {
@@ -3637,13 +3636,13 @@
       "summary": "1954年，一個的15歲女孩阿月，聽聞哥哥在台北被槍斃的消息，獨自搭火車從嘉義到台北，不顧一切後果的，只為贖回哥哥的屍體帶他回家。 懵懂無知的她初到台北，意外被來自廣東、思鄉而歸不得的三輪車夫所救，他們一起去到極樂殯儀館，但卻不夠錢將哥哥領回。兩個沒有血緣關係的人，因為緣分變成患難之交，展開一段為籌措贖屍費，而賭上性命的旅程。",
       "ranks": {
         "asia_total": {
-          "rank": 108,
-          "trend": "new",
+          "rank": 104,
+          "trend": 4,
           "score": 2.3
         },
         "tw": {
-          "rank": 47,
-          "trend": "new",
+          "rank": 45,
+          "trend": 2,
           "score": 2.3
         },
         "jp_kr": {
@@ -3681,13 +3680,13 @@
       "summary": "新郎高庭生（劉冠廷 飾）與新娘吳黛玲（余香凝 飾）在一生一次的大喜之日，面對多年來打死不相往來的男方父親高盛宏（庹宗華 飾）與母親白雁心（楊貴媚 飾）爭相主持兒子的終生大事，不願得罪父母的高庭生只好聯合岳父老吳（田啟文 飾）、婚顧小芮（9m88 飾）、伴郎大蔡（蔡凡熙 飾），試圖瞞天過海在一天內完美舉辦兩場婚禮。",
       "ranks": {
         "asia_total": {
-          "rank": 120,
-          "trend": "new",
+          "rank": 117,
+          "trend": 3,
           "score": 1.9
         },
         "tw": {
-          "rank": 59,
-          "trend": "new",
+          "rank": 58,
+          "trend": 1,
           "score": 1.9
         },
         "jp_kr": {
@@ -4042,12 +4041,12 @@
         "asia_total": {
           "rank": 7,
           "trend": 0,
-          "score": 6.7
+          "score": 7.6
         },
         "tw": {
-          "rank": 11,
-          "trend": 0,
-          "score": 3.2
+          "rank": 9,
+          "trend": 2,
+          "score": 4.1
         },
         "jp_kr": {
           "rank": 4,
@@ -4062,14 +4061,14 @@
       },
       "platforms": [
         {
+          "name": "LINE TV",
+          "rank_tw": 2,
+          "url": "https://www.linetv.tw/search?q=%E5%90%89%E4%BC%8A%E5%8D%A1%E5%93%87"
+        },
+        {
           "name": "CatchPlay+",
           "rank_tw": 5,
           "url": "https://www.catchplay.com/tw/search?q=%E5%90%89%E4%BC%8A%E5%8D%A1%E5%93%87"
-        },
-        {
-          "name": "LINE TV",
-          "rank_tw": 8,
-          "url": "https://www.linetv.tw/drama/23614"
         },
         {
           "name": "Disney+",
@@ -4131,6 +4130,104 @@
       ]
     },
     {
+      "id": "tmdb-tv-270603",
+      "tmdb_id": 270603,
+      "type": "anime",
+      "origin": "jp",
+      "title_zh": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+      "title_orig": "追放された転生重騎士はゲーム知識で無双する",
+      "year": 2026,
+      "genres": [
+        "動畫",
+        "動作冒險",
+        "科幻奇幻"
+      ],
+      "tmdb_rating": 7.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/wAmAm8pLe7TNUal8GWYa9Z2mm4Z.jpg",
+      "summary": "〈重騎士〉── 這是專精防守，吸引敵人攻擊並保護同伴的職業。 然而，和其他防禦職業相比，兼任其他工作的能力較差， 攻擊能力也弱到甚至無法正常提升等級。 因此──是公認比「冷門」還悽慘的「缺陷」職業。 埃爾瑪生於代代繼〈劍聖〉血脈的艾德梵伯爵家， 身為繼承人，卻在重要儀式〈祝福儀式〉上顯現出人稱「缺陷」職業的〈重騎士〉， 不僅被奪走下任家主的位子，還慘遭流放。 然而就在此時，他找回了前世的記憶， 並意識到這個世界，與他前世沉迷不已的虛擬實境線上遊戲《魔法世界》一模一樣。 而且，埃爾瑪非常清楚。 ＜重騎士＞，才是最強的職業……！ 被伯爵家流放而成為一名冒險者的埃爾瑪， 決定充份活用前世的知識，在這個世界展開高效率攻略。",
+      "ranks": {
+        "asia_total": {
+          "rank": 9,
+          "trend": "new",
+          "score": 6.2
+        },
+        "tw": {
+          "rank": 6,
+          "trend": "new",
+          "score": 4.8
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": 14,
+          "trend": "new",
+          "score": 1.4
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 3,
+          "url": "https://video.friday.tw/anime/detail/5077"
+        },
+        {
+          "name": "CatchPlay+",
+          "rank_tw": null,
+          "url": "https://www.catchplay.com/tw/search?q=%E9%81%AD%E5%88%B0%E6%B5%81%E6%94%BE%E7%9A%84%E8%BD%89%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E6%86%91%E8%97%89%E9%81%8A%E6%88%B2%E7%9F%A5%E8%AD%98%E5%A4%A7%E9%96%8B%E7%84%A1%E9%9B%99"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-313346",
+      "tmdb_id": 313346,
+      "type": "anime",
+      "origin": "jp",
+      "title_zh": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+      "title_orig": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "year": 2026,
+      "genres": [
+        "動畫",
+        "喜劇",
+        "動作冒險",
+        "科幻奇幻"
+      ],
+      "tmdb_rating": 8.1,
+      "poster_url": "https://image.tmdb.org/t/p/w500/o9H7ilP8QoNBTxTOF7ojWbbqbQl.jpg",
+      "summary": "賦予魔術師雷恩突然被公會逐出。他非但沒有絕望，反而收回以往施加在同伴裝備上的大量強化點數，以冒險者身份開啟新生活。聚集在他身邊的，盡是身負重創的異類：心靈封閉的天才、失去親人的戰士，自幼被培育成殺手的暗殺者。雷恩都溫柔地接納了他們的過去與傷痕。在這個存在烏茲衝鋒槍與黑道，過度依賴科技還會削弱魔力的幻想世界中。面對凶惡魔物與黑幫的陰謀，失意者們憑魔力與信念戰鬥，正式展開破天荒的第二人生！",
+      "ranks": {
+        "asia_total": {
+          "rank": 10,
+          "trend": 2,
+          "score": 6.0
+        },
+        "tw": {
+          "rank": 3,
+          "trend": 1,
+          "score": 6.0
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "friDay影音",
+          "rank_tw": 1,
+          "url": "https://video.friday.tw/anime/detail/5363"
+        }
+      ]
+    },
+    {
       "id": "tmdb-tv-198182",
       "tmdb_id": 198182,
       "type": "anime",
@@ -4149,8 +4246,8 @@
       "summary": "六千年前，魔神皇楓秀與七十二根魔神柱從天而降，所有生物沾染魔神柱散發的氣息，立刻會變異成魔族生物，人類隨之進入黑暗年代。隨後，人類強者自行組織六大聖殿，阻擋魔族前進的腳步，逐漸形成人魔共存的局面。主角龍皓晨，為救母加入六大聖殿之一的騎士聖殿成為一名騎士，在一步步成長冒險中，奇遇，詭計，命運般的愛情與友情不斷在他身上上演。龍皓晨堅守騎士精神，通過自己的人格與努力，贏得他人認可。他先是與六大聖殿其他天才少年組成「一號獵魔團」對抗魔族，為人類的生存與尊嚴奮戰。同時不惜獻出生命，守護自己的伙伴與最珍貴的愛人。而世界的局勢變化難測，更多的陰謀在醞釀，更深的秘密也等著他去揭開。而最終龍皓晨是否能贏得神印王座的認可，登上騎士聖殿的最高榮耀，同時他又是否能面對所有真相揭開的那一刻，化解整個世界最大的危機，一切都有待揭曉。",
       "ranks": {
         "asia_total": {
-          "rank": 9,
-          "trend": 0,
+          "rank": 11,
+          "trend": -2,
           "score": 5.8
         },
         "tw": {
@@ -4195,13 +4292,13 @@
       "summary": "這是個怪獸會在日常生活中威脅百姓安全的世界。立志加入專精討伐怪獸組織「日本防衛隊」的日比野卡夫卡，但在不知不覺間放棄了這個夢想，成為了一位專營怪獸清潔業者。「兩人一起將怪獸通通消滅。」過去一同立下這個誓言的兒時玩伴、亞白米娜，現在已成了受人矚目的第3部隊隊長，無法與她站上同一陣線的卡夫卡，深深地為自己感到慚愧。然而，以遇見立志加入防衛隊的市川雷諾為契機，他停止的時間再度動了起來。為了能站在米娜的身邊，為了能從怪獸手中守護百姓。卡夫卡再度朝著過去的夢想邁進。但他卻不知道。怪獸的威脅，正以他料想不到的方式接近他。",
       "ranks": {
         "asia_total": {
-          "rank": 10,
-          "trend": 0,
+          "rank": 12,
+          "trend": -2,
           "score": 5.7
         },
         "tw": {
-          "rank": 9,
-          "trend": 0,
+          "rank": 10,
+          "trend": -1,
           "score": 3.6
         },
         "jp_kr": {
@@ -4253,13 +4350,13 @@
       "summary": "龜有公園前派出所隸屬於東京都新葛飾署，原本只是一間平凡無奇的小派出所。但是自從一位舉世無雙的超級麻煩兼笑料製造者的警員兩津勘吉被分派到此地之後，龜有這個小地方就因為他的存在，而一年365天、一天24小時都不停的有各種數不清的烏龍鬧事發生。公園前派出所也因為這個麻煩，不只可以鬧到警視廳，甚至是因能上達天宮、下至地府的世界第一烏龍警察而名震日本，成為民眾們所熟悉的「烏龍派出所」。",
       "ranks": {
         "asia_total": {
-          "rank": 11,
-          "trend": 0,
+          "rank": 13,
+          "trend": -2,
           "score": 5.4
         },
         "tw": {
-          "rank": 3,
-          "trend": 0,
+          "rank": 4,
+          "trend": -1,
           "score": 5.4
         },
         "jp_kr": {
@@ -4282,12 +4379,12 @@
       ]
     },
     {
-      "id": "tmdb-tv-313346",
-      "tmdb_id": 313346,
+      "id": "tmdb-tv-321518",
+      "tmdb_id": 321518,
       "type": "anime",
       "origin": "jp",
-      "title_zh": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-      "title_orig": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "title_zh": "世界最強的魔女，就此開始",
+      "title_orig": "世界最強の魔女、始めました",
       "year": 2026,
       "genres": [
         "動畫",
@@ -4295,108 +4392,18 @@
         "動作冒險",
         "科幻奇幻"
       ],
-      "tmdb_rating": 8.1,
-      "poster_url": "https://image.tmdb.org/t/p/w500/o9H7ilP8QoNBTxTOF7ojWbbqbQl.jpg",
-      "summary": "賦予魔術師雷恩突然被公會逐出。他非但沒有絕望，反而收回以往施加在同伴裝備上的大量強化點數，以冒險者身份開啟新生活。聚集在他身邊的，盡是身負重創的異類：心靈封閉的天才、失去親人的戰士，自幼被培育成殺手的暗殺者。雷恩都溫柔地接納了他們的過去與傷痕。在這個存在烏茲衝鋒槍與黑道，過度依賴科技還會削弱魔力的幻想世界中。面對凶惡魔物與黑幫的陰謀，失意者們憑魔力與信念戰鬥，正式展開破天荒的第二人生！",
-      "ranks": {
-        "asia_total": {
-          "rank": 12,
-          "trend": 0,
-          "score": 5.1
-        },
-        "tw": {
-          "rank": 4,
-          "trend": 0,
-          "score": 5.1
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "friDay影音",
-          "rank_tw": 1,
-          "url": "https://video.friday.tw/anime/detail/5363"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-tv-312850",
-      "tmdb_id": 312850,
-      "type": "anime",
-      "origin": "jp",
-      "title_zh": "亂世千金倪亞·利斯頓 轉生為嬌弱千金的弒神武人華麗無雙錄",
-      "title_orig": "凶乱令嬢ニア‧リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
-      "year": 2026,
-      "genres": [
-        "動畫",
-        "科幻奇幻"
-      ],
-      "tmdb_rating": 7.5,
-      "poster_url": "https://image.tmdb.org/t/p/w500/3Wc5CjF7cJabDdN1hmwOfhUFaHu.jpg",
-      "summary": "擁有最強前世的轉生千金，第二人生也要大鬧天下!! 「既然人難免一死，我寧可死在戰鬥中。」過去曾有個達成弒神偉業的大英雄。 強大過頭的她在臨死之際，仍夢想著能遇見殺得了自己的強大對手──想不到在死亡的另一端等待著她的，竟是轉生成為嬌弱貴族千金的嶄新人生!? 她在未來的世界成為有著美麗容貌，身體卻過於孱弱的千金小姐倪亞‧利斯頓，獲得第二人生後，仍追求與強者的邂逅，愉悅地投身於接連不斷的戰場之中！ 「──啊哈哈！還愣什麼呢！再不快點擺好架式，可就只能任我蹂躪了唷！」 由美如天使的亂世千金主演的最強無雙傳說，在此揭開序幕!!",
-      "ranks": {
-        "asia_total": {
-          "rank": 13,
-          "trend": 0,
-          "score": 4.8
-        },
-        "tw": {
-          "rank": 6,
-          "trend": 0,
-          "score": 4.8
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "friDay影音",
-          "rank_tw": 3,
-          "url": "https://video.friday.tw/anime/detail/5358"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-tv-243224",
-      "tmdb_id": 243224,
-      "type": "anime",
-      "origin": "cn_hk",
-      "title_zh": "凡人修仙傳",
-      "title_orig": "凡人修仙传",
-      "year": 2025,
-      "genres": [
-        "劇情",
-        "科幻奇幻"
-      ],
-      "tmdb_rating": 7.7,
-      "poster_url": "https://image.tmdb.org/t/p/w500/m8qf6zMaxcUtGT9taj94hWR9jHk.jpg",
-      "summary": "該劇改編自忘語的同名小說，講述了一箇資質平庸的山邨窮小子，在機緣巧合下進入脩僊門派，依靠自己的謀畧與謹愼，一路不斷努力突破、熱血脩僊的故事。",
+      "tmdb_rating": 7.6,
+      "poster_url": "https://image.tmdb.org/t/p/w500/bPyxZhy9ikgICgCw5RomKNs22u3.jpg",
+      "summary": "因為覺醒了最弱等級技能，而被家族掃地出門的少女・羅娜。然而那項技能的真面目，居然是能夠瀏覽這個世界的「攻略網站」的 SSS 級作弊技能【網際網路】！為了追求自由和平的生活，踏上「世界最強的魔女」旅程的羅娜，她那無厘頭的冒險日常！",
       "ranks": {
         "asia_total": {
           "rank": 14,
-          "trend": 0,
+          "trend": "new",
           "score": 4.2
         },
         "tw": {
           "rank": 8,
-          "trend": 0,
+          "trend": "new",
           "score": 4.2
         },
         "jp_kr": {
@@ -4414,7 +4421,7 @@
         {
           "name": "friDay影音",
           "rank_tw": 4,
-          "url": "https://video.friday.tw/anime/detail/5012"
+          "url": "https://video.friday.tw/anime/detail/5391"
         }
       ]
     },
@@ -4461,52 +4468,6 @@
           "name": "WeTV",
           "rank_tw": 6,
           "url": "https://wetv.vip/zh-tw/search?q=%E5%8A%8D%E4%BE%86"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-tv-333622",
-      "tmdb_id": 333622,
-      "type": "anime",
-      "origin": "jp",
-      "title_zh": "用【循環利息】強制收回借出的魔力",
-      "title_orig": "貸した魔力は【リボ払い】で強制徴収",
-      "year": 2026,
-      "genres": [
-        "動畫",
-        "動作冒險",
-        "科幻奇幻"
-      ],
-      "tmdb_rating": 6.8,
-      "poster_url": "https://image.tmdb.org/t/p/w500/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
-      "summary": "這是創世神賜予的「天賦」會對一個人的人生帶來巨大變化的世界——。 居住在邊境村莊、心地善良的少年連特，獲得了能將自己的魔力「借給」同伴，極為稀有的輔助能力「魔藏庫」。他與村裡的兒時玩伴們組成了隊伍「斷空之劍」，懷抱著身為輔助者的使命，踏上冒險之旅。然而，始終很弱的連特卻被視為累贅，最後甚至慘遭隊伍無情「放逐」！ 連特心中燃起了強烈的憤怒與復仇之火，他的天賦也因此進化，導致真正的能力就此覺醒——那就是，能將自己長年借出的龐大魔力【強制收回】的技能。 向背叛自己的「前夥伴」討回魔力，並以此為養分持續成長。 屬於連特的「復仇」故事，現在正式揭開序幕！",
-      "ranks": {
-        "asia_total": {
-          "rank": 18,
-          "trend": 0,
-          "score": 3.6
-        },
-        "tw": {
-          "rank": 10,
-          "trend": 0,
-          "score": 3.6
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "friDay影音",
-          "rank_tw": 5,
-          "url": "https://video.friday.tw/anime/detail/5388"
         }
       ]
     },
@@ -4599,6 +4560,50 @@
       ]
     },
     {
+      "id": "tmdb-tv-129336",
+      "tmdb_id": 129336,
+      "type": "variety",
+      "origin": "tw",
+      "title_zh": "大嘻哈時代",
+      "title_orig": "大嘻哈時代",
+      "year": 2021,
+      "genres": [
+        "實境秀"
+      ],
+      "tmdb_rating": 7.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lquzveAVoKiIqWgV29L4so6sxBQ.jpg",
+      "summary": "",
+      "ranks": {
+        "asia_total": {
+          "rank": 3,
+          "trend": 6,
+          "score": 4.5
+        },
+        "tw": {
+          "rank": 1,
+          "trend": 1,
+          "score": 4.5
+        },
+        "jp_kr": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        },
+        "sea": {
+          "rank": null,
+          "trend": null,
+          "score": 0.0
+        }
+      },
+      "platforms": [
+        {
+          "name": "LINE TV",
+          "rank_tw": 2,
+          "url": "https://www.linetv.tw/drama/23906"
+        }
+      ]
+    },
+    {
       "id": "tmdb-tv-94381",
       "tmdb_id": 94381,
       "type": "variety",
@@ -4615,13 +4620,13 @@
       "summary": "In the Frank Church Wilderness, the only means of transport and accessing supplies are by way of the largest un-dammed river in North America, the Salmon River, commonly referred to as “The River of No Return.” Under these circumstances, the residents of “The Frank” tackle everyday life in one of America’s last frontiers – from twenty-somethings seeking to test their limits, to the living legends of the River who have chosen to spend their lives there.",
       "ranks": {
         "asia_total": {
-          "rank": 3,
-          "trend": 0,
+          "rank": 4,
+          "trend": -1,
           "score": 4.0
         },
         "tw": {
-          "rank": 1,
-          "trend": 0,
+          "rank": 2,
+          "trend": -1,
           "score": 4.0
         },
         "jp_kr": {
@@ -4659,8 +4664,8 @@
       "summary": "The ups and downs of dating get all too real as single men and women embark on their search for a partner worthy of love and marriage.",
       "ranks": {
         "asia_total": {
-          "rank": 4,
-          "trend": 0,
+          "rank": 5,
+          "trend": -1,
           "score": 4.0
         },
         "tw": {
@@ -4703,8 +4708,8 @@
       "summary": "歐本海姆集團的精英經紀人向洛杉磯的富裕買家推銷奢華的住宅環境。人際關係至關重要，這往往意味著有好戲可看了。",
       "ranks": {
         "asia_total": {
-          "rank": 5,
-          "trend": 0,
+          "rank": 6,
+          "trend": -1,
           "score": 4.0
         },
         "tw": {
@@ -4747,8 +4752,8 @@
       "summary": "A squad of celebrity travel junkies forms the Global Vibe Tribe, tracing Earth's pulse to uncover its freshest hidden gems. Through wildly original journeys, they chase universal joy across the planet, one vibing destination at a time.",
       "ranks": {
         "asia_total": {
-          "rank": 6,
-          "trend": 0,
+          "rank": 7,
+          "trend": -1,
           "score": 3.3
         },
         "tw": {
@@ -4791,8 +4796,8 @@
       "summary": "節目找來了數對兄妹一同參與，而節目中他們必須互相隱藏身份，但在發現親手足有曖昧對象時，可以默默給予幫助，而血緣關係帶來的羈絆，也將會讓他們產生相互影響的想法。這是一檔兄妹們聚在一起互相尋找戀人的家庭干預戀愛真人秀。",
       "ranks": {
         "asia_total": {
-          "rank": 7,
-          "trend": 0,
+          "rank": 8,
+          "trend": -1,
           "score": 3.0
         },
         "tw": {
@@ -4835,8 +4840,8 @@
       "summary": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members. The program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
       "ranks": {
         "asia_total": {
-          "rank": 8,
-          "trend": 0,
+          "rank": 9,
+          "trend": -1,
           "score": 2.8
         },
         "tw": {
@@ -4860,50 +4865,6 @@
           "name": "Viu",
           "rank_tw": null,
           "url": "https://www.viu.com/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-tv-129336",
-      "tmdb_id": 129336,
-      "type": "variety",
-      "origin": "tw",
-      "title_zh": "大嘻哈時代",
-      "title_orig": "大嘻哈時代",
-      "year": 2021,
-      "genres": [
-        "實境秀"
-      ],
-      "tmdb_rating": 7.0,
-      "poster_url": "https://image.tmdb.org/t/p/w500/lquzveAVoKiIqWgV29L4so6sxBQ.jpg",
-      "summary": "",
-      "ranks": {
-        "asia_total": {
-          "rank": 9,
-          "trend": 0,
-          "score": 2.5
-        },
-        "tw": {
-          "rank": 2,
-          "trend": 0,
-          "score": 2.5
-        },
-        "jp_kr": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        },
-        "sea": {
-          "rank": null,
-          "trend": null,
-          "score": 0.0
-        }
-      },
-      "platforms": [
-        {
-          "name": "LINE TV",
-          "rank_tw": 6,
-          "url": "https://www.linetv.tw/drama/23906"
         }
       ]
     },
