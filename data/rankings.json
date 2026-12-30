@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:44:25+08:00",
+ "updated_at": "2026-12-30T16:23:23+08:00",
  "regions": {
   "asia_total": "亞洲總榜",
   "tw": "台灣",
@@ -7,6 +7,52 @@
   "sea": "東南亞"
  },
  "items": [
+  {
+   "id": "tmdb-tv-37854",
+   "tmdb_id": 37854,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "航海王",
+   "title_orig": "ワンピース",
+   "year": 1999,
+   "genres": [
+    "动作冒险",
+    "喜剧",
+    "动画"
+   ],
+   "tmdb_rating": 8.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg",
+   "summary": "有財富、名聲、勢力、擁有世界上的一切的「海賊王」哥爾·D·羅傑在即將遭到處刑前說了一段話：「想要我的財寶嗎？想要的話可以全部給你。去找吧！我把所有的財寶都放在那裡！」後來世界上的人們將這個寶藏稱作「大秘寶」（ONE PIECE），為了爭奪大秘寶「ONE PIECE」，而先後爭相出海成為海賊，因此造就了「大海賊時代」。主角蒙其·D·魯夫為了要實現與紅髮傑克的約定而出海，在遙遠的路途上找尋著志同道合的夥伴，進入「偉大的航道」，目標是得到「ONE PIECE」與成為「海賊王」。",
+   "ranks": {
+    "asia_total": {
+     "rank": 1,
+     "trend": 0,
+     "score": 24.8
+    },
+    "tw": {
+     "rank": 1,
+     "trend": 0,
+     "score": 11.4
+    },
+    "jp_kr": {
+     "rank": 1,
+     "trend": 0,
+     "score": 9.3
+    },
+    "sea": {
+     "rank": 1,
+     "trend": 0,
+     "score": 6.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
   {
    "id": "tmdb-tv-31910",
    "tmdb_id": 31910,
@@ -25,7 +71,7 @@
    "summary": "在終結山谷的激戰過了二年半之後，鳴人結束與自來也的修行之旅回到了木葉忍者村，與成為醫療忍者的小櫻以及感覺和以前一樣的卡卡西組成小隊，並再次接受搶奪鈴鐺的生存演習，已經成長的鳴人與小櫻成功通過演習。而就在鳴人與夥伴們重逢之時，「曉」的魔掌開始伸向已經成為風影的我愛羅。",
    "ranks": {
     "asia_total": {
-     "rank": 1,
+     "rank": 2,
      "trend": 0,
      "score": 23.7
     },
@@ -35,12 +81,12 @@
      "score": 10.9
     },
     "jp_kr": {
-     "rank": 1,
+     "rank": 2,
      "trend": 0,
      "score": 8.9
     },
     "sea": {
-     "rank": 1,
+     "rank": 2,
      "trend": 0,
      "score": 6.0
     }
@@ -76,7 +122,7 @@
    "summary": "107年前（743年），世界上突然出現了以捕食人類為唯一行為的「巨人」。巨人力量強大且有再生能力，人類無法與之抗衡，面臨滅種之災。面臨著生存危機而殘存下來的人類逃到了一個地方，蓋起了三道巨大的城牆包圍此地，令牆外巨人無法入侵。人們在這隔絕的環境裡享受了一百多年的和平。直到主角艾連．葉卡十歲那年，60公尺高的「超大型巨人」突然出現，以壓倒性的力量破壞最外圍的「瑪利亞之牆」，其後瞬間消失；牆外的巨人們在破壞的城牆缺口成群的衝進牆內捕食人類，人類只好退到第二道城牆之內。\n\n艾連在親眼看著人們以及自己的母親被巨人吞食後，僥倖逃入第二道城牆「羅塞之牆」內。懷著對巨人無法形容的憎恨，艾連誓言一匹不留殺死所有巨人。瑪利亞城牆崩壞的兩年後，艾連加入104期訓練兵團學習和巨人戰鬥的技術。在訓練兵團的三年，艾連在同期訓練兵裡有著其他人無法比擬的強悍精神力。就在訓練兵團結訓之前，超大型巨人再次出現並衝毀羅塞之牆，艾連隨訓練兵團一同與巨人作戰……",
    "ranks": {
     "asia_total": {
-     "rank": 2,
+     "rank": 3,
      "trend": 0,
      "score": 23.5
     },
@@ -86,12 +132,12 @@
      "score": 10.8
     },
     "jp_kr": {
-     "rank": 2,
+     "rank": 3,
      "trend": 0,
      "score": 8.9
     },
     "sea": {
-     "rank": 2,
+     "rank": 3,
      "trend": 0,
      "score": 5.9
     }
@@ -127,7 +173,7 @@
    "summary": "一隻名為九尾妖狐的強大魔獸襲擊了忍者五大國之一的火之國木葉忍者村。為了解決這場災難，木葉忍者村的首領「第四代火影」將九尾妖狐封印在剛出生的兒子漩渦鳴人體內，讓鳴人成為九尾妖狐的祭品之力；鳴人的父親在戰鬥中殉職身亡，而原本已經退休的第三代火影則再次成為木葉忍者村的領導者。鳴人從小就被木葉忍者村的村民們視為破壞村子奪走無數人命的九尾妖狐的化身而無視並排擠他。由於第三代火影禁止任何人提及這起事件，鳴人對於九尾妖狐一無所知，因此鳴人為了得到大家的認同而以成為歷代最強的火影為目標。直到12年後，背叛村子的忍者水木向鳴人透露了真相。隨後鳴人在戰鬥中擊敗了水木，得到他的老師伊魯卡的認同。\n\n不久之後，鳴人終於成為一名忍者，與他視為競爭對手的宇智波佐助以及暗戀的春野櫻一起組成了由上忍旗木卡卡西帶領的第七班。佐助是宇智波一族的倖存者，在小時候，他的哥哥宇智波鼬將除了自己以外的族人全部殺死，自從那時候起佐助就以殺死哥哥為目標；小櫻是喜歡佐助的少女；卡卡西是木葉忍者村第一的高手，人稱「寫輪眼的卡卡西」。鳴人在第七班開始忍者的生涯並執行各式各樣的任務。\n\n第七班在經過數次任務，包括在波之國進行的重大任務之後，卡卡西認同第七班能參加可以晉升到中忍級別並執行困難任務的中忍考試。在考試期間，被通緝的逃亡忍者大蛇丸入侵了木葉忍者村並殺死了第三代火影。傳說的三忍之一的自來也拒絕擔任「第五代火影」的職位，並與鳴人一同尋找了他所推薦適合擔任「第五代火影」的綱手。中間與尋求鋼手治療自己的大蛇丸發生衝突並得知大蛇丸之所以想得到佐助是因為佐助所擁有的寫輪眼的力量。\n\n在尋找綱手的過程中，遇到目的是九尾妖狐的「曉」的成員宇智波鼬與干柿鬼鮫，而鼬是屠殺宇智波一族的兇手，佐助遇到鼬想要為一族復仇不成反被打成重傷。對此感到無力的佐助離開村子而前去找大蛇丸尋求能殺死鼬的力量。在佐助離開村子時小櫻前去處阻止卻被打暈，鋼手從小櫻得知事情經過後派出包含鳴人在內的五名忍者找回佐助，但是鳴人最後還是無法奪回佐助。鳴人與小櫻還是不放棄佐助。為了三年後能將佐助帶回木葉忍者村，鳴人成為自來也的徒弟並離開木葉忍者村進行修行之旅，而小櫻則成為綱手的徒弟。",
    "ranks": {
     "asia_total": {
-     "rank": 3,
+     "rank": 4,
      "trend": 0,
      "score": 23.2
     },
@@ -137,12 +183,12 @@
      "score": 10.7
     },
     "jp_kr": {
-     "rank": 3,
+     "rank": 4,
      "trend": 0,
      "score": 8.7
     },
     "sea": {
-     "rank": 3,
+     "rank": 4,
      "trend": 0,
      "score": 5.8
     }
@@ -157,52 +203,6 @@
      "name": "LINE TV",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/46260-naruto/watch?locale=TW"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-37854",
-   "tmdb_id": 37854,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "航海王",
-   "title_orig": "ワンピース",
-   "year": 1999,
-   "genres": [
-    "动作冒险",
-    "喜剧",
-    "动画"
-   ],
-   "tmdb_rating": 8.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg",
-   "summary": "有財富、名聲、勢力、擁有世界上的一切的「海賊王」哥爾·D·羅傑在即將遭到處刑前說了一段話：「想要我的財寶嗎？想要的話可以全部給你。去找吧！我把所有的財寶都放在那裡！」後來世界上的人們將這個寶藏稱作「大秘寶」（ONE PIECE），為了爭奪大秘寶「ONE PIECE」，而先後爭相出海成為海賊，因此造就了「大海賊時代」。主角蒙其·D·魯夫為了要實現與紅髮傑克的約定而出海，在遙遠的路途上找尋著志同道合的夥伴，進入「偉大的航道」，目標是得到「ONE PIECE」與成為「海賊王」。",
-   "ranks": {
-    "asia_total": {
-     "rank": 4,
-     "trend": 0,
-     "score": 23.0
-    },
-    "tw": {
-     "rank": 5,
-     "trend": 0,
-     "score": 10.6
-    },
-    "jp_kr": {
-     "rank": 4,
-     "trend": 0,
-     "score": 8.7
-    },
-    "sea": {
-     "rank": 4,
-     "trend": 0,
-     "score": 5.8
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -229,7 +229,7 @@
      "score": 22.9
     },
     "tw": {
-     "rank": 6,
+     "rank": 5,
      "trend": 0,
      "score": 10.5
     },
@@ -275,7 +275,7 @@
      "score": 22.8
     },
     "tw": {
-     "rank": 7,
+     "rank": 6,
      "trend": 0,
      "score": 10.5
     },
@@ -319,103 +319,6 @@
    ]
   },
   {
-   "id": "tmdb-tv-220542",
-   "tmdb_id": 220542,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "藥師少女的獨語",
-   "title_orig": "薬屋のひとりごと",
-   "year": 2023,
-   "genres": [
-    "动画",
-    "悬疑",
-    "剧情"
-   ],
-   "tmdb_rating": 8.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/woiIhg5ccepHROYWRjy9A0f562A.jpg",
-   "summary": "出身煙花巷的貓貓是善於推理和具豐富藥理知識的少女，原本在煙花巷擔任藥師，但由於外出採藥時遭人口販子拐賣至後宮作下級侍女（宮女），意外被管理後宮的宦官壬氏發現其才能。憑藉自身的學識和技能，貓貓在勾心鬥角的宮廷中排憂解難、逐漸建立人脈對宮廷產生影響力，也發掘出宮廷裡不為人知的一面。",
-   "ranks": {
-    "asia_total": {
-     "rank": 7,
-     "trend": 0,
-     "score": 21.9
-    },
-    "tw": {
-     "rank": 1,
-     "trend": 0,
-     "score": 10.9
-    },
-    "jp_kr": {
-     "rank": 18,
-     "trend": 0,
-     "score": 7.6
-    },
-    "sea": {
-     "rank": 18,
-     "trend": 0,
-     "score": 5.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 5,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-61374",
-   "tmdb_id": 61374,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "東京喰種",
-   "title_orig": "東京喰種トーキョーグール",
-   "year": 2014,
-   "genres": [
-    "动画",
-    "剧情",
-    "Sci-Fi & Fantasy"
-   ],
-   "tmdb_rating": 8.2,
-   "poster_url": "https://image.tmdb.org/t/p/w500/i5NXFSbiRQEx7ZDfEiD70JJZ2pJ.jpg",
-   "summary": "在東京街頭，一切成謎的吃人怪人「喰種」正悄悄在人類世界擴張他們的勢力。\n\n平凡的大學生金木研因為遭到喰種獵食而性命垂危，醫生為他進行了器官移植手術，但是器官提供者其實是獵食他的喰種。在病床上醒來的金木很快就感覺到身體不對勁，原本記憶中美味的食物全都走味到難以下嚥。\n\n一開始，即使好幾天不吃東西他也不會餓，但不久，激烈的空腹感開始折磨他。當他意識到，能引起他食慾的對象只剩下街上擦身而過的男男女女，他絕望的日子也就此開始──",
-   "ranks": {
-    "asia_total": {
-     "rank": 8,
-     "trend": 0,
-     "score": 21.8
-    },
-    "tw": {
-     "rank": 8,
-     "trend": 0,
-     "score": 10.1
-    },
-    "jp_kr": {
-     "rank": 7,
-     "trend": 0,
-     "score": 8.2
-    },
-    "sea": {
-     "rank": 7,
-     "trend": 0,
-     "score": 5.5
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/61374-dong-jing-can-zhong-tokiyoguru/watch?locale=TW"
-    }
-   ]
-  },
-  {
    "id": "tmdb-tv-120089",
    "tmdb_id": 120089,
    "type": "anime",
@@ -433,22 +336,22 @@
    "summary": "每一個人，都有不能展現給任何人看的一面──這是個世界各國都在檯面下進行激烈情報戰的時代。東國與西國，兩國之間已持續冷戰了十多年。隸屬於西國情報局對東課〈WISE〉的幹練間諜〈黃昏〉，被指派一項極機密任務，奉命接近威脅東西和平的危險人物，要刺探出東國國家統一黨黨魁──唐納文‧戴斯蒙德的戰爭計畫。其任務名為──行動代號〈梟〉。任務內容是：「在一週內組好家庭，並潛入戴斯蒙德兒子所就讀的名校。」於是〈黃昏〉扮起精神科醫生──洛伊德‧佛傑，開始組織家庭。然而，他找到的女兒‧安妮亞是會讀心的超能力者，妻子‧約兒則是位暗殺者！由於利害一致，三人便互相隱瞞真實身分，並展開共同生活。世界的和平，就這樣被託付給狀況百出的臨時家庭──",
    "ranks": {
     "asia_total": {
-     "rank": 9,
+     "rank": 7,
      "trend": 0,
      "score": 21.7
     },
     "tw": {
-     "rank": 9,
+     "rank": 7,
      "trend": 0,
      "score": 10.0
     },
     "jp_kr": {
-     "rank": 8,
+     "rank": 7,
      "trend": 0,
      "score": 8.2
     },
     "sea": {
-     "rank": 8,
+     "rank": 7,
      "trend": 0,
      "score": 5.4
     }
@@ -499,22 +402,22 @@
    "summary": "在現世，死神朽木露琪亞突然闖進了從小就有強大靈力的少年—黑崎一護的臥室，緊接著一隻名為虛的怪物攻擊了一護的家人，一護和露琪亞一起投入了消滅虛的戰鬥中。露琪亞在戰鬥中受傷並無法行動，所以她只得把斬魄刀插進一護的身體裡，藉此把死神的靈力給一護，讓他變成一位死神。從此，擁有了「為了守護」所需力量的少年，他的生活，發生了翻天覆地的變化……",
    "ranks": {
     "asia_total": {
-     "rank": 10,
+     "rank": 8,
      "trend": 0,
      "score": 21.7
     },
     "tw": {
-     "rank": 10,
+     "rank": 8,
      "trend": 0,
      "score": 10.0
     },
     "jp_kr": {
-     "rank": 9,
+     "rank": 8,
      "trend": 0,
      "score": 8.2
     },
     "sea": {
-     "rank": 9,
+     "rank": 8,
      "trend": 0,
      "score": 5.4
     }
@@ -545,22 +448,22 @@
    "summary": "故事主怎是一個名叫小智的男孩，今年剛滿10歲，住在真新鎮中，與母親相依為命。原來在那裡，任何人只要一滿十歲，就可以獲得神奇寶貝使用執照，並從神奇寶貝博士大木博士手中領取一隻神奇寶貝。小智為了要成為一流的神奇寶貝大師，而必須踏上修行的旅程接受考驗，不料出發的當天，小智卻因為睡懶覺而誤了時間，比其他人晚了一步，好不容易從博士那裡領來沒人要的「皮卡丘」，誰知「皮卡丘」卻難以照料又特別固執。就在前往下一站常盤市的途中，他們遇上了麻煩！皮卡丘被野生神奇寶貝襲擊，危在旦夕……成功是必須靠團隊的努力與默契……就這樣，小智和皮卡丘就此展開他們艱辛的冒險旅程……",
    "ranks": {
     "asia_total": {
-     "rank": 11,
+     "rank": 9,
      "trend": 0,
      "score": 21.6
     },
     "tw": {
-     "rank": 11,
+     "rank": 9,
      "trend": 0,
      "score": 10.0
     },
     "jp_kr": {
-     "rank": 10,
+     "rank": 9,
      "trend": 0,
      "score": 8.2
     },
     "sea": {
-     "rank": 10,
+     "rank": 9,
      "trend": 0,
      "score": 5.4
     }
@@ -591,22 +494,22 @@
    "summary": "《獵人×獵人》（Hunter x Hunter）劇情圍繞著少年小傑為了尋找下落不明的傳奇獵人父親金·富力士，而立志成為獵人並踏上冒險旅程的故事，他結識了摯友奇犽、酷拉皮卡與雷歐力等夥伴，一起經歷了包括獵人試験、天空競技場、友克鑫市的幻影旅團篇、貪婪之島、嵌合蟻篇等章節，探索未知世界、挑戰強大敵人、解開身世之謎，並學習和運用「念能力」來成長，最終揭示了關於獵人世界的廣闊與黑暗",
    "ranks": {
     "asia_total": {
-     "rank": 12,
+     "rank": 10,
      "trend": 0,
      "score": 21.6
     },
     "tw": {
-     "rank": 12,
+     "rank": 10,
      "trend": 0,
      "score": 9.9
     },
     "jp_kr": {
-     "rank": 11,
+     "rank": 10,
      "trend": 0,
      "score": 8.1
     },
     "sea": {
-     "rank": 11,
+     "rank": 10,
      "trend": 0,
      "score": 5.4
     }
@@ -642,22 +545,22 @@
    "summary": "2022年，人類終於開發出真正的 VR（虛擬實境）。 桐人身為 VRMMORPG「Sword Art Online」的玩家其中一人， 正當大家盡情地享受於 SAO 的世界時， 包含他在內的一萬多名玩家被迫參加遊戲製作者的死亡遊戲。 那就是，只有將遊戲破關，才能夠登出這個世界， 而若是玩家在遊戲中死亡，現實的肉體也會死亡。 這正是 SAO 恐怖的真相。 桐人比其他人還要早接受此事實， 不打算組隊，以獨行玩家身分投身於看不見終點的死鬥中...",
    "ranks": {
     "asia_total": {
-     "rank": 13,
+     "rank": 11,
      "trend": 0,
      "score": 21.6
     },
     "tw": {
-     "rank": 13,
+     "rank": 11,
      "trend": 0,
      "score": 9.9
     },
     "jp_kr": {
-     "rank": 12,
+     "rank": 11,
      "trend": 0,
      "score": 8.1
     },
     "sea": {
-     "rank": 12,
+     "rank": 11,
      "trend": 0,
      "score": 5.4
     }
@@ -693,22 +596,22 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 14,
+     "rank": 12,
      "trend": 0,
      "score": 21.5
     },
     "tw": {
-     "rank": 14,
+     "rank": 12,
      "trend": 0,
      "score": 9.9
     },
     "jp_kr": {
-     "rank": 13,
+     "rank": 12,
      "trend": 0,
      "score": 8.1
     },
     "sea": {
-     "rank": 13,
+     "rank": 12,
      "trend": 0,
      "score": 5.4
     }
@@ -740,22 +643,22 @@
    "summary": "史派克和傑特是駕駛飛船Bebop號在宇宙中以捉拿逃犯獲取獎金為生的賞金獵人。兩人在星際間的旅程中，結識了身負巨債、嗜財如命的美女菲和電腦神童艾德，並收養了擁有高智商的數據狗愛因。從此，四人一狗遊蕩在廣闊的宇宙之中，在自己與他人的生活中經歷著種種悲歡離合，也尋找著各自的過去。",
    "ranks": {
     "asia_total": {
-     "rank": 15,
+     "rank": 13,
      "trend": 0,
      "score": 21.5
     },
     "tw": {
-     "rank": 15,
+     "rank": 13,
      "trend": 0,
      "score": 9.9
     },
     "jp_kr": {
-     "rank": 14,
+     "rank": 13,
      "trend": 0,
      "score": 8.1
     },
     "sea": {
-     "rank": 14,
+     "rank": 13,
      "trend": 0,
      "score": 5.4
     }
@@ -786,22 +689,22 @@
    "summary": "34歲、處男、無職的家裡蹲尼特男。他在雙親葬禮當天被趕出家門的瞬間，就因為遭卡車碾過而喪命。等他重新醒來，發現自己在劍與魔法的異世界轉生成了小嬰兒！曾活得跟垃圾一樣的男人，發誓要做為少年魯迪烏斯在異世界認真過活！等待著魯迪烏斯的，是與蘿莉魔術師、有著妖精耳朵卻使用男性化自稱的美少女、兇暴傲嬌大小姐，以及其他各式各樣人物的相遇，以及殘酷的冒險與戰鬥。全新的人生就此展開！「人生重來」奇幻故事現在開幕！",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 14,
      "trend": 0,
      "score": 21.3
     },
     "tw": {
-     "rank": 16,
+     "rank": 14,
      "trend": 0,
      "score": 9.8
     },
     "jp_kr": {
-     "rank": 15,
+     "rank": 14,
      "trend": 0,
      "score": 8.0
     },
     "sea": {
-     "rank": 15,
+     "rank": 14,
      "trend": 0,
      "score": 5.3
     }
@@ -842,22 +745,22 @@
    "summary": "在一次意外中，喬納森（興津和幸配音）的父親喬斯達爵士（菅原正志配音）被陌生少年迪奧布蘭度（子安武人配音）所救，善良的爵士收留了自稱無依無靠的迪奧，後者則以養子的身份正式進入了喬斯達家族的大門。在他人的眼中，迪奧是一個優秀正直的少年，可是，只有經歷過迪奧殘酷欺辱的喬納森才知道，在迪奧光鮮的面具後面，隱藏著一顆邪惡的心。果不其然，隨著年齡的增長，迪奧開始覬覦起了喬斯達家族的龐大家產。無意間，迪奧發現了能夠使人變得強大的石鬼面具，為了獲得更多的財富和權力，迪奧毫不猶豫的帶上了面具。在成為了恐怖的吸血鬼后，迪奧開始了對喬斯達家族的瘋狂報復。為了替父親和整個家族報仇，喬納森開始修煉唯一能夠打敗吸血鬼的波紋氣功，面對著強大的敵人極其黨羽，喬納森能夠獲得最終的勝利嗎？",
    "ranks": {
     "asia_total": {
-     "rank": 17,
+     "rank": 15,
      "trend": 0,
      "score": 21.2
     },
     "tw": {
-     "rank": 17,
+     "rank": 15,
      "trend": 0,
      "score": 9.7
     },
     "jp_kr": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
      "score": 8.0
     },
     "sea": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
      "score": 5.3
     }
@@ -898,22 +801,22 @@
    "summary": "自從偶然在電視上看了一場排球總決賽後，日向深受啟發，儘管身高不如人，仍參加排球社開始受訓。",
    "ranks": {
     "asia_total": {
-     "rank": 18,
+     "rank": 16,
      "trend": 0,
      "score": 21.0
     },
     "tw": {
-     "rank": 18,
+     "rank": 16,
      "trend": 0,
      "score": 9.7
     },
     "jp_kr": {
-     "rank": 17,
+     "rank": 16,
      "trend": 0,
      "score": 7.9
     },
     "sea": {
-     "rank": 17,
+     "rank": 16,
      "trend": 0,
      "score": 5.3
     }
@@ -965,22 +868,22 @@
    "summary": "故事講述某年某月某日，全球各地的小朋友都收到一套不可思議的卡牌。玩家能從牌中召喚出來自異世界的、叫爆丸的怪獸進行格鬥。",
    "ranks": {
     "asia_total": {
-     "rank": 19,
+     "rank": 17,
      "trend": 0,
      "score": 19.1
     },
     "tw": {
-     "rank": 19,
+     "rank": 18,
      "trend": 0,
      "score": 8.8
     },
     "jp_kr": {
-     "rank": 19,
+     "rank": 18,
      "trend": 0,
      "score": 7.2
     },
     "sea": {
-     "rank": 19,
+     "rank": 17,
      "trend": 0,
      "score": 4.8
     }
@@ -994,48 +897,48 @@
    ]
   },
   {
-   "id": "tmdb-tv-73223",
-   "tmdb_id": 73223,
+   "id": "tmdb-tv-220542",
+   "tmdb_id": 220542,
    "type": "anime",
    "origin": "jp",
-   "title_zh": "黑色五葉草",
-   "title_orig": "ブラッククローバー",
-   "year": 2017,
+   "title_zh": "藥師少女的獨語",
+   "title_orig": "薬屋のひとりごと",
+   "year": 2023,
    "genres": [
     "动画",
-    "动作冒险",
-    "Sci-Fi & Fantasy"
+    "悬疑",
+    "剧情"
    ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg",
-   "summary": "描述在一個魔法等於一切的世界裡，身為孤兒的亞斯塔雖然天生就沒有魔力，但仍毫不怠懈地努力鍛鍊自己。他和同為孤兒的好友尤諾立志要一起競爭魔法帝的寶座。在魔法書授與儀式中，尤諾得到了傳說中的四葉魔導書，而亞斯塔則得到了反魔法的五葉魔導書。之後兩人還一起去參加魔法騎士團的入團考試，亞斯塔在歷經一番波折後，總算是成為「黑色暴牛騎士團」的一員……",
+   "tmdb_rating": 8.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/woiIhg5ccepHROYWRjy9A0f562A.jpg",
+   "summary": "出身煙花巷的貓貓是善於推理和具豐富藥理知識的少女，原本在煙花巷擔任藥師，但由於外出採藥時遭人口販子拐賣至後宮作下級侍女（宮女），意外被管理後宮的宦官壬氏發現其才能。憑藉自身的學識和技能，貓貓在勾心鬥角的宮廷中排憂解難、逐漸建立人脈對宮廷產生影響力，也發掘出宮廷裡不為人知的一面。",
    "ranks": {
     "asia_total": {
-     "rank": 20,
+     "rank": 18,
      "trend": 0,
-     "score": 14.1
+     "score": 18.0
     },
     "tw": {
-     "rank": 20,
+     "rank": 17,
      "trend": 0,
-     "score": 6.5
+     "score": 8.9
     },
     "jp_kr": {
-     "rank": 20,
+     "rank": 17,
      "trend": 0,
-     "score": 5.3
+     "score": 7.6
     },
     "sea": {
-     "rank": 20,
+     "rank": 42,
      "trend": 0,
-     "score": 3.6
+     "score": 2.7
     }
    },
    "platforms": [
     {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/73223-buratkukuroba/watch?locale=TW"
+     "name": "Netflix",
+     "rank_tw": 7,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -1057,22 +960,22 @@
    "summary": "時代背景為日本大正時期，賣炭維生的善良少年炭治郎，某天家人慘遭鬼殺害。而唯一倖存的妹妹禰豆子卻變化成鬼。遭到絕望現實打擊的炭治郎，為了讓妹妹恢復回人類，為了被殺害的家人向鬼報仇，決定踏上「獵鬼」之路。人鬼交織的悲憤兄妹故事現在開始了。",
    "ranks": {
     "asia_total": {
-     "rank": 21,
+     "rank": 19,
      "trend": 0,
      "score": 13.9
     },
     "tw": {
-     "rank": 21,
+     "rank": 19,
      "trend": 0,
      "score": 6.4
     },
     "jp_kr": {
-     "rank": 21,
+     "rank": 19,
      "trend": 0,
      "score": 5.2
     },
     "sea": {
-     "rank": 21,
+     "rank": 18,
      "trend": 0,
      "score": 3.5
     }
@@ -1101,6 +1004,52 @@
    ]
   },
   {
+   "id": "tmdb-tv-73223",
+   "tmdb_id": 73223,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "黑色五葉草",
+   "title_orig": "ブラッククローバー",
+   "year": 2017,
+   "genres": [
+    "动画",
+    "动作冒险",
+    "Sci-Fi & Fantasy"
+   ],
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg",
+   "summary": "描述在一個魔法等於一切的世界裡，身為孤兒的亞斯塔雖然天生就沒有魔力，但仍毫不怠懈地努力鍛鍊自己。他和同為孤兒的好友尤諾立志要一起競爭魔法帝的寶座。在魔法書授與儀式中，尤諾得到了傳說中的四葉魔導書，而亞斯塔則得到了反魔法的五葉魔導書。之後兩人還一起去參加魔法騎士團的入團考試，亞斯塔在歷經一番波折後，總算是成為「黑色暴牛騎士團」的一員……",
+   "ranks": {
+    "asia_total": {
+     "rank": 20,
+     "trend": 0,
+     "score": 13.7
+    },
+    "tw": {
+     "rank": 20,
+     "trend": 0,
+     "score": 6.3
+    },
+    "jp_kr": {
+     "rank": 20,
+     "trend": 0,
+     "score": 5.2
+    },
+    "sea": {
+     "rank": 19,
+     "trend": 0,
+     "score": 3.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "LINE TV",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/73223-buratkukuroba/watch?locale=TW"
+    }
+   ]
+  },
+  {
    "id": "tmdb-tv-65930",
    "tmdb_id": 65930,
    "type": "anime",
@@ -1118,22 +1067,22 @@
    "summary": "一位平凡的學生從敵人手中救出一名惡霸後，不僅獲得超能力，還獲准進入一間專門訓練英雄的高校。",
    "ranks": {
     "asia_total": {
-     "rank": 22,
+     "rank": 21,
      "trend": 0,
      "score": 13.4
     },
     "tw": {
-     "rank": 22,
+     "rank": 21,
      "trend": 0,
      "score": 6.2
     },
     "jp_kr": {
-     "rank": 22,
+     "rank": 21,
      "trend": 0,
      "score": 5.0
     },
     "sea": {
-     "rank": 22,
+     "rank": 20,
      "trend": 0,
      "score": 3.4
     }
@@ -1184,22 +1133,22 @@
    "summary": "悟空與魔人佈歐的壯絕戰鬥結束後，地球重新恢復和平之後發生的故事。與自漫長沉睡中覺醒的破壞神比魯斯的相遇，加上曾經被人敬畏為「宇宙帝王」的弗利薩的複活，在這些接連迫近悟空等人的威脅之上，地球周邊還發生了星球消失的不可思議現象，更有神祕的新角色「象帕」登場。",
    "ranks": {
     "asia_total": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
      "score": 13.4
     },
     "tw": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
      "score": 6.2
     },
     "jp_kr": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
      "score": 5.0
     },
     "sea": {
-     "rank": 23,
+     "rank": 21,
      "trend": 0,
      "score": 3.4
     }
@@ -1230,22 +1179,22 @@
    "summary": "拿到這本由死神路克所掉落的死亡筆記本的人，是日本的高中生夜神月。月將世界上一個個犯罪者的名字寫進筆記本上殺掉，他相信這樣的行為會是正義，誓言要將世界變成一個沒有犯罪者的新世界，而他將是這個新世界的神。發現有人在製裁犯罪者的一般民眾，開始稱呼這位制裁者為奇樂（KIRA）（KIRA為Killer的日文拼音，意思是殺手。）另一方面，察覺到奇樂出現的ICPO（國際刑警組織，Interpol），委託一個名為L的偵探來調查奇樂事件。 L是唯一能動員全世界警察的人，世界上很多陷入膠著的案件都是由他查出。他的本名、長相、居住地等，完全沒有人知道。認為奇樂是罪惡的L，用巧妙而大膽的方式證明出奇樂你就在日本關東地區，在日本設立搜查總部挑戰奇樂。奇樂和L，從此為了揭露彼此的真面目，也為了彼此的正義展開了一連串的鬥智。",
    "ranks": {
     "asia_total": {
-     "rank": 24,
+     "rank": 23,
      "trend": 0,
      "score": 13.4
     },
     "tw": {
-     "rank": 24,
+     "rank": 23,
      "trend": 0,
      "score": 6.2
     },
     "jp_kr": {
-     "rank": 24,
+     "rank": 23,
      "trend": 0,
      "score": 5.0
     },
     "sea": {
-     "rank": 24,
+     "rank": 22,
      "trend": 0,
      "score": 3.4
     }
@@ -1281,22 +1230,22 @@
    "summary": "一個看似個小鬼頭的酒館老闆，加上一隻會說話的豬‧霍克與他的移動店面，開始了酒吧兼情報收集站的生活，卻因緣際會遇到穿著盔甲的美少女‧伊麗莎白。身為公主的伊麗莎白，是為了拯救王國而踏上尋找「七大罪」的旅程，希望能藉此對抗號稱王國守護者、卻發動叛變並對百姓們殘酷壓榨的聖騎士。一段足以改變世界樣貌的驚心動魄冒險，無比痛快的英雄科幻冒險故事就此開幕。",
    "ranks": {
     "asia_total": {
-     "rank": 25,
+     "rank": 24,
      "trend": 0,
      "score": 13.3
     },
     "tw": {
-     "rank": 25,
+     "rank": 24,
      "trend": 0,
      "score": 6.1
     },
     "jp_kr": {
-     "rank": 25,
+     "rank": 24,
      "trend": 0,
      "score": 5.0
     },
     "sea": {
-     "rank": 25,
+     "rank": 23,
      "trend": 0,
      "score": 3.3
     }
@@ -1338,22 +1287,22 @@
    "summary": "主角埼玉於求職無門時碰到怪人、決定依循兒時成為英雄的夢想而當上「因為興趣使然的英雄」；苦練了三年、以掉光所有頭髮為代價，化身成毫無弱點的超級英雄，只需一拳便能輕鬆地擊敗怪獸。然而，他變得如此強大，甚至從災禍中拯救了多個城市，卻竟然無人知曉，一直在一個破爛小鎮當一個無名英雄，在他意外間收下的徒弟傑諾斯的提議下，埼玉決定申請加入英雄協會，期望獲得更多尊重與認同。",
    "ranks": {
     "asia_total": {
-     "rank": 26,
+     "rank": 25,
      "trend": 0,
      "score": 13.0
     },
     "tw": {
-     "rank": 26,
+     "rank": 25,
      "trend": 0,
      "score": 6.0
     },
     "jp_kr": {
-     "rank": 26,
+     "rank": 25,
      "trend": 0,
      "score": 4.9
     },
     "sea": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 3.3
     }
@@ -1394,22 +1343,22 @@
    "summary": "世界上有七顆名為七龍珠的東西散布在各地，只要集齊七龍珠可以召喚出神龍實現願望。孫悟空被布瑪帶出深山一起尋找七龍珠，在結束搜尋後與克林一起拜龜仙人為師學習武術，索巴行完畢後兩人參加第21屆天下第一武道會，最後悟空在決賽敗給由龜仙人假扮的陳龍後又在此開始尋找七龍珠，但是在搜尋途中卻遇上意圖利用七龍珠征服世界的紅領巾軍。由於悟空打倒紅領巾軍多個將領，紅領巾軍聘用桃白白來應對，悟空也因此被打敗，後來接受凱里神的索巴練，成功打倒桃白白並且消滅紅領巾軍。\n\n3年後悟空與飲茶及克林參加第22屆天下第一武道會，但卻遇上也有參加武道會的鶴仙人徒弟天津飯及餃子，最後悟空在決賽被打敗，天津飯取得優勝，但此時克林卻被比克大魔王的手下殺害，悟空為此挑戰比克大魔王但是卻戰敗。後來悟空接受凱里神的試煉後，最後用龍拳成功打倒比克大魔王，但是比克大魔王卻在臨死前產下自己的兒子比克，悟空也因此接受神的索巴練。三年後悟空等人一起參加第23屆天下第一武道會，比克也為父仇而參加，最後悟空在決賽打敗比克取得優勝。",
    "ranks": {
     "asia_total": {
-     "rank": 27,
+     "rank": 26,
      "trend": 0,
      "score": 12.7
     },
     "tw": {
-     "rank": 27,
+     "rank": 26,
      "trend": 0,
      "score": 5.9
     },
     "jp_kr": {
-     "rank": 27,
+     "rank": 26,
      "trend": 0,
      "score": 4.8
     },
     "sea": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 3.2
     }
@@ -1440,22 +1389,22 @@
    "summary": "超級激烈戰在一個神秘的「監獄星球」中展開！\n\nSon Goku：Xeno（超級賽亞人4）Yu Goku（超級賽亞人神超級賽亞人）！\n\n被監獄行星監禁的命運是......！？\n\n監獄星球的故事從這裡開始！",
    "ranks": {
     "asia_total": {
-     "rank": 28,
+     "rank": 27,
      "trend": 0,
      "score": 12.6
     },
     "tw": {
-     "rank": 28,
+     "rank": 27,
      "trend": 0,
      "score": 5.8
     },
     "jp_kr": {
-     "rank": 28,
+     "rank": 27,
      "trend": 0,
      "score": 4.7
     },
     "sea": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 3.2
     }
@@ -1487,6 +1436,57 @@
    "summary": "背景設定在鍊金術相當發達的世界。愛德華·愛力克和他的弟弟阿爾馮斯十分思念亡故的母親，為了再次見到母親的微笑，而進行鍊金術中最大的禁忌「人體鍊成」──亦即讓死者復活的鍊成術──可是鍊成失敗時的反彈效應，愛德付出「過路費」左腳、阿爾則失去全身。為救回弟弟，愛德犧牲自己的右臂作為代價，將弟弟的靈魂固定在一副鎧甲上；而失去的右臂和左腿則由鋼製義肢「機械鎧」來替代，因此在取得國家鍊金術師資格時、大總統給予「鋼」的稱號，人們稱之為「鋼之鍊金術師」。大陸曆（相當於公曆）1911年，愛力克兄弟為取回他們所失去的一切，開始踏上了旅程。",
    "ranks": {
     "asia_total": {
+     "rank": 28,
+     "trend": 0,
+     "score": 12.3
+    },
+    "tw": {
+     "rank": 28,
+     "trend": 0,
+     "score": 5.7
+    },
+    "jp_kr": {
+     "rank": 28,
+     "trend": 0,
+     "score": 4.6
+    },
+    "sea": {
+     "rank": 27,
+     "trend": 0,
+     "score": 3.1
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    },
+    {
+     "name": "Catchplay",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-61374",
+   "tmdb_id": 61374,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "東京喰種",
+   "title_orig": "東京喰種トーキョーグール",
+   "year": 2014,
+   "genres": [
+    "动画",
+    "剧情",
+    "Sci-Fi & Fantasy"
+   ],
+   "tmdb_rating": 8.2,
+   "poster_url": "https://image.tmdb.org/t/p/w500/i5NXFSbiRQEx7ZDfEiD70JJZ2pJ.jpg",
+   "summary": "在東京街頭，一切成謎的吃人怪人「喰種」正悄悄在人類世界擴張他們的勢力。\n\n平凡的大學生金木研因為遭到喰種獵食而性命垂危，醫生為他進行了器官移植手術，但是器官提供者其實是獵食他的喰種。在病床上醒來的金木很快就感覺到身體不對勁，原本記憶中美味的食物全都走味到難以下嚥。\n\n一開始，即使好幾天不吃東西他也不會餓，但不久，激烈的空腹感開始折磨他。當他意識到，能引起他食慾的對象只剩下街上擦身而過的男男女女，他絕望的日子也就此開始──",
+   "ranks": {
+    "asia_total": {
      "rank": 29,
      "trend": 0,
      "score": 12.3
@@ -1502,7 +1502,7 @@
      "score": 4.6
     },
     "sea": {
-     "rank": 29,
+     "rank": 28,
      "trend": 0,
      "score": 3.1
     }
@@ -1514,9 +1514,9 @@
      "url": "https://www.netflix.com"
     },
     {
-     "name": "Catchplay",
+     "name": "LINE TV",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist/watch?locale=TW"
+     "url": "https://www.themoviedb.org/tv/61374-dong-jing-can-zhong-tokiyoguru/watch?locale=TW"
     }
    ]
   },
@@ -1553,7 +1553,7 @@
      "score": 4.6
     },
     "sea": {
-     "rank": 30,
+     "rank": 29,
      "trend": 0,
      "score": 3.1
     }
@@ -1610,7 +1610,7 @@
      "score": 4.6
     },
     "sea": {
-     "rank": 31,
+     "rank": 30,
      "trend": 0,
      "score": 3.0
     }
@@ -1671,7 +1671,7 @@
      "score": 4.5
     },
     "sea": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 3.0
     }
@@ -1718,7 +1718,7 @@
      "score": 4.5
     },
     "sea": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
      "score": 3.0
     }
@@ -1728,52 +1728,6 @@
      "name": "Netflix",
      "rank_tw": null,
      "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-12697",
-   "tmdb_id": 12697,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "七龍珠GT",
-   "title_orig": "ドラゴンボールGT",
-   "year": 1996,
-   "genres": [
-    "动画",
-    "动作冒险",
-    "Sci-Fi & Fantasy"
-   ],
-   "tmdb_rating": 7.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg",
-   "summary": "許多年過去，地球在Z戰士的保衛下日漸和平與繁榮。某天，皮拉夫大王和他的爪牙歷經千辛萬苦來到神殿，找到了神仙與比克大魔王分身前製造的黑星龍珠。由於孫悟空的突然出現，皮拉夫慌忙之中許下讓孫悟空變成少年模樣的願望。在此之後，黑星龍珠散落到宇宙各個角落，如果在一年之內無法找到七顆黑星龍珠的話，地球將會爆炸毀滅。情況危急，小悟空和孫女小芳開始了一段驚險刺激的宇宙大冒險。超級17號、邪惡龍等強大的對手接連出現，悟空面臨更大的挑戰……",
-   "ranks": {
-    "asia_total": {
-     "rank": 34,
-     "trend": 0,
-     "score": 11.9
-    },
-    "tw": {
-     "rank": 34,
-     "trend": 0,
-     "score": 5.5
-    },
-    "jp_kr": {
-     "rank": 34,
-     "trend": 0,
-     "score": 4.5
-    },
-    "sea": {
-     "rank": 34,
-     "trend": 0,
-     "score": 3.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/12697"
     }
    ]
   },
@@ -1795,22 +1749,22 @@
    "summary": "十多年前，各地突然出現連接異次元與現實世界的＂傳送門＂，而世界上也開始出現覺醒了超人般力量、被稱之為＂獵人＂的覺醒者。”獵人”們利用其自身能力，攻略各地傳送門內的地下城並以此為業，而在眾多強大獵人中，有位被稱為人類最弱兵器的下級獵人”成振宇”。某一天，他進入了隱藏在低級地下城中的雙重地下城，就在振宇身負重傷，瀕臨死亡之際前，他的面前突然出現了一道神秘任務視窗。危急之際選擇接受任務的振宇，發現了自己有了”升級”的能力…。",
    "ranks": {
     "asia_total": {
-     "rank": 35,
+     "rank": 34,
      "trend": 0,
      "score": 11.9
     },
     "tw": {
-     "rank": 35,
+     "rank": 34,
      "trend": 0,
      "score": 5.5
     },
     "jp_kr": {
-     "rank": 35,
+     "rank": 34,
      "trend": 0,
      "score": 4.5
     },
     "sea": {
-     "rank": 35,
+     "rank": 33,
      "trend": 0,
      "score": 3.0
     }
@@ -1835,6 +1789,52 @@
      "name": "Crunchyroll",
      "rank_tw": null,
      "url": "https://www.crunchyroll.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-12697",
+   "tmdb_id": 12697,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "七龍珠GT",
+   "title_orig": "ドラゴンボールGT",
+   "year": 1996,
+   "genres": [
+    "动画",
+    "动作冒险",
+    "Sci-Fi & Fantasy"
+   ],
+   "tmdb_rating": 7.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg",
+   "summary": "許多年過去，地球在Z戰士的保衛下日漸和平與繁榮。某天，皮拉夫大王和他的爪牙歷經千辛萬苦來到神殿，找到了神仙與比克大魔王分身前製造的黑星龍珠。由於孫悟空的突然出現，皮拉夫慌忙之中許下讓孫悟空變成少年模樣的願望。在此之後，黑星龍珠散落到宇宙各個角落，如果在一年之內無法找到七顆黑星龍珠的話，地球將會爆炸毀滅。情況危急，小悟空和孫女小芳開始了一段驚險刺激的宇宙大冒險。超級17號、邪惡龍等強大的對手接連出現，悟空面臨更大的挑戰……",
+   "ranks": {
+    "asia_total": {
+     "rank": 35,
+     "trend": 0,
+     "score": 11.9
+    },
+    "tw": {
+     "rank": 35,
+     "trend": 0,
+     "score": 5.5
+    },
+    "jp_kr": {
+     "rank": 35,
+     "trend": 0,
+     "score": 4.5
+    },
+    "sea": {
+     "rank": 34,
+     "trend": 0,
+     "score": 3.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/12697"
     }
    ]
   },
@@ -1872,7 +1872,7 @@
      "score": 4.5
     },
     "sea": {
-     "rank": 36,
+     "rank": 35,
      "trend": 0,
      "score": 3.0
     }
@@ -1919,7 +1919,7 @@
      "score": 4.4
     },
     "sea": {
-     "rank": 37,
+     "rank": 36,
      "trend": 0,
      "score": 3.0
     }
@@ -1965,7 +1965,7 @@
      "score": 4.4
     },
     "sea": {
-     "rank": 38,
+     "rank": 37,
      "trend": 0,
      "score": 3.0
     }
@@ -2012,7 +2012,7 @@
      "score": 4.4
     },
     "sea": {
-     "rank": 39,
+     "rank": 38,
      "trend": 0,
      "score": 2.9
     }
@@ -2079,7 +2079,7 @@
      "score": 4.3
     },
     "sea": {
-     "rank": 40,
+     "rank": 39,
      "trend": 0,
      "score": 2.9
     }
@@ -2131,7 +2131,7 @@
      "score": 4.3
     },
     "sea": {
-     "rank": 41,
+     "rank": 40,
      "trend": 0,
      "score": 2.9
     }
@@ -2176,7 +2176,7 @@
      "score": 4.3
     },
     "sea": {
-     "rank": 42,
+     "rank": 41,
      "trend": 0,
      "score": 2.9
     }
@@ -2186,58 +2186,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/100049"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-30983",
-   "tmdb_id": 30983,
-   "type": "anime",
-   "origin": "jp",
-   "title_zh": "名偵探柯南",
-   "title_orig": "名探偵コナン",
-   "year": 1996,
-   "genres": [
-    "动画",
-    "犯罪",
-    "悬疑",
-    "喜剧"
-   ],
-   "tmdb_rating": 8.0,
-   "poster_url": "https://image.tmdb.org/t/p/w500/yExl3ne580RIHUxewlJiOWIlfbu.jpg",
-   "summary": "主角工藤新一原本是一位經常幫助警方破案的17歲高中生偵探；某一天和青梅竹馬的女朋友毛利蘭在熱帶樂園遊玩時目擊黑暗組織的可疑行動，獨自前往交易現場時卻遭另一名同夥從背後偷襲擊昏，並灌下代號為「APTX-4869」的神秘藥物。後來雖然倖免於死，但身體就此縮小為小學一年級時的模樣；情急之下化名為江戶川柯南，在鄰居阿笠博士的建議下，寄住在毛利蘭的父親毛利小五郎家中。同時他也憑藉著過人的推理能力，以及使用阿笠博士為他發明的各種道具，讓小五郎成為全國知名的名偵探，並藉由平時的案件調查努力找尋有關黑暗組織的線索。",
-   "ranks": {
-    "asia_total": {
-     "rank": 43,
-     "trend": 0,
-     "score": 9.6
-    },
-    "tw": {
-     "rank": 43,
-     "trend": 0,
-     "score": 4.4
-    },
-    "jp_kr": {
-     "rank": 43,
-     "trend": 0,
-     "score": 3.6
-    },
-    "sea": {
-     "rank": 43,
-     "trend": 0,
-     "score": 2.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/30983-ming-tan-zhen-konan/watch?locale=TW"
     }
    ]
   },
@@ -2262,6 +2210,53 @@
    "summary": "故事主要是敘述一隻來自22世紀的貓型機器人——「哆啦A夢」，受原本主人「野比世修」的託付，回到20世紀，運用四次元口袋裡的許多奇妙道具幫助世修的高祖父「野比大雄」的故事。",
    "ranks": {
     "asia_total": {
+     "rank": 43,
+     "trend": 0,
+     "score": 9.6
+    },
+    "tw": {
+     "rank": 43,
+     "trend": 0,
+     "score": 4.4
+    },
+    "jp_kr": {
+     "rank": 43,
+     "trend": 0,
+     "score": 3.6
+    },
+    "sea": {
+     "rank": 43,
+     "trend": 0,
+     "score": 2.4
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/57911"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-30983",
+   "tmdb_id": 30983,
+   "type": "anime",
+   "origin": "jp",
+   "title_zh": "名偵探柯南",
+   "title_orig": "名探偵コナン",
+   "year": 1996,
+   "genres": [
+    "动画",
+    "犯罪",
+    "悬疑",
+    "喜剧"
+   ],
+   "tmdb_rating": 8.0,
+   "poster_url": "https://image.tmdb.org/t/p/w500/yExl3ne580RIHUxewlJiOWIlfbu.jpg",
+   "summary": "主角工藤新一原本是一位經常幫助警方破案的17歲高中生偵探；某一天和青梅竹馬的女朋友毛利蘭在熱帶樂園遊玩時目擊黑暗組織的可疑行動，獨自前往交易現場時卻遭另一名同夥從背後偷襲擊昏，並灌下代號為「APTX-4869」的神秘藥物。後來雖然倖免於死，但身體就此縮小為小學一年級時的模樣；情急之下化名為江戶川柯南，在鄰居阿笠博士的建議下，寄住在毛利蘭的父親毛利小五郎家中。同時他也憑藉著過人的推理能力，以及使用阿笠博士為他發明的各種道具，讓小五郎成為全國知名的名偵探，並藉由平時的案件調查努力找尋有關黑暗組織的線索。",
+   "ranks": {
+    "asia_total": {
      "rank": 44,
      "trend": 0,
      "score": 9.6
@@ -2284,9 +2279,14 @@
    },
    "platforms": [
     {
-     "name": "TMDB",
+     "name": "Netflix",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/57911"
+     "url": "https://www.netflix.com"
+    },
+    {
+     "name": "LINE TV",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/30983-ming-tan-zhen-konan/watch?locale=TW"
     }
    ]
   },
@@ -2346,178 +2346,85 @@
    ]
   },
   {
-   "id": "tmdb-movie-1623160",
-   "tmdb_id": 1623160,
+   "id": "tmdb-movie-1579433",
+   "tmdb_id": 1579433,
    "type": "movie",
-   "origin": "es",
-   "title_zh": "以他之名",
-   "title_orig": "En nombre de otro",
-   "year": 2026,
-   "genres": [
-    "悬疑",
-    "惊悚",
-    "犯罪"
-   ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-   "summary": "故事始於一個寒冷的聖誕節前夕早晨，一名神情冷靜卻充滿神秘氣息的男子走進警察局，在眾人錯愕的目光中坦承自己殺害了兩到三個人。然而，隨著警方展開深入調查，這場看似主動投案的背後卻隱藏著更令人毛骨悚然的疑問：他為何偏偏選擇在這個時間點自首？而他真正想透過這場自白達到的目的又是什麼？",
-   "ranks": {
-    "asia_total": {
-     "rank": 1,
-     "trend": 0,
-     "score": 25.8
-    },
-    "tw": {
-     "rank": 4,
-     "trend": "new",
-     "score": 8.0
-    },
-    "jp_kr": {
-     "rank": 21,
-     "trend": 0,
-     "score": 3.6
-    },
-    "sea": {
-     "rank": 1,
-     "trend": 0,
-     "score": 18.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 3,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-1272405",
-   "tmdb_id": 1272405,
-   "type": "movie",
-   "origin": "zh",
-   "title_zh": "功夫",
-   "title_orig": "功夫",
+   "origin": "ko",
+   "title_zh": "Cross：跨界任務 2",
+   "title_orig": "크로스 2",
    "year": 2026,
    "genres": [
     "动作",
-    "喜剧",
-    "奇幻",
-    "惊悚"
-   ],
-   "tmdb_rating": 6.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
-   "summary": "有一種東西，叫正義，正義需要高強功夫！兩個魯蛇高中生淵仔跟阿義遇上了身懷蓋世武功的流浪漢黃駿，他們不只要重建這個城市的正義，也要解開黃駿的身世之謎，還有「功夫」背後的顛覆性大祕密。",
-   "ranks": {
-    "asia_total": {
-     "rank": 2,
-     "trend": 0,
-     "score": 23.3
-    },
-    "tw": {
-     "rank": 1,
-     "trend": "new",
-     "score": 10.0
-    },
-    "jp_kr": {
-     "rank": 9,
-     "trend": 0,
-     "score": 4.2
-    },
-    "sea": {
-     "rank": 3,
-     "trend": 0,
-     "score": 11.9
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 1,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-1515392",
-   "tmdb_id": 1515392,
-   "type": "movie",
-   "origin": "en",
-   "title_zh": "鳥日子的小心願",
-   "title_orig": "Bad Day",
-   "year": 2026,
-   "genres": [
     "喜剧"
    ],
-   "tmdb_rating": 6.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/1wKvphyZnAUqkW7mbh3DWm9zSH.jpg",
-   "summary": "這部喜劇片由卡麥蓉狄亞茲主演，描述單親媽媽喬伊經歷了人生中最糟糕、最瘋狂的一天，仍努力信守她對女兒許下的一個小承諾。",
+   "tmdb_rating": 7.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
+   "summary": "生活看似恢復平靜，誰料曾是特務的家庭主夫與當刑警的愛妻又接到一項祕密任務：找回失落的朝鮮王室寶藏。",
    "ranks": {
     "asia_total": {
-     "rank": 3,
+     "rank": 1,
      "trend": 0,
-     "score": 23.2
+     "score": 34.6
     },
     "tw": {
-     "rank": 5,
+     "rank": 2,
      "trend": 0,
-     "score": 6.0
+     "score": 9.5
     },
     "jp_kr": {
      "rank": 1,
      "trend": 0,
-     "score": 6.0
+     "score": 14.2
     },
     "sea": {
-     "rank": 2,
+     "rank": 1,
      "trend": 0,
-     "score": 14.7
+     "score": 15.4
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": 5,
+     "rank_tw": null,
      "url": "https://www.netflix.com"
     }
    ]
   },
   {
-   "id": "tmdb-movie-969681",
-   "tmdb_id": 969681,
+   "id": "tmdb-movie-1457866",
+   "tmdb_id": 1457866,
    "type": "movie",
    "origin": "en",
-   "title_zh": "蜘蛛人：重生日",
-   "title_orig": "Spider-Man: Brand New Day",
+   "title_zh": "後來，有個克里夫",
+   "title_orig": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "year": 2026,
    "genres": [
-    "科幻",
-    "动作",
-    "冒险"
+    "喜剧",
+    "犯罪"
    ],
-   "tmdb_rating": 8.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg",
-   "summary": "彼得帕克努力專注於大學生活，把蜘蛛人拋在腦後。然而，當新的威脅危及到他的朋友時，他不得不違背諾言，再次穿上戰衣，與一位意想不到的盟友聯手，保護他所愛的人。",
+   "tmdb_rating": 7.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/vY9rs67NYNvcKX2xddxox3SH3iW.jpg",
+   "summary": "1977年的洛杉磯，謀殺、勒索、竊盜……罪惡成了日常。距離那場好萊塢童話已過八年，克里夫布茲再度登場！這一次，他不再是殺死嬉皮的特技演員，而是遊走法律邊緣、專門替好萊塢收拾爛攤子的狠角色。",
    "ranks": {
     "asia_total": {
-     "rank": 4,
+     "rank": 2,
      "trend": 0,
-     "score": 21.1
+     "score": 21.4
     },
     "tw": {
      "rank": 3,
-     "trend": 0,
-     "score": 8.1
+     "trend": "new",
+     "score": 8.2
     },
     "jp_kr": {
      "rank": 2,
      "trend": 0,
-     "score": 5.7
+     "score": 10.0
     },
     "sea": {
-     "rank": 4,
+     "rank": 6,
      "trend": 0,
-     "score": 9.8
+     "score": 5.3
     }
    },
    "platforms": [
@@ -2525,11 +2432,102 @@
      "name": "Netflix",
      "rank_tw": 4,
      "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-1170608",
+   "tmdb_id": 1170608,
+   "type": "movie",
+   "origin": "en",
+   "title_zh": "沙丘：第三部",
+   "title_orig": "Dune: Part Three",
+   "year": 2026,
+   "genres": [
+    "科幻",
+    "剧情",
+    "动作"
+   ],
+   "tmdb_rating": 7.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
+   "summary": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
+   "ranks": {
+    "asia_total": {
+     "rank": 3,
+     "trend": 0,
+     "score": 15.6
+    },
+    "tw": {
+     "rank": 4,
+     "trend": 0,
+     "score": 7.4
+    },
+    "jp_kr": {
+     "rank": 37,
+     "trend": 0,
+     "score": 1.1
+    },
+    "sea": {
+     "rank": 4,
+     "trend": 0,
+     "score": 8.9
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 5,
+     "url": "https://www.netflix.com/tudum/top10/taiwan/films"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-1291595",
+   "tmdb_id": 1291595,
+   "type": "movie",
+   "origin": "en",
+   "title_zh": "陰兒房：穿越陰深處",
+   "title_orig": "Insidious: Out of the Further",
+   "year": 2026,
+   "genres": [
+    "恐怖",
+    "惊悚"
+   ],
+   "tmdb_rating": 7.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/4iWnb67ay2UeGNURe4WmF4MEwtO.jpg",
+   "summary": "在自己的童年老家撫養女兒的年輕母親潔瑪，意外發現自己能夠進入「陰深處」，這個位於《陰兒房》宇宙核心、充滿迷失靈魂的煉獄空間。當邪惡力量開始接近她時，潔瑪逐漸察覺自己擁有一項足以改變一切的能力，她不僅能進入陰深處，甚至能將其中的存在帶回現實世界。一旦惡靈察覺這股力量，人類世界也將淪為牠們的遊樂場。",
+   "ranks": {
+    "asia_total": {
+     "rank": 4,
+     "trend": 0,
+     "score": 13.8
+    },
+    "tw": {
+     "rank": 39,
+     "trend": 0,
+     "score": 1.0
+    },
+    "jp_kr": {
+     "rank": 36,
+     "trend": 0,
+     "score": 1.8
+    },
+    "sea": {
+     "rank": 2,
+     "trend": 0,
+     "score": 14.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 10,
+     "url": "https://www.netflix.com"
     },
     {
      "name": "Catchplay",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=TW"
+     "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=TW"
     }
    ]
   },
@@ -2553,20 +2551,20 @@
     "asia_total": {
      "rank": 5,
      "trend": 0,
-     "score": 12.4
+     "score": 12.3
     },
     "tw": {
-     "rank": 6,
+     "rank": 5,
      "trend": 0,
      "score": 5.7
     },
     "jp_kr": {
      "rank": 3,
      "trend": 0,
-     "score": 4.7
+     "score": 4.6
     },
     "sea": {
-     "rank": 7,
+     "rank": 9,
      "trend": 0,
      "score": 3.1
     }
@@ -2599,10 +2597,10 @@
     "asia_total": {
      "rank": 6,
      "trend": 0,
-     "score": 12.1
+     "score": 12.2
     },
     "tw": {
-     "rank": 7,
+     "rank": 6,
      "trend": 0,
      "score": 5.6
     },
@@ -2612,9 +2610,9 @@
      "score": 4.6
     },
     "sea": {
-     "rank": 8,
+     "rank": 10,
      "trend": 0,
-     "score": 3.0
+     "score": 3.1
     }
    },
    "platforms": [
@@ -2649,7 +2647,7 @@
      "score": 12.0
     },
     "tw": {
-     "rank": 8,
+     "rank": 7,
      "trend": 0,
      "score": 5.5
     },
@@ -2659,7 +2657,7 @@
      "score": 4.5
     },
     "sea": {
-     "rank": 9,
+     "rank": 11,
      "trend": 0,
      "score": 3.0
     }
@@ -2697,10 +2695,10 @@
     "asia_total": {
      "rank": 8,
      "trend": 0,
-     "score": 11.6
+     "score": 11.5
     },
     "tw": {
-     "rank": 9,
+     "rank": 8,
      "trend": 0,
      "score": 5.3
     },
@@ -2710,7 +2708,7 @@
      "score": 4.3
     },
     "sea": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 2.9
     }
@@ -2724,48 +2722,49 @@
    ]
   },
   {
-   "id": "tmdb-movie-752",
-   "tmdb_id": 752,
+   "id": "tmdb-movie-1272405",
+   "tmdb_id": 1272405,
    "type": "movie",
-   "origin": "en",
-   "title_zh": "V怪客",
-   "title_orig": "V for Vendetta",
-   "year": 2006,
+   "origin": "zh",
+   "title_zh": "功夫",
+   "title_orig": "功夫",
+   "year": 2026,
    "genres": [
     "动作",
-    "惊悚",
-    "科幻"
+    "喜剧",
+    "奇幻",
+    "惊悚"
    ],
-   "tmdb_rating": 7.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/kMRWQUWnHxWh26VPQKqrnJKH5Um.jpg",
-   "summary": "故事發生在未來的英國極權社會，描述一名年輕女子艾薇被一名被稱為\"V怪客\"的蒙面男子救了一命。V怪客不但博學多聞、出口成章，而且武藝高強、溫柔敏感，他打算發起一場革命，推翻極權專制的政府，解放千千萬萬受迫害的人民。但是他也是一個孤獨寂寞，充滿了內心掙扎，一心想要為自己受到的痛苦復仇的複雜人物。  他為了拯救受苦受難的英國同胞，並推翻貪污腐敗、暴虐無道的極權政府，挺身而出公開譴責政府實施的暴政，並呼籲全國同胞在11月5日那天和他一起效法十七世紀革命先烈蓋福克斯的精神，發起一場驚天動地的革命。蓋福克斯曾於1605年11月5日企圖用威力強大的火藥把英國國會大廈炸毀，但是他卻在引爆火藥之前不幸遭到逮捕，並被當時的英王詹姆士一世下令吊死，而他和同黨的偉大理想也未能實現。V怪客秉持這位革命先烈的精神，發誓要完成他的壯舉，將國會大廈炸得粉碎。艾薇在逐漸揭開V怪客神秘背景的同時，也發現有關自己的真相，她最後和V怪客攜手合作，一起為飽受迫害的人民爭取正義和自由...",
+   "tmdb_rating": 6.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
+   "summary": "有一種東西，叫正義，正義需要高強功夫！兩個魯蛇高中生淵仔跟阿義遇上了身懷蓋世武功的流浪漢黃駿，他們不只要重建這個城市的正義，也要解開黃駿的身世之謎，還有「功夫」背後的顛覆性大祕密。",
    "ranks": {
     "asia_total": {
      "rank": 9,
      "trend": 0,
-     "score": 11.5
+     "score": 11.4
     },
     "tw": {
-     "rank": 2,
+     "rank": 1,
      "trend": 0,
-     "score": 9.0
+     "score": 10.0
     },
     "jp_kr": {
-     "rank": 40,
+     "rank": 39,
      "trend": 0,
-     "score": 0
+     "score": 0.6
     },
     "sea": {
-     "rank": 6,
+     "rank": 40,
      "trend": 0,
-     "score": 3.1
+     "score": 1.0
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": 2,
-     "url": "https://www.netflix.com/tudum/top10/taiwan/films"
+     "rank_tw": 1,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -2791,17 +2790,17 @@
      "score": 11.3
     },
     "tw": {
-     "rank": 10,
+     "rank": 9,
      "trend": 0,
      "score": 5.2
     },
     "jp_kr": {
      "rank": 8,
      "trend": 0,
-     "score": 4.3
+     "score": 4.2
     },
     "sea": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 2.8
     }
@@ -2811,6 +2810,103 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/1153576"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-969681",
+   "tmdb_id": 969681,
+   "type": "movie",
+   "origin": "en",
+   "title_zh": "蜘蛛人：重生日",
+   "title_orig": "Spider-Man: Brand New Day",
+   "year": 2026,
+   "genres": [
+    "科幻",
+    "动作",
+    "冒险"
+   ],
+   "tmdb_rating": 8.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg",
+   "summary": "彼得帕克努力專注於大學生活，把蜘蛛人拋在腦後。然而，當新的威脅危及到他的朋友時，他不得不違背諾言，再次穿上戰衣，與一位意想不到的盟友聯手，保護他所愛的人。",
+   "ranks": {
+    "asia_total": {
+     "rank": 11,
+     "trend": 0,
+     "score": 11.2
+    },
+    "tw": {
+     "rank": 37,
+     "trend": 0,
+     "score": 3.0
+    },
+    "jp_kr": {
+     "rank": 6,
+     "trend": 0,
+     "score": 4.4
+    },
+    "sea": {
+     "rank": 7,
+     "trend": 0,
+     "score": 5.2
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 9,
+     "url": "https://www.netflix.com"
+    },
+    {
+     "name": "Catchplay",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-1623160",
+   "tmdb_id": 1623160,
+   "type": "movie",
+   "origin": "es",
+   "title_zh": "以他之名",
+   "title_orig": "En nombre de otro",
+   "year": 2026,
+   "genres": [
+    "悬疑",
+    "惊悚",
+    "犯罪"
+   ],
+   "tmdb_rating": 7.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+   "summary": "故事始於一個寒冷的聖誕節前夕早晨，一名神情冷靜卻充滿神秘氣息的男子走進警察局，在眾人錯愕的目光中坦承自己殺害了兩到三個人。然而，隨著警方展開深入調查，這場看似主動投案的背後卻隱藏著更令人毛骨悚然的疑問：他為何偏偏選擇在這個時間點自首？而他真正想透過這場自白達到的目的又是什麼？",
+   "ranks": {
+    "asia_total": {
+     "rank": 12,
+     "trend": 0,
+     "score": 11.2
+    },
+    "tw": {
+     "rank": 11,
+     "trend": 0,
+     "score": 5.0
+    },
+    "jp_kr": {
+     "rank": 40,
+     "trend": 0,
+     "score": 0
+    },
+    "sea": {
+     "rank": 5,
+     "trend": 0,
+     "score": 7.7
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 6,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -2826,30 +2922,29 @@
     "动画",
     "动作",
     "奇幻",
-    "剧情",
-    "恐怖"
+    "剧情"
    ],
    "tmdb_rating": 8.8,
    "poster_url": "https://image.tmdb.org/t/p/w500/uG6gjm1GnDaXI5eTQhiwQ0mkPAM.jpg",
    "summary": "為了面對與鬼即將到來的決戰，竈門炭治郎和隊員們集體參加聯合強化訓練《柱訓練》。此時，鬼舞辻無慘卻出現在「鬼殺隊」的大本營產屋敷府。「柱」們與炭治郎在無慘的操縱之下落入了充滿謎團的空間，炭治郎等人落下的地方，正是鬼的大本營「無限城」──「鬼殺隊」與「鬼」的決戰，序幕就此揭開。",
    "ranks": {
     "asia_total": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
-     "score": 10.8
+     "score": 10.9
     },
     "tw": {
-     "rank": 11,
+     "rank": 10,
      "trend": 0,
      "score": 5.0
     },
     "jp_kr": {
-     "rank": 10,
+     "rank": 9,
      "trend": 0,
      "score": 4.1
     },
     "sea": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 2.7
     }
@@ -2890,7 +2985,7 @@
    "summary": "住在深山小鎮的女高中生宮水三葉，夢見自己變成東京男高中生。憧憬著都市生活的三葉，總在夢中盡情享受都市生活。而住在東京的男高中生立花瀧，則夢見了自己成為深山小鎮的女高中生。原來他們兩人的身心竟然都對調了，知道彼此存在後的瀧和三葉，終於知道了意外的真相……",
    "ranks": {
     "asia_total": {
-     "rank": 12,
+     "rank": 14,
      "trend": 0,
      "score": 10.8
     },
@@ -2900,12 +2995,12 @@
      "score": 5.0
     },
     "jp_kr": {
-     "rank": 11,
+     "rank": 10,
      "trend": 0,
      "score": 4.1
     },
     "sea": {
-     "rank": 13,
+     "rank": 15,
      "trend": 0,
      "score": 2.7
     }
@@ -2915,50 +3010,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/372058"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-1483525",
-   "tmdb_id": 1483525,
-   "type": "movie",
-   "origin": "ko",
-   "title_zh": "假如愛有如果",
-   "title_orig": "가능한 사랑",
-   "year": 2026,
-   "genres": [
-    "剧情"
-   ],
-   "tmdb_rating": 7.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/7o6hwgUhpWjm1UqLu5IKuXXfxvP.jpg",
-   "summary": "罷工敗陣，浩錫失業後一蹶不振，全家生計由妻子美玉苦撐。紀錄片導演藝智被浩錫的悲傷吸引，欲助社會底層的失聲者發聲。她心懷善意，與高富帥丈夫尚佑走向階級彼岸，邀請共度夏日假期。兩段貧富懸殊、本無交集的婚姻，由鏡頭搭橋，隔岸靠近。然而往來越深，差異越明，當四人目光交錯，關懷與嚮往染上欲念，親近也失了分寸⋯⋯。",
-   "ranks": {
-    "asia_total": {
-     "rank": 13,
-     "trend": 0,
-     "score": 10.8
-    },
-    "tw": {
-     "rank": 15,
-     "trend": 0,
-     "score": 4.7
-    },
-    "jp_kr": {
-     "rank": 6,
-     "trend": 0,
-     "score": 4.5
-    },
-    "sea": {
-     "rank": 16,
-     "trend": 0,
-     "score": 2.6
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -2980,9 +3031,9 @@
    "summary": "18歲少女蘇菲在街上遇到神祕青年霍爾，霍爾忽然抱起蘇菲一同飛上天空，蘇菲的心從此深深地被霍爾吸引。然而那天晚上，蘇菲被名叫荒地魔女的女巫施了魔法，外表變成了90歲的老婆婆。心灰意冷的蘇菲只好整理行李，遠離人群，前往霍爾在荒郊野外的城堡……",
    "ranks": {
     "asia_total": {
-     "rank": 14,
+     "rank": 15,
      "trend": 0,
-     "score": 10.5
+     "score": 10.4
     },
     "tw": {
      "rank": 13,
@@ -2990,12 +3041,12 @@
      "score": 4.8
     },
     "jp_kr": {
-     "rank": 12,
+     "rank": 11,
      "trend": 0,
-     "score": 4.0
+     "score": 3.9
     },
     "sea": {
-     "rank": 14,
+     "rank": 16,
      "trend": 0,
      "score": 2.6
     }
@@ -3010,6 +3061,50 @@
      "name": "Catchplay",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/4935-hauruno-dong-ku-cheng/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-1483525",
+   "tmdb_id": 1483525,
+   "type": "movie",
+   "origin": "ko",
+   "title_zh": "假如愛有如果",
+   "title_orig": "가능한 사랑",
+   "year": 2026,
+   "genres": [
+    "剧情"
+   ],
+   "tmdb_rating": 7.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/7o6hwgUhpWjm1UqLu5IKuXXfxvP.jpg",
+   "summary": "罷工敗陣，浩錫失業後一蹶不振，全家生計由妻子美玉苦撐。紀錄片導演藝智被浩錫的悲傷吸引，欲助社會底層的失聲者發聲。她心懷善意，與高富帥丈夫尚佑走向階級彼岸，邀請共度夏日假期。兩段貧富懸殊、本無交集的婚姻，由鏡頭搭橋，隔岸靠近。然而往來越深，差異越明，當四人目光交錯，關懷與嚮往染上欲念，親近也失了分寸⋯⋯。",
+   "ranks": {
+    "asia_total": {
+     "rank": 16,
+     "trend": 0,
+     "score": 10.4
+    },
+    "tw": {
+     "rank": 14,
+     "trend": 0,
+     "score": 4.8
+    },
+    "jp_kr": {
+     "rank": 12,
+     "trend": 0,
+     "score": 3.9
+    },
+    "sea": {
+     "rank": 17,
+     "trend": 0,
+     "score": 2.6
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -3032,22 +3127,22 @@
    "summary": "為了償還父母留下的債務，為黑道打工的惡魔獵人淀治，遭到背叛並慘遭殺害。在意識消散之際，與他感情深厚的鏈鋸惡魔狗波奇塔，與淀治簽訂契約救了他一命，也讓兩人合而為一，從此誕生了所向無敵的「鏈鋸人」。  如今，在惡魔、獵人與潛藏敵人交鋒的殘酷戰爭中，一位神祕少女蕾潔，闖入了淀治的世界。面對史上最致命的對決，淀治將在這個毫無規則可言的生存遊戲中，被愛推向命運的漩渦。",
    "ranks": {
     "asia_total": {
-     "rank": 15,
+     "rank": 17,
      "trend": 0,
-     "score": 10.4
+     "score": 10.2
     },
     "tw": {
-     "rank": 14,
+     "rank": 15,
      "trend": 0,
-     "score": 4.8
+     "score": 4.7
     },
     "jp_kr": {
      "rank": 13,
      "trend": 0,
-     "score": 3.9
+     "score": 3.8
     },
     "sea": {
-     "rank": 15,
+     "rank": 18,
      "trend": 0,
      "score": 2.6
     }
@@ -3078,7 +3173,7 @@
    "summary": "日本帝國主義時期下的朝鮮，貴族秀子小姐 繼承了巨額財產，在偌大的豪宅中生活，一名陰險狡詐的騙子，覬覦小姐的家產，假扮是豪門出身的伯爵，想藉由和小姐結婚以奪取小姐所有的財富，為了讓這場計畫順利進行，冒牌伯爵找來少女扒手 潛入小姐家當女僕，讓她貼身服侍小姐，說服小姐答應這樁婚事，不料這一場貪財騙局，在慾望、陰謀和情慾交織下，發展成始料未及的局面⋯",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 10.0
     },
@@ -3093,7 +3188,7 @@
      "score": 3.8
     },
     "sea": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 2.5
     }
@@ -3103,52 +3198,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/290098"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-940721",
-   "tmdb_id": 940721,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "哥吉拉-1.0",
-   "title_orig": "ゴジラ-1.0",
-   "year": 2023,
-   "genres": [
-    "科幻",
-    "恐怖",
-    "动作"
-   ],
-   "tmdb_rating": 7.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/rh9RQXZ1zCucxcr7wP5wNoKdsj.jpg",
-   "summary": "時值日本戰後，巨大核能怪獸從海岸線侵門踏戶，歷經傷痛的前戰鬥機飛官與一群平民聯手抵禦。",
-   "ranks": {
-    "asia_total": {
-     "rank": 17,
-     "trend": 0,
-     "score": 9.9
-    },
-    "tw": {
-     "rank": 17,
-     "trend": 0,
-     "score": 4.6
-    },
-    "jp_kr": {
-     "rank": 15,
-     "trend": 0,
-     "score": 3.7
-    },
-    "sea": {
-     "rank": 18,
-     "trend": 0,
-     "score": 2.5
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -3170,22 +3219,22 @@
    "summary": "在古老的年代裡，所有的森林均由守護神守護著，其中一支隱匿在山裡的族群，已享受數百年的太平盛世，不料，一隻受邪魔詛咒的山豬竟對該族攻擊。混亂中，英勇的族人阿席達卡殺了山豬，卻因此受傷，並中了邪魔的詛咒，生命危在旦夕。為破解咒語，阿席達卡遠赴他鄉，希望為自己和族人找出一條生路。在這趟旅程中，他意外結識了從小由山犬撫養長大的魔法公主。而為了守護森林，魔法公主不惜與敵人展開一場你死我活的戰役。在這場大自然與人類的對決中，阿席達卡能夠阻止大殺戮的發生，順利解除身上的詛咒嗎？",
    "ranks": {
     "asia_total": {
-     "rank": 18,
+     "rank": 19,
      "trend": 0,
-     "score": 9.9
+     "score": 10.0
     },
     "tw": {
-     "rank": 18,
+     "rank": 17,
      "trend": 0,
      "score": 4.6
     },
     "jp_kr": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
-     "score": 3.7
+     "score": 3.8
     },
     "sea": {
-     "rank": 19,
+     "rank": 20,
      "trend": 0,
      "score": 2.5
     }
@@ -3204,48 +3253,48 @@
    ]
   },
   {
-   "id": "tmdb-movie-146",
-   "tmdb_id": 146,
+   "id": "tmdb-movie-940721",
+   "tmdb_id": 940721,
    "type": "movie",
-   "origin": "zh",
-   "title_zh": "卧虎藏龍",
-   "title_orig": "卧虎藏龍",
-   "year": 2000,
+   "origin": "ja",
+   "title_zh": "哥吉拉-1.0",
+   "title_orig": "ゴジラ-1.0",
+   "year": 2023,
    "genres": [
-    "爱情",
-    "剧情",
+    "科幻",
+    "恐怖",
     "动作"
    ],
-   "tmdb_rating": 7.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/z2tQZ6Hb7b8FH1AoQRgClmn7116.jpg",
-   "summary": "劍客李慕白與女鏢頭俞秀蓮互相傾慕，礙於世俗眼光，二人均不敢向對方表明心跡。一日，李攜同青冥寶劍到訪，拜託俞護送寶劍往京城，呈交鐵貝勒，李未能同行，俞若有所失。  邊關要將之千金玉嬌龍與褓母回京，其家業早已富可敵國，但母親仍未心足，決定將女兒許配給門當戶對的富貴人家，好結姻親關係…",
+   "tmdb_rating": 7.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/rh9RQXZ1zCucxcr7wP5wNoKdsj.jpg",
+   "summary": "時值日本戰後，巨大核能怪獸從海岸線侵門踏戶，歷經傷痛的前戰鬥機飛官與一群平民聯手抵禦。",
    "ranks": {
     "asia_total": {
-     "rank": 19,
+     "rank": 20,
      "trend": 0,
-     "score": 9.7
+     "score": 9.8
     },
     "tw": {
-     "rank": 19,
+     "rank": 18,
      "trend": 0,
      "score": 4.5
     },
     "jp_kr": {
-     "rank": 17,
+     "rank": 16,
      "trend": 0,
      "score": 3.7
     },
     "sea": {
-     "rank": 20,
+     "rank": 21,
      "trend": 0,
-     "score": 2.4
+     "score": 2.5
     }
    },
    "platforms": [
     {
-     "name": "TMDB",
+     "name": "Netflix",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/146"
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -3267,24 +3316,24 @@
    "summary": "小月、小梅兩姊妹跟著爸爸一起搬到郊外居住，準備迎接即將出院的母親，那個被戲稱「鬼屋」的新家發生許多神奇的事，包含會突然四散逃走的灰塵精靈，以及神祕的龍貓與貓巴士。有一天，小梅在與姊姊小月吵架後失蹤了，小月只能尋求龍貓的幫助，展開一場尋找妹妹的奇幻冒險…",
    "ranks": {
     "asia_total": {
-     "rank": 20,
+     "rank": 21,
      "trend": 0,
-     "score": 9.7
+     "score": 9.8
     },
     "tw": {
-     "rank": 20,
+     "rank": 19,
      "trend": 0,
      "score": 4.5
     },
     "jp_kr": {
-     "rank": 18,
+     "rank": 17,
      "trend": 0,
      "score": 3.7
     },
     "sea": {
-     "rank": 21,
+     "rank": 22,
      "trend": 0,
-     "score": 2.4
+     "score": 2.5
     }
    },
    "platforms": [
@@ -3301,38 +3350,39 @@
    ]
   },
   {
-   "id": "tmdb-movie-670",
-   "tmdb_id": 670,
+   "id": "tmdb-movie-146",
+   "tmdb_id": 146,
    "type": "movie",
-   "origin": "ko",
-   "title_zh": "原罪犯",
-   "title_orig": "올드보이",
-   "year": 2003,
+   "origin": "zh",
+   "title_zh": "卧虎藏龍",
+   "title_orig": "卧虎藏龍",
+   "year": 2000,
    "genres": [
-    "惊悚",
-    "悬疑"
+    "爱情",
+    "剧情",
+    "动作"
    ],
-   "tmdb_rating": 8.2,
-   "poster_url": "https://image.tmdb.org/t/p/w500/1Ct2u2ErXlXXDxTDvgqB00CTREt.jpg",
-   "summary": "大秀某天被人綁走，醒來時他發現自己在一間密室中，只有一台電視。某天看電視時得知妻子慘遭殺害，而嫌疑人是自己，大秀開始用湯匙在地上慢慢挖掘地道。過了十五年，大秀終於逃出了密室。大秀卻在這時候接到一通電話，電話的另一頭告訴他，必須在五天內查出自己被囚禁的原因，否則就殺死美度……。",
+   "tmdb_rating": 7.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/z2tQZ6Hb7b8FH1AoQRgClmn7116.jpg",
+   "summary": "劍客李慕白與女鏢頭俞秀蓮互相傾慕，礙於世俗眼光，二人均不敢向對方表明心跡。一日，李攜同青冥寶劍到訪，拜託俞護送寶劍往京城，呈交鐵貝勒，李未能同行，俞若有所失。  邊關要將之千金玉嬌龍與褓母回京，其家業早已富可敵國，但母親仍未心足，決定將女兒許配給門當戶對的富貴人家，好結姻親關係…",
    "ranks": {
     "asia_total": {
-     "rank": 21,
+     "rank": 22,
      "trend": 0,
-     "score": 9.7
+     "score": 9.6
     },
     "tw": {
-     "rank": 21,
+     "rank": 20,
      "trend": 0,
      "score": 4.4
     },
     "jp_kr": {
-     "rank": 19,
+     "rank": 18,
      "trend": 0,
      "score": 3.6
     },
     "sea": {
-     "rank": 22,
+     "rank": 23,
      "trend": 0,
      "score": 2.4
     }
@@ -3341,7 +3391,7 @@
     {
      "name": "TMDB",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/670"
+     "url": "https://www.themoviedb.org/movie/146"
     }
    ]
   },
@@ -3364,9 +3414,54 @@
    "summary": "證券基金經理人碩宇忙於工作導致婚姻岌岌可危，也疏於照顧女兒秀安，讓備感寂寞的秀安只想去釜山找媽媽，碩宇不得已才帶女兒搭上從首爾往釜山的KTX高速列車。這趟乍看單純的旅程，卻成為逃離地獄首爾的最後機會。  碩宇才和女兒上車，殭屍就侵襲了車站，然而上車的不是只有活人，一位上車的少女身上的喪屍病毒開始肆虐且不斷擴散，傾刻間列車陷入災難。從首爾到釜山的442公里，在極速飛馳的高速鐵路之上，爸爸碩宇是否能夠突破重圍和難關，守護愛女活命抵達安全的地方？",
    "ranks": {
     "asia_total": {
-     "rank": 22,
+     "rank": 23,
      "trend": 0,
-     "score": 9.7
+     "score": 9.6
+    },
+    "tw": {
+     "rank": 21,
+     "trend": 0,
+     "score": 4.4
+    },
+    "jp_kr": {
+     "rank": 19,
+     "trend": 0,
+     "score": 3.6
+    },
+    "sea": {
+     "rank": 24,
+     "trend": 0,
+     "score": 2.4
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/movie/396535"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-670",
+   "tmdb_id": 670,
+   "type": "movie",
+   "origin": "ko",
+   "title_zh": "原罪犯",
+   "title_orig": "올드보이",
+   "year": 2003,
+   "genres": [
+    "惊悚",
+    "悬疑"
+   ],
+   "tmdb_rating": 8.2,
+   "poster_url": "https://image.tmdb.org/t/p/w500/1Ct2u2ErXlXXDxTDvgqB00CTREt.jpg",
+   "summary": "大秀某天被人綁走，醒來時他發現自己在一間密室中，只有一台電視。某天看電視時得知妻子慘遭殺害，而嫌疑人是自己，大秀開始用湯匙在地上慢慢挖掘地道。過了十五年，大秀終於逃出了密室。大秀卻在這時候接到一通電話，電話的另一頭告訴他，必須在五天內查出自己被囚禁的原因，否則就殺死美度……。",
+   "ranks": {
+    "asia_total": {
+     "rank": 24,
+     "trend": 0,
+     "score": 9.5
     },
     "tw": {
      "rank": 22,
@@ -3379,7 +3474,7 @@
      "score": 3.6
     },
     "sea": {
-     "rank": 23,
+     "rank": 25,
      "trend": 0,
      "score": 2.4
     }
@@ -3388,7 +3483,7 @@
     {
      "name": "TMDB",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/396535"
+     "url": "https://www.themoviedb.org/movie/670"
     }
    ]
   },
@@ -3411,9 +3506,9 @@
    "summary": "抗戰時期，女大學生王佳芝欲施美人計，刺殺汪精衛身邊的大紅人易先生。當佳芝成功勾引易先生準備下手時，卻發現自己對他動了真情…",
    "ranks": {
     "asia_total": {
-     "rank": 23,
+     "rank": 25,
      "trend": 0,
-     "score": 9.6
+     "score": 9.5
     },
     "tw": {
      "rank": 23,
@@ -3421,12 +3516,12 @@
      "score": 4.4
     },
     "jp_kr": {
-     "rank": 22,
+     "rank": 21,
      "trend": 0,
      "score": 3.6
     },
     "sea": {
-     "rank": 24,
+     "rank": 26,
      "trend": 0,
      "score": 2.4
     }
@@ -3436,56 +3531,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/4588"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-1291595",
-   "tmdb_id": 1291595,
-   "type": "movie",
-   "origin": "en",
-   "title_zh": "陰兒房：穿越陰深處",
-   "title_orig": "Insidious: Out of the Further",
-   "year": 2026,
-   "genres": [
-    "恐怖",
-    "惊悚"
-   ],
-   "tmdb_rating": 7.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/4iWnb67ay2UeGNURe4WmF4MEwtO.jpg",
-   "summary": "在自己的童年老家撫養女兒的年輕母親潔瑪，意外發現自己能夠進入「陰深處」，這個位於《陰兒房》宇宙核心、充滿迷失靈魂的煉獄空間。當邪惡力量開始接近她時，潔瑪逐漸察覺自己擁有一項足以改變一切的能力，她不僅能進入陰深處，甚至能將其中的存在帶回現實世界。一旦惡靈察覺這股力量，人類世界也將淪為牠們的遊樂場。",
-   "ranks": {
-    "asia_total": {
-     "rank": 24,
-     "trend": 0,
-     "score": 9.5
-    },
-    "tw": {
-     "rank": 40,
-     "trend": "new",
-     "score": 2.0
-    },
-    "jp_kr": {
-     "rank": 39,
-     "trend": 0,
-     "score": 1.8
-    },
-    "sea": {
-     "rank": 5,
-     "trend": 0,
-     "score": 7.3
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 9,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "Catchplay",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=TW"
     }
    ]
   },
@@ -3506,24 +3551,24 @@
    "summary": "日本戰國時代末期，不少武士淪落為作惡多端的山賊。一個村莊的村民，經常遭受野武士搶劫，無意又得知野武士計劃在秋收時來襲，決定到外面尋找武士協助他們抵抗山賊。由於這條村實在太貧窮，只能用收成得來的白米飯做酬勞，長老說要請「肚餓的武士」，但肚餓的武士怎能對抗山賊？不過，這班村民拿著白米飯，居然打動了六位沒有藩屬、俠骨仁心的武士，加上自稱武士之後的菊千代，七人回到村落協助防守。七位武士帶領農民積極備戰，建築防禦、掘成壕溝、整肅隊伍。這段相處期間，武士與農民的各種矛盾逐一湧現，又逐一和解。終於，山賊襲擊的時候來了。七位武士和一眾農民，奮力抵抗山賊，也付出了沉重的代價，武士中包括菊千代在內有四人陣亡。大戰過後，武士們離開村落，武士中的首腦人物勘兵衛不禁感嘆：「這也是場敗仗……羸的並不是武士，而是農民。」",
    "ranks": {
     "asia_total": {
-     "rank": 25,
+     "rank": 26,
      "trend": 0,
-     "score": 9.5
+     "score": 9.2
     },
     "tw": {
      "rank": 24,
      "trend": 0,
-     "score": 4.4
+     "score": 4.3
     },
     "jp_kr": {
-     "rank": 23,
+     "rank": 22,
      "trend": 0,
-     "score": 3.6
+     "score": 3.5
     },
     "sea": {
-     "rank": 25,
+     "rank": 27,
      "trend": 0,
-     "score": 2.4
+     "score": 2.3
     }
    },
    "platforms": [
@@ -3531,57 +3576,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/346"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-16859",
-   "tmdb_id": 16859,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "魔女宅急便",
-   "title_orig": "魔女の宅急便",
-   "year": 1989,
-   "genres": [
-    "动画",
-    "家庭",
-    "奇幻"
-   ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/oFouL0QtqVjGP6JutSCYpY4AM5b.jpg",
-   "summary": "琪琪是一個13歲的實習魔女。依家族慣例，這是時候琪琪應該離開她的家，到一個新的城市去展開獨立的新生活，修行成為正式的魔女。她用媽媽的掃帚，帶著她最親密的同伴黑貓吉吉出發去開展她的新生活。 於是琪琪遷入了美麗的海邊城市「克里克」。起初她不能適應城市的生活節奏，後來在麵包店的女店主索娜的幫助下，琪琪利用掃帚飛行的專長，開了一家快遞公司。後來琪琪經歷過一些挫折，諸如過了約定送貨時間、送錯物品及遇見粗魯的客人等。她也必須獨自面對她的孤獨、憂慮以及思鄉的情緒。",
-   "ranks": {
-    "asia_total": {
-     "rank": 26,
-     "trend": 0,
-     "score": 9.2
-    },
-    "tw": {
-     "rank": 25,
-     "trend": 0,
-     "score": 4.3
-    },
-    "jp_kr": {
-     "rank": 24,
-     "trend": 0,
-     "score": 3.5
-    },
-    "sea": {
-     "rank": 26,
-     "trend": 0,
-     "score": 2.3
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "Catchplay",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/16859-mo-nu-no-zhai-ji-bian/watch?locale=TW"
     }
    ]
   },
@@ -3608,17 +3602,17 @@
      "score": 9.2
     },
     "tw": {
-     "rank": 26,
+     "rank": 25,
      "trend": 0,
      "score": 4.3
     },
     "jp_kr": {
-     "rank": 25,
+     "rank": 23,
      "trend": 0,
      "score": 3.5
     },
     "sea": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
      "score": 2.3
     }
@@ -3628,6 +3622,50 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/1375646"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-1559982",
+   "tmdb_id": 1559982,
+   "type": "movie",
+   "origin": "en",
+   "title_zh": "人生來點甜",
+   "title_orig": "Give Me Some Sugah",
+   "year": 2026,
+   "genres": [
+    "剧情"
+   ],
+   "tmdb_rating": 7.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+   "summary": "故事改編自芝加哥南區烘焙坊老闆黎諾林賽轟動全美的真實人生奇蹟：17 歲時被迫將剛出生兒子送養的她，多年後賭上一切開了一間夢想中的社區烘焙坊，未料每天上門買檸檬塔與巧克力餅乾、且就住在僅隔一個街區的常客，竟然就是她失散數十年的親生兒子。",
+   "ranks": {
+    "asia_total": {
+     "rank": 28,
+     "trend": 0,
+     "score": 9.1
+    },
+    "tw": {
+     "rank": 38,
+     "trend": 0,
+     "score": 3.0
+    },
+    "jp_kr": {
+     "rank": 35,
+     "trend": 0,
+     "score": 3.0
+    },
+    "sea": {
+     "rank": 8,
+     "trend": 0,
+     "score": 4.2
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 8,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -3647,22 +3685,22 @@
    "summary": "瑪麗是巴黎近郊一間長照機構的院長，她努力推動一種傾聽長者聲音的「人性照護法」，卻遭到部分員工的抗拒。直到她遇見真理，一位正在與癌症搏鬥的日本劇場導演。兩個女人的相遇，徹底改變了彼此的人生軌跡。一段深刻而溫暖的友誼就此展開，更讓他們決定攜手「讓不可能成為可能」。",
    "ranks": {
     "asia_total": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
-     "score": 9.2
+     "score": 9.0
     },
     "tw": {
-     "rank": 27,
+     "rank": 26,
      "trend": 0,
      "score": 4.2
     },
     "jp_kr": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
-     "score": 3.5
+     "score": 3.4
     },
     "sea": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
      "score": 2.3
     }
@@ -3676,39 +3714,39 @@
    ]
   },
   {
-   "id": "tmdb-movie-81",
-   "tmdb_id": 81,
+   "id": "tmdb-movie-16859",
+   "tmdb_id": 16859,
    "type": "movie",
    "origin": "ja",
-   "title_zh": "風之谷",
-   "title_orig": "風の谷のナウシカ",
-   "year": 1984,
+   "title_zh": "魔女宅急便",
+   "title_orig": "魔女の宅急便",
+   "year": 1989,
    "genres": [
-    "冒险",
     "动画",
+    "家庭",
     "奇幻"
    ],
-   "tmdb_rating": 7.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/rLOmEtJZUNcUbBfpfJ8OBvanzfO.jpg",
-   "summary": "相傳世界絕望時，會有一位藍衣使者降臨在金色原野上……曾經，人類征服自然達到繁榮極致的境界，可是一場名為「火之七日」的大戰發生後，產業文明所引以為豪的榮景從此完全崩塌。在那以後大約一千年，存活著的人類也快要被充滿蟲和瘴氣的腐海征服。乘著風、和蟲心靈相通、和自然共生存的少女娜烏西卡，在捲入人類間諸多紛爭的同時，為拯救地球的未來， 憑著一己之力挺身而出！",
+   "tmdb_rating": 7.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/oFouL0QtqVjGP6JutSCYpY4AM5b.jpg",
+   "summary": "琪琪是一個13歲的實習魔女。依家族慣例，這是時候琪琪應該離開她的家，到一個新的城市去展開獨立的新生活，修行成為正式的魔女。她用媽媽的掃帚，帶著她最親密的同伴黑貓吉吉出發去開展她的新生活。 於是琪琪遷入了美麗的海邊城市「克里克」。起初她不能適應城市的生活節奏，後來在麵包店的女店主索娜的幫助下，琪琪利用掃帚飛行的專長，開了一家快遞公司。後來琪琪經歷過一些挫折，諸如過了約定送貨時間、送錯物品及遇見粗魯的客人等。她也必須獨自面對她的孤獨、憂慮以及思鄉的情緒。",
    "ranks": {
     "asia_total": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
-     "score": 9.1
+     "score": 9.0
     },
     "tw": {
-     "rank": 28,
+     "rank": 27,
      "trend": 0,
-     "score": 4.2
+     "score": 4.1
     },
     "jp_kr": {
-     "rank": 27,
+     "rank": 25,
      "trend": 0,
      "score": 3.4
     },
     "sea": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
      "score": 2.3
     }
@@ -3722,7 +3760,7 @@
     {
      "name": "Catchplay",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/81-feng-no-gu-nonaushika/watch?locale=TW"
+     "url": "https://www.themoviedb.org/movie/16859-mo-nu-no-zhai-ji-bian/watch?locale=TW"
     }
    ]
   },
@@ -3743,22 +3781,22 @@
    "summary": "霧越未麻是女子偶像團體「CHAM」中的成員之一，但在公司的決策下，單飛告別舞台挑戰演員之路，但她卻感覺內心有聲音抗拒這個決定，視為她為背叛者的粉絲，則如影隨形恐嚇著她。而隨著星運多舛的全新開始，未麻卻覺得發現自己的腦袋漸趨混亂，彷彿有「另一個自己」正在悄然形成。與此同時，身邊眾人竟一個個死於非命。在面對社會壓力和懸案疑雲之際，一場風暴即將發生…",
    "ranks": {
     "asia_total": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 9.0
     },
     "tw": {
-     "rank": 29,
+     "rank": 28,
      "trend": 0,
-     "score": 4.2
+     "score": 4.1
     },
     "jp_kr": {
-     "rank": 28,
+     "rank": 26,
      "trend": 0,
      "score": 3.4
     },
     "sea": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 2.3
     }
@@ -3787,52 +3825,6 @@
    ]
   },
   {
-   "id": "tmdb-movie-149",
-   "tmdb_id": 149,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "阿基拉",
-   "title_orig": "AKIRA",
-   "year": 1988,
-   "genres": [
-    "动画",
-    "科幻",
-    "动作"
-   ],
-   "tmdb_rating": 7.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/5cI1hly4IaLJ0OQXPYY5Z0fYpEF.jpg",
-   "summary": "日本動畫大師大友克洋的成名作，講述不久的未來，日本社會動盪不安，謠傳著世界末日即將來臨，不小心觸發神秘力量的少年，是否能帶領人類走上光明之路，或是毀滅？！",
-   "ranks": {
-    "asia_total": {
-     "rank": 31,
-     "trend": 0,
-     "score": 9.0
-    },
-    "tw": {
-     "rank": 30,
-     "trend": 0,
-     "score": 4.1
-    },
-    "jp_kr": {
-     "rank": 29,
-     "trend": 0,
-     "score": 3.4
-    },
-    "sea": {
-     "rank": 31,
-     "trend": 0,
-     "score": 2.3
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/149"
-    }
-   ]
-  },
-  {
    "id": "tmdb-movie-976893",
    "tmdb_id": 976893,
    "type": "movie",
@@ -3850,22 +3842,22 @@
     "asia_total": {
      "rank": 32,
      "trend": 0,
-     "score": 8.9
+     "score": 9.0
     },
     "tw": {
-     "rank": 31,
+     "rank": 29,
      "trend": 0,
      "score": 4.1
     },
     "jp_kr": {
-     "rank": 30,
+     "rank": 27,
      "trend": 0,
      "score": 3.4
     },
     "sea": {
      "rank": 32,
      "trend": 0,
-     "score": 2.2
+     "score": 2.3
     }
    },
    "platforms": [
@@ -3878,6 +3870,150 @@
      "name": "Catchplay",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/movie/976893-perfect-days/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-81",
+   "tmdb_id": 81,
+   "type": "movie",
+   "origin": "ja",
+   "title_zh": "風之谷",
+   "title_orig": "風の谷のナウシカ",
+   "year": 1984,
+   "genres": [
+    "冒险",
+    "动画",
+    "奇幻"
+   ],
+   "tmdb_rating": 7.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/rLOmEtJZUNcUbBfpfJ8OBvanzfO.jpg",
+   "summary": "相傳世界絕望時，會有一位藍衣使者降臨在金色原野上……曾經，人類征服自然達到繁榮極致的境界，可是一場名為「火之七日」的大戰發生後，產業文明所引以為豪的榮景從此完全崩塌。在那以後大約一千年，存活著的人類也快要被充滿蟲和瘴氣的腐海征服。乘著風、和蟲心靈相通、和自然共生存的少女娜烏西卡，在捲入人類間諸多紛爭的同時，為拯救地球的未來， 憑著一己之力挺身而出！",
+   "ranks": {
+    "asia_total": {
+     "rank": 33,
+     "trend": 0,
+     "score": 9.0
+    },
+    "tw": {
+     "rank": 30,
+     "trend": 0,
+     "score": 4.1
+    },
+    "jp_kr": {
+     "rank": 28,
+     "trend": 0,
+     "score": 3.4
+    },
+    "sea": {
+     "rank": 33,
+     "trend": 0,
+     "score": 2.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    },
+    {
+     "name": "Catchplay",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/movie/81-feng-no-gu-nonaushika/watch?locale=TW"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-940009",
+   "tmdb_id": 940009,
+   "type": "movie",
+   "origin": "en",
+   "title_zh": "雷岡恩：黑暗星城",
+   "title_orig": "Ray Gunn",
+   "year": 2026,
+   "genres": [
+    "动画",
+    "科幻",
+    "犯罪",
+    "悬疑"
+   ],
+   "tmdb_rating": 7.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/2UOL88AhAiy7NMu1efZzQR7Wfao.jpg",
+   "summary": "在充滿復古未來風格的大都會裡，私家偵探雷岡恩被捲入一樁案件，牽涉到外星人、謀殺，以及全方位明星維納斯諾娃。",
+   "ranks": {
+    "asia_total": {
+     "rank": 34,
+     "trend": 0,
+     "score": 8.8
+    },
+    "tw": {
+     "rank": 40,
+     "trend": 0,
+     "score": 0.8
+    },
+    "jp_kr": {
+     "rank": 38,
+     "trend": 0,
+     "score": 0.7
+    },
+    "sea": {
+     "rank": 3,
+     "trend": 0,
+     "score": 9.2
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-movie-149",
+   "tmdb_id": 149,
+   "type": "movie",
+   "origin": "ja",
+   "title_zh": "阿基拉",
+   "title_orig": "AKIRA",
+   "year": 1988,
+   "genres": [
+    "动画",
+    "科幻",
+    "动作"
+   ],
+   "tmdb_rating": 7.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/5cI1hly4IaLJ0OQXPYY5Z0fYpEF.jpg",
+   "summary": "日本動畫大師大友克洋的成名作，講述不久的未來，日本社會動盪不安，謠傳著世界末日即將來臨，不小心觸發神秘力量的少年，是否能帶領人類走上光明之路，或是毀滅？！",
+   "ranks": {
+    "asia_total": {
+     "rank": 35,
+     "trend": 0,
+     "score": 8.8
+    },
+    "tw": {
+     "rank": 31,
+     "trend": 0,
+     "score": 4.0
+    },
+    "jp_kr": {
+     "rank": 29,
+     "trend": 0,
+     "score": 3.3
+    },
+    "sea": {
+     "rank": 34,
+     "trend": 0,
+     "score": 2.2
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/movie/149"
     }
    ]
   },
@@ -3899,22 +4035,22 @@
    "summary": "因為嚴重的氣候異常問題，整個地球颳著似乎永遠不會停歇的暴風雪，人類幾乎無法存活；只剩下一輛載著倖存人們的火車不停地往前行駛，不知是否有盡頭……。 火車上的車尾末端區屬於貧民區，那一區的人們雖然保住了小命，但是在極其惡劣的環境中過著飢寒交迫的日子；而前...",
    "ranks": {
     "asia_total": {
-     "rank": 33,
+     "rank": 36,
      "trend": 0,
-     "score": 8.8
+     "score": 8.7
     },
     "tw": {
      "rank": 32,
      "trend": 0,
-     "score": 4.1
+     "score": 4.0
     },
     "jp_kr": {
-     "rank": 31,
+     "rank": 30,
      "trend": 0,
      "score": 3.3
     },
     "sea": {
-     "rank": 33,
+     "rank": 35,
      "trend": 0,
      "score": 2.2
     }
@@ -3945,9 +4081,9 @@
    "summary": "1986年10月，在京畿道一帶發現一具女屍遭綑綁殺害。2個月後類似的強姦殺人事件陸續發生，事件引起全國關注，附近的居民人心惶惶。警方因此在當地設立特別搜查組，由兩名刑警一同負責此案。朴警官以自己的第六感進行調查，要求鎮上所有的不良分子到案說明，徐警官則仔細整理事件的資料，四處找尋線索。辦案方式截然不同的兩人，開始有了矛盾與爭執，關係緊張。經過幾次失敗的追蹤和搜索，他們發現所有案件都發生在下雨的晚上，受害者都是穿著紅衣的女子。警方決定在某個下雨的夜晚，派出一名身穿紅衣的女警，引誘犯人現身……究竟刑警們的推理是否無誤？而犯人會落入警方所設的陷阱嗎？",
    "ranks": {
     "asia_total": {
-     "rank": 34,
+     "rank": 37,
      "trend": 0,
-     "score": 8.8
+     "score": 8.7
     },
     "tw": {
      "rank": 33,
@@ -3955,12 +4091,12 @@
      "score": 4.0
     },
     "jp_kr": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 3.3
     },
     "sea": {
-     "rank": 34,
+     "rank": 36,
      "trend": 0,
      "score": 2.2
     }
@@ -3985,126 +4121,24 @@
     "动作",
     "喜剧"
    ],
-   "tmdb_rating": 6.9,
+   "tmdb_rating": 7.0,
    "poster_url": "https://image.tmdb.org/t/p/w500/wQ2pap8wYK9dfaXEGlguEPAWs8f.jpg",
    "summary": "講述隱藏華麗的過去、作為踏實的家庭主夫生活的前任要員和他充滿領袖風範的暴力犯罪調查組王牌警察且是家中實權人物的妻子，以及在這樣一對夢幻組合的夫妻面前突然出現的一個女人，因接連發生的事件而展開的故事。",
    "ranks": {
     "asia_total": {
-     "rank": 35,
-     "trend": 0,
-     "score": 8.7
-    },
-    "tw": {
-     "rank": 34,
-     "trend": 0,
-     "score": 4.0
-    },
-    "jp_kr": {
-     "rank": 33,
-     "trend": 0,
-     "score": 3.3
-    },
-    "sea": {
-     "rank": 35,
-     "trend": 0,
-     "score": 2.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-13398",
-   "tmdb_id": 13398,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "東京教父",
-   "title_orig": "東京ゴッドファーザーズ",
-   "year": 2003,
-   "genres": [
-    "动画",
-    "剧情",
-    "喜剧"
-   ],
-   "tmdb_rating": 7.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/1iuPXTzP5zziUQ0ajA4EuU0BfSq.jpg",
-   "summary": "宮崎駿接班人今敏的最新動畫作品，2004年台灣國際動畫影展閉幕片，劇情幽默諷刺，這次今敏用大家熟悉的東京街頭和景點描繪了一段笑中帶淚的奇幻追尋。今敏透過片中的三位流浪漢影射了日本現代社會整體的現實、經濟變遷下的殘忍及底層民政的辛酸生活。  大雪紛飛的東京，在一個原本應該是全家團圓的聖誕夜裡，流浪漢阿仁、小花和美雪卻在新宿街頭意外撿到一個被遺棄的女嬰。阿仁堅持要將女嬰送交警察局，但前紅頂藝人小花卻一直渴望有個小孩，執意留下女嬰直到找到她的親生父母為止，並將女嬰取名為木代子，而他們就是木代子的教父和教母。  但女嬰親生父母的資料只有一張酒吧名片和幾張照片而已，於是三個看似放棄人生，沒有未來的流浪漢在叢林都市中展開了一段尋人冒險。在這個旅程中，遇到了許多不可思議的人事物，經歷了無數的巧合和意外，也漸漸地彼此發現了成為流浪漢之前的過去…。究竟他們最後到底找到的是木代子的幸福亦或是他們自己的幸福？  今敏這次將眾人熟悉的東京轉化成魔幻寫實的最佳場景。藉由一段段如此奇妙但合理的巧合和偶遇，每一個小意外都像一股不可抗拒的力量帶著所有人面對他們不可知但又必然的未來。在這一段段的巧合中，觀眾也自然而然的認識三位主角流浪街頭的原因。這種帶著觀眾如偵探般從一無所知到漸漸拼湊所有事件的巧妙手法，就是今敏最吸引人的魔術。  本片劇本是由曾寫過日本國民偶像劇《白線流》的信本敬子撰寫，音樂出自曾擔任北野武電影《座頭市》(台區片名: 盲劍客) 配樂的鈴木慶一，人物設計則由今敏和《千年女優》的動畫總監小西賢一共同完成，除此之外《神隱少女》的動畫監督安藤雅司也加入製作行列，日本演技派男星江守徹擔任阿仁的配音，可說是日本菁英的大結合。片中結尾使用了貝多芬第9號交響曲，令人悸動。",
-   "ranks": {
-    "asia_total": {
-     "rank": 36,
-     "trend": 0,
-     "score": 8.7
-    },
-    "tw": {
-     "rank": 35,
-     "trend": 0,
-     "score": 4.0
-    },
-    "jp_kr": {
-     "rank": 34,
-     "trend": 0,
-     "score": 3.3
-    },
-    "sea": {
-     "rank": 36,
-     "trend": 0,
-     "score": 2.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "Catchplay",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/13398-dong-jing-gotdofuazazu/watch?locale=TW"
-    },
-    {
-     "name": "PTS +",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/13398-dong-jing-gotdofuazazu/watch?locale=TW"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-378064",
-   "tmdb_id": 378064,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "電影版聲之形",
-   "title_orig": "映画 聲の形",
-   "year": 2016,
-   "genres": [
-    "动画",
-    "剧情",
-    "爱情"
-   ],
-   "tmdb_rating": 8.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/iLsboa8ZXX38hudHCbJ10zTNviW.jpg",
-   "summary": "「石田將也」是個極度厭惡「無聊」，並把「開朗！愉快！大冒險！」當成座右銘的憤世嫉俗少年。某日一位耳朵聽不見的少女「西宮硝子」轉學到將也班上，除了手語和筆記本外，硝子沒辦法跟其他同學順利交談，也讓將也逮到機會開始帶領其他同學欺負她。然而一次無心的惡作劇，卻反而讓將也成為被全班排擠的目標……五年後，升上高中的將也，成為將自己內心深深封印住的孤獨少年。他下定決心要在結束自己的人生之前，親眼見到硝子一面，並當面向她道歉。不過這個心願，卻隨著與硝子的再度重逢，產生了微妙轉變……",
-   "ranks": {
-    "asia_total": {
-     "rank": 37,
+     "rank": 38,
      "trend": 0,
      "score": 8.6
     },
     "tw": {
-     "rank": 36,
+     "rank": 34,
      "trend": 0,
      "score": 4.0
     },
     "jp_kr": {
-     "rank": 35,
+     "rank": 32,
      "trend": 0,
-     "score": 3.3
+     "score": 3.2
     },
     "sea": {
      "rank": 37,
@@ -4114,9 +4148,9 @@
    },
    "platforms": [
     {
-     "name": "TMDB",
+     "name": "Netflix",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/378064"
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -4138,17 +4172,17 @@
    "summary": "擁有25年造紙經驗的資深技師萬洙（李炳憲 飾），一直以來對自己的人生感到十分滿意，甚至能發自內心地說：「我已經擁有一切了。」他與妻子美莉（孫藝真 飾）、兩個孩子和兩隻狗過著平凡幸福的日子。然而某天，公司卻突然通知他被解雇。 「很抱歉，我們別無選擇。」",
    "ranks": {
     "asia_total": {
-     "rank": 38,
+     "rank": 39,
      "trend": 0,
      "score": 8.6
     },
     "tw": {
-     "rank": 37,
+     "rank": 35,
      "trend": 0,
      "score": 3.9
     },
     "jp_kr": {
-     "rank": 36,
+     "rank": 33,
      "trend": 0,
      "score": 3.2
     },
@@ -4167,34 +4201,34 @@
    ]
   },
   {
-   "id": "tmdb-movie-508883",
-   "tmdb_id": 508883,
+   "id": "tmdb-movie-13398",
+   "tmdb_id": 13398,
    "type": "movie",
    "origin": "ja",
-   "title_zh": "蒼鷺與少年",
-   "title_orig": "君たちはどう生きるか",
-   "year": 2023,
+   "title_zh": "東京教父",
+   "title_orig": "東京ゴッドファーザーズ",
+   "year": 2003,
    "genres": [
     "动画",
-    "奇幻",
-    "剧情"
+    "剧情",
+    "喜剧"
    ],
-   "tmdb_rating": 7.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/7q7z6f2m8sHjTDjcZ4e1W81BvVP.jpg",
-   "summary": "二戰時期，11歲少年真人因火災失去母親，其後父親娶了母親的妹妹為繼室。真人內心複雜，加上難以融入學校生活，因而變得孤獨，甚至傷害自己。此時，一隻會說話的蒼鷺突然出現，引領真人進入異界。經歷過連串考驗之後，真人體會到生命的意義。 在去或留、善與惡之間，他毅然作出選擇，真正活出自己的人生！",
+   "tmdb_rating": 7.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/1iuPXTzP5zziUQ0ajA4EuU0BfSq.jpg",
+   "summary": "宮崎駿接班人今敏的最新動畫作品，2004年台灣國際動畫影展閉幕片，劇情幽默諷刺，這次今敏用大家熟悉的東京街頭和景點描繪了一段笑中帶淚的奇幻追尋。今敏透過片中的三位流浪漢影射了日本現代社會整體的現實、經濟變遷下的殘忍及底層民政的辛酸生活。  大雪紛飛的東京，在一個原本應該是全家團圓的聖誕夜裡，流浪漢阿仁、小花和美雪卻在新宿街頭意外撿到一個被遺棄的女嬰。阿仁堅持要將女嬰送交警察局，但前紅頂藝人小花卻一直渴望有個小孩，執意留下女嬰直到找到她的親生父母為止，並將女嬰取名為木代子，而他們就是木代子的教父和教母。  但女嬰親生父母的資料只有一張酒吧名片和幾張照片而已，於是三個看似放棄人生，沒有未來的流浪漢在叢林都市中展開了一段尋人冒險。在這個旅程中，遇到了許多不可思議的人事物，經歷了無數的巧合和意外，也漸漸地彼此發現了成為流浪漢之前的過去…。究竟他們最後到底找到的是木代子的幸福亦或是他們自己的幸福？  今敏這次將眾人熟悉的東京轉化成魔幻寫實的最佳場景。藉由一段段如此奇妙但合理的巧合和偶遇，每一個小意外都像一股不可抗拒的力量帶著所有人面對他們不可知但又必然的未來。在這一段段的巧合中，觀眾也自然而然的認識三位主角流浪街頭的原因。這種帶著觀眾如偵探般從一無所知到漸漸拼湊所有事件的巧妙手法，就是今敏最吸引人的魔術。  本片劇本是由曾寫過日本國民偶像劇《白線流》的信本敬子撰寫，音樂出自曾擔任北野武電影《座頭市》(台區片名: 盲劍客) 配樂的鈴木慶一，人物設計則由今敏和《千年女優》的動畫總監小西賢一共同完成，除此之外《神隱少女》的動畫監督安藤雅司也加入製作行列，日本演技派男星江守徹擔任阿仁的配音，可說是日本菁英的大結合。片中結尾使用了貝多芬第9號交響曲，令人悸動。",
    "ranks": {
     "asia_total": {
-     "rank": 39,
+     "rank": 40,
      "trend": 0,
-     "score": 8.4
+     "score": 8.5
     },
     "tw": {
-     "rank": 38,
+     "rank": 36,
      "trend": 0,
      "score": 3.9
     },
     "jp_kr": {
-     "rank": 37,
+     "rank": 34,
      "trend": 0,
      "score": 3.2
     },
@@ -4213,58 +4247,12 @@
     {
      "name": "Catchplay",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/508883-jun-tachihadou-sheng-kiruka/watch?locale=TW"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-movie-635302",
-   "tmdb_id": 635302,
-   "type": "movie",
-   "origin": "ja",
-   "title_zh": "鬼滅之刃劇場版 無限列車篇",
-   "title_orig": "劇場版「鬼滅の刃」無限列車編",
-   "year": 2020,
-   "genres": [
-    "动画",
-    "动作",
-    "奇幻"
-   ],
-   "tmdb_rating": 8.2,
-   "poster_url": "https://image.tmdb.org/t/p/w500/wrbfZjzxzBldXxH3jRfPt3BZ8Cf.jpg",
-   "summary": "鬼殺隊炭治郎接下新的任務，與善逸、伊之助、彌豆子，以及「炎柱」煉獄杏壽郎於「無限列車」上，斬除其中的鬼：十二鬼月下弦之壹。  劇情描述炭治郎等人完成「蝴蝶屋」的訓練，下一個目的地是開往黑暗的「無限列車」。  以多人行蹤不明的這輛列車為舞台，炭治郎帶著禰豆子與善逸、伊之助一行人，與鬼殺隊最強劍士〝柱〞其中之一「炎柱‧煉獄杏壽郎」會合，新的任務即將開始！",
-   "ranks": {
-    "asia_total": {
-     "rank": 40,
-     "trend": 0,
-     "score": 8.4
-    },
-    "tw": {
-     "rank": 39,
-     "trend": 0,
-     "score": 3.9
-    },
-    "jp_kr": {
-     "rank": 38,
-     "trend": 0,
-     "score": 3.2
-    },
-    "sea": {
-     "rank": 40,
-     "trend": 0,
-     "score": 2.1
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
+     "url": "https://www.themoviedb.org/movie/13398-dong-jing-gotdofuazazu/watch?locale=TW"
     },
     {
-     "name": "Catchplay",
+     "name": "PTS +",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/movie/635302-ju-chang-ban-gui-mie-no-ren-wu-xian-lie-che-bian/watch?locale=TW"
+     "url": "https://www.themoviedb.org/movie/13398-dong-jing-gotdofuazazu/watch?locale=TW"
     }
    ]
   },
@@ -4286,12 +4274,12 @@
     "asia_total": {
      "rank": 1,
      "trend": 0,
-     "score": 32.7
+     "score": 32.2
     },
     "tw": {
      "rank": 1,
      "trend": 0,
-     "score": 10.2
+     "score": 11.3
     },
     "jp_kr": {
      "rank": 1,
@@ -4299,15 +4287,60 @@
      "score": 7.0
     },
     "sea": {
-     "rank": 1,
+     "rank": 2,
      "trend": 0,
-     "score": 20.3
+     "score": 18.3
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": 2,
+     "rank_tw": 1,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-82596",
+   "tmdb_id": 82596,
+   "type": "tv",
+   "origin": "us",
+   "title_zh": "艾蜜莉在巴黎",
+   "title_orig": "Emily in Paris",
+   "year": 2020,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "tmdb_rating": 7.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
+   "summary": "新的生活熱情，新的時尚品味，艾蜜莉也能煥然一新嗎？一個勇氣十足的美國行銷奇才來到巴黎投入夢幻工作，初嚐異地生活與戀愛的滋味。",
+   "ranks": {
+    "asia_total": {
+     "rank": 2,
+     "trend": 0,
+     "score": 25.0
+    },
+    "tw": {
+     "rank": 3,
+     "trend": "new",
+     "score": 8.2
+    },
+    "jp_kr": {
+     "rank": 38,
+     "trend": 0,
+     "score": 2.2
+    },
+    "sea": {
+     "rank": 1,
+     "trend": 0,
+     "score": 18.6
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 4,
      "url": "https://www.netflix.com"
     }
    ]
@@ -4328,136 +4361,36 @@
    "summary": "本劇以輪椅橄欖球為舞台，講述性格孤僻的天才宇宙物理學家伍鐵文人（堤真一飾），意外接觸由表姐執教的弱旅「烈焰公牛」。球隊長期無勝、矛盾重重，他卻把「問題成堆」視為最有趣的難題，誇口要帶隊奪冠。從不懂規則到深入其中，他在為球隊拆解戰術與人心困局的過程中，逐漸與隊員真心碰撞，也開始直面自己封閉孤獨的人生傷口。這是一段關於羈絆、理解與重生的熱血物語。",
    "ranks": {
     "asia_total": {
-     "rank": 2,
-     "trend": 0,
-     "score": 26.9
-    },
-    "tw": {
      "rank": 3,
      "trend": 0,
-     "score": 8.0
+     "score": 24.6
+    },
+    "tw": {
+     "rank": 8,
+     "trend": 0,
+     "score": 6.0
     },
     "jp_kr": {
-     "rank": 5,
+     "rank": 6,
      "trend": 0,
      "score": 4.8
     },
     "sea": {
-     "rank": 2,
+     "rank": 3,
      "trend": 0,
-     "score": 18.2
+     "score": 17.9
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": 3,
+     "rank_tw": 5,
      "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
     },
     {
      "name": "HBO Max",
      "rank_tw": null,
      "url": "https://www.hbomax.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-293607",
-   "tmdb_id": 293607,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "百日謊言",
-   "title_orig": "100일의 거짓말",
-   "year": 2026,
-   "genres": [
-    "动作冒险",
-    "剧情"
-   ],
-   "tmdb_rating": 8.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/rJvlEtFLeQbjr56fPXh0zzNdrgr.jpg",
-   "summary": "京城的頂尖扒手為了獲得自由，潛入日治總督府竊取機密，任務對象之子卻奪走她的芳心。",
-   "ranks": {
-    "asia_total": {
-     "rank": 3,
-     "trend": 0,
-     "score": 16.9
-    },
-    "tw": {
-     "rank": 4,
-     "trend": 0,
-     "score": 7.0
-    },
-    "jp_kr": {
-     "rank": 23,
-     "trend": 0,
-     "score": 4.2
-    },
-    "sea": {
-     "rank": 4,
-     "trend": 0,
-     "score": 7.7
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 4,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-113962",
-   "tmdb_id": 113962,
-   "type": "tv",
-   "origin": "us",
-   "title_zh": "特種部隊：母獅",
-   "title_orig": "Lioness",
-   "year": 2023,
-   "genres": [
-    "剧情",
-    "War & Politics"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/rl7ATWqKBKJQn7gZFDtQFWHDNm7.jpg",
-   "summary": "CIA真實反恐任務改編，【黃石公園】鬼才主創泰勒謝里丹打造火爆動作影集，【阿凡達】柔伊莎達娜與妮可基嫚、摩根費里曼等超豪華陣容共同飆戲，驚險臥底、刺激槍戰與詭譎政治角力無一不缺。美國海軍陸戰隊員克魯茲接受中情局招募，加入代號「母獅」的全女性團隊；她的任務是打入一名恐怖份子女兒的社交圈，藉此從內部剷除該組織。步步為營的克魯茲，該如何在隊友與上司的協助下，成功完成使命？",
-   "ranks": {
-    "asia_total": {
-     "rank": 4,
-     "trend": 0,
-     "score": 15.6
-    },
-    "tw": {
-     "rank": 40,
-     "trend": 0,
-     "score": 3.0
-    },
-    "jp_kr": {
-     "rank": 39,
-     "trend": 0,
-     "score": 0.6
-    },
-    "sea": {
-     "rank": 3,
-     "trend": 0,
-     "score": 15.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 8,
-     "url": "https://www.netflix.com"
-    },
-    {
-     "name": "Prime Video",
-     "rank_tw": null,
-     "url": "https://www.primevideo.com"
-    },
-    {
-     "name": "Catchplay",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/113962-lioness/watch?locale=TW"
     }
    ]
   },
@@ -4480,7 +4413,7 @@
    "summary": "生活在 2015 年的犯罪側寫師透過超越時空的對講機，與來自 1989 年的刑警聯繫，並肩打擊犯罪及不公不義。",
    "ranks": {
     "asia_total": {
-     "rank": 5,
+     "rank": 4,
      "trend": 0,
      "score": 15.2
     },
@@ -4490,7 +4423,7 @@
      "score": 7.0
     },
     "jp_kr": {
-     "rank": 2,
+     "rank": 3,
      "trend": 0,
      "score": 5.7
     },
@@ -4541,7 +4474,7 @@
    "summary": "《假面騎士》是由日本漫畫家石之森章太郎、東映株式會社所創立的一系列特攝電視劇作品，該系列通常以騎著摩托車的改造人「假面騎士」為特色，並與超級反派戰鬥的故事展開。",
    "ranks": {
     "asia_total": {
-     "rank": 6,
+     "rank": 5,
      "trend": 0,
      "score": 14.3
     },
@@ -4551,7 +4484,7 @@
      "score": 6.6
     },
     "jp_kr": {
-     "rank": 3,
+     "rank": 4,
      "trend": 0,
      "score": 5.4
     },
@@ -4566,6 +4499,50 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/2661"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-297430",
+   "tmdb_id": 297430,
+   "type": "tv",
+   "origin": "cn",
+   "title_zh": "紫色大麗花",
+   "title_orig": "紫色大丽花",
+   "year": 2026,
+   "genres": [
+    "剧情"
+   ],
+   "tmdb_rating": 9.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+   "summary": "女總裁辛麗花在人生低谷邂逅年下男邱越，他的步步試探和靠近讓她心緒難平，隱秘關係的曝光，更在她的生活裡掀起軒然大波。面對周遭集體反對，辛麗花徹底逆反，坦然認愛，反抗被操控的命運。待到邱越背後的秘密浮出水面，再度認清背叛的辛麗花索性將他納入棋局，借他重掌人生主動權。可邱越早已在朝夕拉扯間動了真心，這場始於算計的靠近，早已慢慢滋生出難以剋制的深情。二人遊走於情愛與利益之間，愛恨交織，糾纏不休。",
+   "ranks": {
+    "asia_total": {
+     "rank": 6,
+     "trend": 0,
+     "score": 13.9
+    },
+    "tw": {
+     "rank": 4,
+     "trend": "new",
+     "score": 8.2
+    },
+    "jp_kr": {
+     "rank": 39,
+     "trend": 0,
+     "score": 0.1
+    },
+    "sea": {
+     "rank": 4,
+     "trend": 0,
+     "score": 7.1
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 3,
+     "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
     }
    ]
   },
@@ -4589,113 +4566,22 @@
     "asia_total": {
      "rank": 7,
      "trend": 0,
-     "score": 13.6
+     "score": 13.8
     },
     "tw": {
      "rank": 7,
      "trend": 0,
-     "score": 6.3
+     "score": 6.4
     },
     "jp_kr": {
-     "rank": 4,
-     "trend": 0,
-     "score": 5.1
-    },
-    "sea": {
-     "rank": 8,
-     "trend": 0,
-     "score": 3.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-229891",
-   "tmdb_id": 229891,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "愛情怎麼翻譯？",
-   "title_orig": "이 사랑 통역 되나요?",
-   "year": 2026,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "tmdb_rating": 8.4,
-   "poster_url": "https://image.tmdb.org/t/p/w500/bZs0ZU3vTm9A6jcVJV9ce2VqQDc.jpg",
-   "summary": "一個明星與她的口譯員為了拍攝節目而周遊多國，當兩人的情感迷失在翻譯之中，愛情是否能找到屬於自己的語言？",
-   "ranks": {
-    "asia_total": {
-     "rank": 8,
-     "trend": 0,
-     "score": 12.4
-    },
-    "tw": {
-     "rank": 23,
+     "rank": 5,
      "trend": 0,
      "score": 5.2
     },
-    "jp_kr": {
-     "rank": 21,
-     "trend": 0,
-     "score": 4.2
-    },
-    "sea": {
-     "rank": 5,
-     "trend": 0,
-     "score": 4.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-110316",
-   "tmdb_id": 110316,
-   "type": "tv",
-   "origin": "jp",
-   "title_zh": "今際之國的闖關者",
-   "title_orig": "今際の国のアリス",
-   "year": 2020,
-   "genres": [
-    "悬疑",
-    "剧情",
-    "动作冒险"
-   ],
-   "tmdb_rating": 8.1,
-   "poster_url": "https://image.tmdb.org/t/p/w500/oiXGaJPuU8zGqEfX0iexbP5PuRL.jpg",
-   "summary": "一名無所事事的遊戲玩家和兩名好友發現自己身處在平行時空的東京，被迫參加一系列暴虐無情的遊戲，唯有過關才能存活。",
-   "ranks": {
-    "asia_total": {
-     "rank": 9,
-     "trend": 0,
-     "score": 12.2
-    },
-    "tw": {
-     "rank": 8,
-     "trend": 0,
-     "score": 5.6
-    },
-    "jp_kr": {
-     "rank": 6,
-     "trend": 0,
-     "score": 4.6
-    },
     "sea": {
      "rank": 9,
      "trend": 0,
-     "score": 3.1
+     "score": 3.5
     }
    },
    "platforms": [
@@ -4722,24 +4608,24 @@
    "summary": "一位古怪但醫術精湛，已獲取三個專業認證的外科醫生辭去在首爾的頂尖職位，跑去省立醫院指導年輕醫生。",
    "ranks": {
     "asia_total": {
-     "rank": 10,
+     "rank": 8,
      "trend": 0,
-     "score": 12.2
+     "score": 12.6
     },
     "tw": {
      "rank": 9,
      "trend": 0,
-     "score": 5.6
+     "score": 5.8
     },
     "jp_kr": {
      "rank": 7,
      "trend": 0,
-     "score": 4.6
+     "score": 4.7
     },
     "sea": {
-     "rank": 10,
+     "rank": 11,
      "trend": 0,
-     "score": 3.1
+     "score": 3.2
     }
    },
    "platforms": [
@@ -4773,9 +4659,55 @@
    "summary": "校園裡尊重風氣蕩然無存，一群顛覆傳統的督察就在此時登場，使出課本不會教的手段，犀利果斷、直截了當地恢復秩序。",
    "ranks": {
     "asia_total": {
+     "rank": 9,
+     "trend": 0,
+     "score": 12.5
+    },
+    "tw": {
      "rank": 11,
      "trend": 0,
-     "score": 12.2
+     "score": 5.6
+    },
+    "jp_kr": {
+     "rank": 9,
+     "trend": 0,
+     "score": 4.6
+    },
+    "sea": {
+     "rank": 10,
+     "trend": 0,
+     "score": 3.4
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-110316",
+   "tmdb_id": 110316,
+   "type": "tv",
+   "origin": "jp",
+   "title_zh": "今際之國的闖關者",
+   "title_orig": "今際の国のアリス",
+   "year": 2020,
+   "genres": [
+    "悬疑",
+    "剧情",
+    "动作冒险"
+   ],
+   "tmdb_rating": 8.1,
+   "poster_url": "https://image.tmdb.org/t/p/w500/oiXGaJPuU8zGqEfX0iexbP5PuRL.jpg",
+   "summary": "一名無所事事的遊戲玩家和兩名好友發現自己身處在平行時空的東京，被迫參加一系列暴虐無情的遊戲，唯有過關才能存活。",
+   "ranks": {
+    "asia_total": {
+     "rank": 10,
+     "trend": 0,
+     "score": 12.3
     },
     "tw": {
      "rank": 10,
@@ -4788,9 +4720,54 @@
      "score": 4.6
     },
     "sea": {
-     "rank": 11,
+     "rank": 12,
      "trend": 0,
      "score": 3.1
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-99489",
+   "tmdb_id": 99489,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "Penthouse 上流戰爭",
+   "title_orig": "펜트하우스",
+   "year": 2020,
+   "genres": [
+    "剧情",
+    "悬疑"
+   ],
+   "tmdb_rating": 8.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/9ppKa0bXfdCLfpMh22nJbOVcxq5.jpg",
+   "summary": "100層 Penthouse 中 VS 擁有吞噬一切慾望的「Prima Donna 首席女高音 」VS 朝著擠進上流社會而奔跑的「女人」。永無止盡的扭曲慾望之下，在房價首選、教育首選之地鋪展開的房地產與教育戰爭！",
+   "ranks": {
+    "asia_total": {
+     "rank": 11,
+     "trend": 0,
+     "score": 12.0
+    },
+    "tw": {
+     "rank": 12,
+     "trend": 0,
+     "score": 5.5
+    },
+    "jp_kr": {
+     "rank": 10,
+     "trend": 0,
+     "score": 4.5
+    },
+    "sea": {
+     "rank": 13,
+     "trend": 0,
+     "score": 3.0
     }
    },
    "platforms": [
@@ -4821,157 +4798,22 @@
     "asia_total": {
      "rank": 12,
      "trend": 0,
-     "score": 11.9
+     "score": 12.0
     },
     "tw": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 5.5
     },
     "jp_kr": {
-     "rank": 9,
-     "trend": 0,
-     "score": 4.5
-    },
-    "sea": {
-     "rank": 12,
-     "trend": 0,
-     "score": 3.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-333",
-   "tmdb_id": 333,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "大長今",
-   "title_orig": "대장금",
-   "year": 2003,
-   "genres": [
-    "剧情"
-   ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/nKRVUCESxwePimt6UxzAmIREREL.jpg",
-   "summary": "本劇改編自同名小說，以朝鮮王朝第11代國王中宗時期的一位名叫長今的醫女為主線，鋪陳展開劇情。\n\n徐長今（以下簡稱長今）是原宮廷內御膳廚房（水剌間）的內人朴明伊和原宮廷軍官徐天壽之女，童年因種種複雜過往接連失去雙親，被待令熟手姜德久夫婦收養，並藉由給後來成為君主的中宗送酒而進入宮廷，成為御膳房的小宮女。早期訓練結束後，長今被安排給尚宮韓愛鍾進行教育和培養，因為吃苦耐勞、聰穎好學及韓尚宮的悉心教導，長今在御膳房練就出不凡的烹飪技能。但天有不測風雲，因競爭御膳房的領導權等種種原因，長今師徒與尚宮崔成琴及其家族一直齟齬不斷，並被其藉機羅織罪名流放他鄉，韓尚宮亦因此喪命。在流放地，長今遇到了醫女張德等人，逐漸開始研修醫學，並在接受培訓後回到宮廷，成為內醫院的醫女。在宮中行醫的同時，長今也與勢力巨大的崔氏集團展開了激烈鬥爭，最終將其擊垮，並得以將母親和韓尚宮蒙冤而死之事大白於天下。此外因醫術精湛，徐長今也受到中宗和王后的賞識，以女性之身被任命為皇帝的主治醫官，賜名「大長今」，也和文武雙全的朝廷官員閔政浩組成了幸福的家庭。\n\n全劇橫跨朝鮮第9代國王成宗至13代國王明宗時代，以長今的故事為主軸，結合了當時所發生的歷史事件，但政治方面著墨不多以賜死廢妃尹氏及燕山君發起甲子士禍作為故事開端，童年長今在不知情的情況下參與中宗反正的聯絡工作。後期不難看出儒臣們勢力大到能使國王屈服，亦能興起黨爭。中宗的文定王后非常著急其子（即明宗）的病情，可顯示文定王后所面對的宮廷鬥爭非常厲害。\n\n值得一提的，為了在劇中推廣朝鮮宮廷御膳文化，歷代朝鮮宮廷尚膳也經劇組改編後，亦巧妙地一同出現在劇中；如蕩平菜、神仙爐、炆軟春雞、駝酪粥等。",
-   "ranks": {
-    "asia_total": {
-     "rank": 13,
-     "trend": 0,
-     "score": 11.9
-    },
-    "tw": {
-     "rank": 12,
-     "trend": 0,
-     "score": 5.5
-    },
-    "jp_kr": {
-     "rank": 10,
-     "trend": 0,
-     "score": 4.5
-    },
-    "sea": {
-     "rank": 13,
-     "trend": 0,
-     "score": 3.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/333"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-200709",
-   "tmdb_id": 200709,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "弱美男英雄",
-   "title_orig": "약한영웅",
-   "year": 2022,
-   "genres": [
-    "动作冒险",
-    "剧情"
-   ],
-   "tmdb_rating": 8.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/32dTE2SafoCMgd7HaiOBRVxgi5G.jpg",
-   "summary": "一名內向資優生獲得一群意想不到的朋友相助，挺身對抗霸凌和暴力仇家，渾然不知他的世界會變得多危險。",
-   "ranks": {
-    "asia_total": {
-     "rank": 14,
-     "trend": 0,
-     "score": 11.6
-    },
-    "tw": {
-     "rank": 13,
-     "trend": 0,
-     "score": 5.3
-    },
-    "jp_kr": {
      "rank": 11,
      "trend": 0,
-     "score": 4.4
+     "score": 4.5
     },
     "sea": {
      "rank": 14,
      "trend": 0,
-     "score": 2.9
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-127529",
-   "tmdb_id": 127529,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "獵犬",
-   "title_orig": "사냥개들",
-   "year": 2023,
-   "genres": [
-    "剧情",
-    "动作冒险",
-    "犯罪"
-   ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/gomn7f0cazTQx1lTZ8OAq011Jd.jpg",
-   "summary": "兩個年輕拳擊手和一位仁慈的放債人合作，共同對付把經濟弱勢者當成目標的惡毒高利貸。",
-   "ranks": {
-    "asia_total": {
-     "rank": 15,
-     "trend": 0,
-     "score": 11.6
-    },
-    "tw": {
-     "rank": 14,
-     "trend": 0,
-     "score": 5.3
-    },
-    "jp_kr": {
-     "rank": 12,
-     "trend": 0,
-     "score": 4.4
-    },
-    "sea": {
-     "rank": 15,
-     "trend": 0,
-     "score": 2.9
+     "score": 3.0
     }
    },
    "platforms": [
@@ -4999,14 +4841,104 @@
    "summary": "五個從醫學院時代就是好友的醫生在同一家醫院聚首，成為 VIP 病房的同事。",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 13,
      "trend": 0,
-     "score": 11.6
+     "score": 11.9
+    },
+    "tw": {
+     "rank": 14,
+     "trend": 0,
+     "score": 5.5
+    },
+    "jp_kr": {
+     "rank": 12,
+     "trend": 0,
+     "score": 4.5
+    },
+    "sea": {
+     "rank": 15,
+     "trend": 0,
+     "score": 3.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-229891",
+   "tmdb_id": 229891,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "愛情怎麼翻譯？",
+   "title_orig": "이 사랑 통역 되나요?",
+   "year": 2026,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "tmdb_rating": 8.4,
+   "poster_url": "https://image.tmdb.org/t/p/w500/bZs0ZU3vTm9A6jcVJV9ce2VqQDc.jpg",
+   "summary": "一個明星與她的口譯員為了拍攝節目而周遊多國，當兩人的情感迷失在翻譯之中，愛情是否能找到屬於自己的語言？",
+   "ranks": {
+    "asia_total": {
+     "rank": 14,
+     "trend": 0,
+     "score": 11.9
+    },
+    "tw": {
+     "rank": 22,
+     "trend": 0,
+     "score": 5.2
+    },
+    "jp_kr": {
+     "rank": 20,
+     "trend": 0,
+     "score": 4.3
+    },
+    "sea": {
+     "rank": 8,
+     "trend": 0,
+     "score": 3.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-96648",
+   "tmdb_id": 96648,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "Sweet Home",
+   "title_orig": "스위트홈",
+   "year": 2020,
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "动作冒险"
+   ],
+   "tmdb_rating": 8.2,
+   "poster_url": "https://image.tmdb.org/t/p/w500/ovLdkMclsr9NjkfRPgMaGDTHyGk.jpg",
+   "summary": "人類變為兇殘怪物，世界頓時充滿驚駭恐懼。一位內心深受折磨的青少年與公寓鄰居起而對抗。這不但是一場生存之戰，也是保衛人性之戰。",
+   "ranks": {
+    "asia_total": {
+     "rank": 15,
+     "trend": 0,
+     "score": 11.8
     },
     "tw": {
      "rank": 15,
      "trend": 0,
-     "score": 5.3
+     "score": 5.4
     },
     "jp_kr": {
      "rank": 13,
@@ -5015,6 +4947,51 @@
     },
     "sea": {
      "rank": 16,
+     "trend": 0,
+     "score": 3.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-200709",
+   "tmdb_id": 200709,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "弱美男英雄",
+   "title_orig": "약한영웅",
+   "year": 2022,
+   "genres": [
+    "动作冒险",
+    "剧情"
+   ],
+   "tmdb_rating": 8.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/32dTE2SafoCMgd7HaiOBRVxgi5G.jpg",
+   "summary": "一名內向資優生獲得一群意想不到的朋友相助，挺身對抗霸凌和暴力仇家，渾然不知他的世界會變得多危險。",
+   "ranks": {
+    "asia_total": {
+     "rank": 16,
+     "trend": 0,
+     "score": 11.7
+    },
+    "tw": {
+     "rank": 16,
+     "trend": 0,
+     "score": 5.4
+    },
+    "jp_kr": {
+     "rank": 14,
+     "trend": 0,
+     "score": 4.4
+    },
+    "sea": {
+     "rank": 17,
      "trend": 0,
      "score": 2.9
     }
@@ -5048,20 +5025,20 @@
     "asia_total": {
      "rank": 17,
      "trend": 0,
-     "score": 11.5
+     "score": 11.7
     },
     "tw": {
-     "rank": 16,
+     "rank": 17,
      "trend": 0,
-     "score": 5.3
+     "score": 5.4
     },
     "jp_kr": {
-     "rank": 14,
+     "rank": 15,
      "trend": 0,
-     "score": 4.3
+     "score": 4.4
     },
     "sea": {
-     "rank": 17,
+     "rank": 18,
      "trend": 0,
      "score": 2.9
     }
@@ -5075,38 +5052,130 @@
    ]
   },
   {
-   "id": "tmdb-tv-96648",
-   "tmdb_id": 96648,
+   "id": "tmdb-tv-293607",
+   "tmdb_id": 293607,
    "type": "tv",
    "origin": "kr",
-   "title_zh": "Sweet Home",
-   "title_orig": "스위트홈",
-   "year": 2020,
+   "title_zh": "百日謊言",
+   "title_orig": "100일의 거짓말",
+   "year": 2026,
    "genres": [
-    "Sci-Fi & Fantasy",
-    "动作冒险"
+    "动作冒险",
+    "剧情"
    ],
-   "tmdb_rating": 8.2,
-   "poster_url": "https://image.tmdb.org/t/p/w500/ovLdkMclsr9NjkfRPgMaGDTHyGk.jpg",
-   "summary": "人類變為兇殘怪物，世界頓時充滿驚駭恐懼。一位內心深受折磨的青少年與公寓鄰居起而對抗。這不但是一場生存之戰，也是保衛人性之戰。",
+   "tmdb_rating": 8.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/rJvlEtFLeQbjr56fPXh0zzNdrgr.jpg",
+   "summary": "京城的頂尖扒手為了獲得自由，潛入日治總督府竊取機密，任務對象之子卻奪走她的芳心。",
    "ranks": {
     "asia_total": {
      "rank": 18,
      "trend": 0,
-     "score": 11.5
+     "score": 11.6
     },
     "tw": {
-     "rank": 17,
+     "rank": 28,
+     "trend": 0,
+     "score": 5.0
+    },
+    "jp_kr": {
+     "rank": 37,
+     "trend": 0,
+     "score": 3.0
+    },
+    "sea": {
+     "rank": 5,
+     "trend": 0,
+     "score": 4.9
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": 6,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-113268",
+   "tmdb_id": 113268,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "驅魔麵館",
+   "title_orig": "경이로운 소문",
+   "year": 2020,
+   "genres": [
+    "剧情",
+    "悬疑",
+    "动作冒险"
+   ],
+   "tmdb_rating": 8.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/lRBhCCTyXjyFAoRgqZWK9vme6eQ.jpg",
+   "summary": "這群名為「Counters」的驅魔人白天是麵館員工，夜裡則是惡魔獵人，他們使用特殊能力來追捕害人的邪靈。",
+   "ranks": {
+    "asia_total": {
+     "rank": 19,
+     "trend": 0,
+     "score": 11.6
+    },
+    "tw": {
+     "rank": 18,
      "trend": 0,
      "score": 5.3
     },
     "jp_kr": {
-     "rank": 15,
+     "rank": 16,
+     "trend": 0,
+     "score": 4.4
+    },
+    "sea": {
+     "rank": 19,
+     "trend": 0,
+     "score": 2.9
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-127529",
+   "tmdb_id": 127529,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "獵犬",
+   "title_orig": "사냥개들",
+   "year": 2023,
+   "genres": [
+    "剧情",
+    "动作冒险",
+    "犯罪"
+   ],
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/gomn7f0cazTQx1lTZ8OAq011Jd.jpg",
+   "summary": "兩個年輕拳擊手和一位仁慈的放債人合作，共同對付把經濟弱勢者當成目標的惡毒高利貸。",
+   "ranks": {
+    "asia_total": {
+     "rank": 20,
+     "trend": 0,
+     "score": 11.5
+    },
+    "tw": {
+     "rank": 19,
+     "trend": 0,
+     "score": 5.3
+    },
+    "jp_kr": {
+     "rank": 17,
      "trend": 0,
      "score": 4.3
     },
     "sea": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 2.9
     }
@@ -5137,22 +5206,22 @@
    "summary": "泰剛集團的接班人尹伊俊常務被列為震驚韓國的\"置物櫃命案\"頭號嫌犯。為了查明案件真相，刑警姜在熙執行了一個大膽的計劃。她隱瞞女性刑警的身分，偽裝成男性隨行祕書潛入泰剛集團，以便貼身監視伊俊！在這段驚險萬分的同行旅程中，案情迎來新的局面，殘酷的真相也開始逐漸浮出水面。隨著逐步逼近案件真相，伊俊與在熙的心也開始越靠越近。不斷飆升的心跳無從掩藏，那份心意總是忍不住想脫口而出。在案件與個人情感之間，伊俊與在熙持續走在危險的鋼索上！隱瞞真實身分的在熙與隱藏祕密的伊俊，兩人究竟能否觸及彼此的真心呢？",
    "ranks": {
     "asia_total": {
-     "rank": 19,
+     "rank": 21,
      "trend": 0,
      "score": 11.4
     },
     "tw": {
-     "rank": 18,
+     "rank": 20,
      "trend": 0,
      "score": 5.2
     },
     "jp_kr": {
-     "rank": 16,
+     "rank": 18,
      "trend": 0,
      "score": 4.3
     },
     "sea": {
-     "rank": 19,
+     "rank": 21,
      "trend": 0,
      "score": 2.9
     }
@@ -5166,39 +5235,41 @@
    ]
   },
   {
-   "id": "tmdb-tv-219246",
-   "tmdb_id": 219246,
+   "id": "tmdb-tv-99966",
+   "tmdb_id": 99966,
    "type": "tv",
    "origin": "kr",
-   "title_zh": "苦盡柑來遇見你",
-   "title_orig": "폭싹 속았수다",
-   "year": 2025,
+   "title_zh": "殭屍校園",
+   "title_orig": "지금 우리 학교는",
+   "year": 2022,
    "genres": [
-    "剧情"
+    "动作冒险",
+    "剧情",
+    "Sci-Fi & Fantasy"
    ],
-   "tmdb_rating": 8.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/bHn7n6APkKqa7mh8Ua36jhkL6Hd.jpg",
-   "summary": "率直的女孩和勤奮努力的男孩在濟州島上認真生活，譜出延續一生的故事，其中有挫敗也有成功，更證明了愛能超越時代更迭的考驗。",
+   "tmdb_rating": 8.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/kT1c6QGG6bUHDqb4W4Rrw0Rm1v9.jpg",
+   "summary": "殭屍病毒從一所高中開始爆發，受困的學生們必須奮力逃出生天，否則就會成為狂暴的感染者。",
    "ranks": {
     "asia_total": {
-     "rank": 20,
+     "rank": 22,
      "trend": 0,
-     "score": 11.4
+     "score": 11.3
     },
     "tw": {
-     "rank": 19,
+     "rank": 21,
      "trend": 0,
      "score": 5.2
     },
     "jp_kr": {
-     "rank": 17,
+     "rank": 19,
      "trend": 0,
      "score": 4.3
     },
     "sea": {
-     "rank": 20,
+     "rank": 22,
      "trend": 0,
-     "score": 2.9
+     "score": 2.8
     }
    },
    "platforms": [
@@ -5226,22 +5297,22 @@
    "summary": "深受愛戴的東大帝國皇后娜菲爾，與索本修皇帝一同治理著帝國。當索本修愛上了一名逃亡奴隸，並要求與娜菲爾離婚時，娜菲爾答應了，但提出了一個條件，她必須獲得再婚的許可，嫁給西王國的王子海因里。",
    "ranks": {
     "asia_total": {
-     "rank": 21,
+     "rank": 23,
      "trend": 0,
-     "score": 11.3
+     "score": 11.2
     },
     "tw": {
-     "rank": 20,
+     "rank": 23,
      "trend": 0,
      "score": 5.2
     },
     "jp_kr": {
-     "rank": 18,
+     "rank": 21,
      "trend": 0,
-     "score": 4.3
+     "score": 4.2
     },
     "sea": {
-     "rank": 21,
+     "rank": 23,
      "trend": 0,
      "score": 2.8
     }
@@ -5251,189 +5322,6 @@
      "name": "Disney+",
      "rank_tw": null,
      "url": "https://www.disneyplus.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-99489",
-   "tmdb_id": 99489,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "Penthouse 上流戰爭",
-   "title_orig": "펜트하우스",
-   "year": 2020,
-   "genres": [
-    "剧情",
-    "悬疑"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/9ppKa0bXfdCLfpMh22nJbOVcxq5.jpg",
-   "summary": "100層 Penthouse 中 VS 擁有吞噬一切慾望的「Prima Donna 首席女高音 」VS 朝著擠進上流社會而奔跑的「女人」。永無止盡的扭曲慾望之下，在房價首選、教育首選之地鋪展開的房地產與教育戰爭！",
-   "ranks": {
-    "asia_total": {
-     "rank": 22,
-     "trend": 0,
-     "score": 11.3
-    },
-    "tw": {
-     "rank": 21,
-     "trend": 0,
-     "score": 5.2
-    },
-    "jp_kr": {
-     "rank": 19,
-     "trend": 0,
-     "score": 4.3
-    },
-    "sea": {
-     "rank": 22,
-     "trend": 0,
-     "score": 2.8
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-113268",
-   "tmdb_id": 113268,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "驅魔麵館",
-   "title_orig": "경이로운 소문",
-   "year": 2020,
-   "genres": [
-    "剧情",
-    "悬疑",
-    "动作冒险"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/lRBhCCTyXjyFAoRgqZWK9vme6eQ.jpg",
-   "summary": "這群名為「Counters」的驅魔人白天是麵館員工，夜裡則是惡魔獵人，他們使用特殊能力來追捕害人的邪靈。",
-   "ranks": {
-    "asia_total": {
-     "rank": 23,
-     "trend": 0,
-     "score": 11.3
-    },
-    "tw": {
-     "rank": 22,
-     "trend": 0,
-     "score": 5.2
-    },
-    "jp_kr": {
-     "rank": 20,
-     "trend": 0,
-     "score": 4.3
-    },
-    "sea": {
-     "rank": 23,
-     "trend": 0,
-     "score": 2.8
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-99966",
-   "tmdb_id": 99966,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "殭屍校園",
-   "title_orig": "지금 우리 학교는",
-   "year": 2022,
-   "genres": [
-    "动作冒险",
-    "剧情",
-    "Sci-Fi & Fantasy"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/kT1c6QGG6bUHDqb4W4Rrw0Rm1v9.jpg",
-   "summary": "殭屍病毒從一所高中開始爆發，受困的學生們必須奮力逃出生天，否則就會成為狂暴的感染者。",
-   "ranks": {
-    "asia_total": {
-     "rank": 24,
-     "trend": 0,
-     "score": 11.2
-    },
-    "tw": {
-     "rank": 24,
-     "trend": 0,
-     "score": 5.2
-    },
-    "jp_kr": {
-     "rank": 22,
-     "trend": 0,
-     "score": 4.2
-    },
-    "sea": {
-     "rank": 24,
-     "trend": 0,
-     "score": 2.8
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-296206",
-   "tmdb_id": 296206,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "金特務：本色回歸",
-   "title_orig": "김부장",
-   "year": 2026,
-   "genres": [
-    "动作冒险",
-    "犯罪",
-    "剧情"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/ifDSRpCPDmvtrjG04dHFxw2ZNBv.jpg",
-   "summary": "不起眼老爸的女兒失蹤，他拿出塵封的特務技能追查女兒下落，卻引來危險的關注。",
-   "ranks": {
-    "asia_total": {
-     "rank": 25,
-     "trend": 0,
-     "score": 11.1
-    },
-    "tw": {
-     "rank": 25,
-     "trend": 0,
-     "score": 5.1
-    },
-    "jp_kr": {
-     "rank": 24,
-     "trend": 0,
-     "score": 4.2
-    },
-    "sea": {
-     "rank": 25,
-     "trend": 0,
-     "score": 2.8
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -5455,22 +5343,22 @@
    "summary": "活了九百多年的鬼怪──金信，他的心上被插了一把劍，是神狠毒又浪漫的詛咒：「只有遇到鬼怪的新娘才能將這把劍拔出」。在他繼續著不滅生命的某一天，遇見了自稱鬼怪新娘的19歲少女池恩卓。在兩人相遇的那一刻，他知道自己愛上她了，命運之輪開始轉動了…",
    "ranks": {
     "asia_total": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
-     "score": 11.1
+     "score": 11.2
     },
     "tw": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
-     "score": 5.1
+     "score": 5.2
     },
     "jp_kr": {
-     "rank": 25,
+     "rank": 22,
      "trend": 0,
      "score": 4.2
     },
     "sea": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 2.8
     }
@@ -5499,40 +5387,129 @@
    ]
   },
   {
-   "id": "tmdb-tv-90955",
-   "tmdb_id": 90955,
+   "id": "tmdb-tv-219246",
+   "tmdb_id": 219246,
    "type": "tv",
-   "origin": "jp",
-   "title_zh": "AV 帝王",
-   "title_orig": "全裸監督",
-   "year": 2019,
+   "origin": "kr",
+   "title_zh": "苦盡柑來遇見你",
+   "title_orig": "폭싹 속았수다",
+   "year": 2025,
    "genres": [
-    "喜剧",
     "剧情"
    ],
-   "tmdb_rating": 7.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/sn6RXGIdXXeyj6HMDsQZSz6qIPP.jpg",
-   "summary": "1980 年代的日本有個意志堅定的男人，他將每次重挫都化為轉機，並徹底顛覆了他的產業。他的名字叫村西透。",
+   "tmdb_rating": 8.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/bHn7n6APkKqa7mh8Ua36jhkL6Hd.jpg",
+   "summary": "率直的女孩和勤奮努力的男孩在濟州島上認真生活，譜出延續一生的故事，其中有挫敗也有成功，更證明了愛能超越時代更迭的考驗。",
+   "ranks": {
+    "asia_total": {
+     "rank": 25,
+     "trend": 0,
+     "score": 11.2
+    },
+    "tw": {
+     "rank": 25,
+     "trend": 0,
+     "score": 5.1
+    },
+    "jp_kr": {
+     "rank": 23,
+     "trend": 0,
+     "score": 4.2
+    },
+    "sea": {
+     "rank": 25,
+     "trend": 0,
+     "score": 2.8
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-333",
+   "tmdb_id": 333,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "大長今",
+   "title_orig": "대장금",
+   "year": 2003,
+   "genres": [
+    "剧情"
+   ],
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/nKRVUCESxwePimt6UxzAmIREREL.jpg",
+   "summary": "本劇改編自同名小說，以朝鮮王朝第11代國王中宗時期的一位名叫長今的醫女為主線，鋪陳展開劇情。\n\n徐長今（以下簡稱長今）是原宮廷內御膳廚房（水剌間）的內人朴明伊和原宮廷軍官徐天壽之女，童年因種種複雜過往接連失去雙親，被待令熟手姜德久夫婦收養，並藉由給後來成為君主的中宗送酒而進入宮廷，成為御膳房的小宮女。早期訓練結束後，長今被安排給尚宮韓愛鍾進行教育和培養，因為吃苦耐勞、聰穎好學及韓尚宮的悉心教導，長今在御膳房練就出不凡的烹飪技能。但天有不測風雲，因競爭御膳房的領導權等種種原因，長今師徒與尚宮崔成琴及其家族一直齟齬不斷，並被其藉機羅織罪名流放他鄉，韓尚宮亦因此喪命。在流放地，長今遇到了醫女張德等人，逐漸開始研修醫學，並在接受培訓後回到宮廷，成為內醫院的醫女。在宮中行醫的同時，長今也與勢力巨大的崔氏集團展開了激烈鬥爭，最終將其擊垮，並得以將母親和韓尚宮蒙冤而死之事大白於天下。此外因醫術精湛，徐長今也受到中宗和王后的賞識，以女性之身被任命為皇帝的主治醫官，賜名「大長今」，也和文武雙全的朝廷官員閔政浩組成了幸福的家庭。\n\n全劇橫跨朝鮮第9代國王成宗至13代國王明宗時代，以長今的故事為主軸，結合了當時所發生的歷史事件，但政治方面著墨不多以賜死廢妃尹氏及燕山君發起甲子士禍作為故事開端，童年長今在不知情的情況下參與中宗反正的聯絡工作。後期不難看出儒臣們勢力大到能使國王屈服，亦能興起黨爭。中宗的文定王后非常著急其子（即明宗）的病情，可顯示文定王后所面對的宮廷鬥爭非常厲害。\n\n值得一提的，為了在劇中推廣朝鮮宮廷御膳文化，歷代朝鮮宮廷尚膳也經劇組改編後，亦巧妙地一同出現在劇中；如蕩平菜、神仙爐、炆軟春雞、駝酪粥等。",
+   "ranks": {
+    "asia_total": {
+     "rank": 26,
+     "trend": 0,
+     "score": 11.2
+    },
+    "tw": {
+     "rank": 26,
+     "trend": 0,
+     "score": 5.1
+    },
+    "jp_kr": {
+     "rank": 24,
+     "trend": 0,
+     "score": 4.2
+    },
+    "sea": {
+     "rank": 26,
+     "trend": 0,
+     "score": 2.8
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/333"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-296206",
+   "tmdb_id": 296206,
+   "type": "tv",
+   "origin": "kr",
+   "title_zh": "金特務：本色回歸",
+   "title_orig": "김부장",
+   "year": 2026,
+   "genres": [
+    "动作冒险",
+    "犯罪",
+    "剧情"
+   ],
+   "tmdb_rating": 8.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/ifDSRpCPDmvtrjG04dHFxw2ZNBv.jpg",
+   "summary": "不起眼老爸的女兒失蹤，他拿出塵封的特務技能追查女兒下落，卻引來危險的關注。",
    "ranks": {
     "asia_total": {
      "rank": 27,
      "trend": 0,
-     "score": 10.5
+     "score": 11.1
     },
     "tw": {
      "rank": 27,
      "trend": 0,
-     "score": 4.8
+     "score": 5.1
     },
     "jp_kr": {
-     "rank": 26,
+     "rank": 25,
      "trend": 0,
-     "score": 4.0
+     "score": 4.2
     },
     "sea": {
      "rank": 27,
      "trend": 0,
-     "score": 2.6
+     "score": 2.8
     }
    },
    "platforms": [
@@ -5562,22 +5539,22 @@
     "asia_total": {
      "rank": 28,
      "trend": 0,
-     "score": 10.4
+     "score": 10.8
     },
     "tw": {
-     "rank": 28,
+     "rank": 29,
      "trend": 0,
-     "score": 4.8
+     "score": 5.0
     },
     "jp_kr": {
-     "rank": 27,
+     "rank": 26,
      "trend": 0,
-     "score": 3.9
+     "score": 4.1
     },
     "sea": {
      "rank": 28,
      "trend": 0,
-     "score": 2.6
+     "score": 2.7
     }
    },
    "platforms": [
@@ -5589,47 +5566,47 @@
    ]
   },
   {
-   "id": "tmdb-tv-530",
-   "tmdb_id": 530,
+   "id": "tmdb-tv-90955",
+   "tmdb_id": 90955,
    "type": "tv",
    "origin": "jp",
-   "title_zh": "機動刑事ジバン",
-   "title_orig": "機動刑事ジバン",
-   "year": 1989,
+   "title_zh": "AV 帝王",
+   "title_orig": "全裸監督",
+   "year": 2019,
    "genres": [
-    "动作冒险",
-    "Sci-Fi & Fantasy"
+    "喜剧",
+    "剧情"
    ],
-   "tmdb_rating": 8.0,
-   "poster_url": "https://image.tmdb.org/t/p/w500/lFSbnv0xXRE8l3bzBDrkW2yUUI6.jpg",
-   "summary": "",
+   "tmdb_rating": 7.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/sn6RXGIdXXeyj6HMDsQZSz6qIPP.jpg",
+   "summary": "1980 年代的日本有個意志堅定的男人，他將每次重挫都化為轉機，並徹底顛覆了他的產業。他的名字叫村西透。",
    "ranks": {
     "asia_total": {
      "rank": 29,
      "trend": 0,
-     "score": 10.2
+     "score": 10.7
     },
     "tw": {
-     "rank": 29,
+     "rank": 30,
      "trend": 0,
-     "score": 4.7
+     "score": 4.9
     },
     "jp_kr": {
-     "rank": 28,
+     "rank": 27,
      "trend": 0,
-     "score": 3.8
+     "score": 4.0
     },
     "sea": {
      "rank": 29,
      "trend": 0,
-     "score": 2.6
+     "score": 2.7
     }
    },
    "platforms": [
     {
-     "name": "TMDB",
+     "name": "Netflix",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/530"
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -5654,17 +5631,17 @@
     "asia_total": {
      "rank": 30,
      "trend": 0,
-     "score": 10.2
+     "score": 10.3
     },
     "tw": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
-     "score": 4.7
+     "score": 4.8
     },
     "jp_kr": {
-     "rank": 29,
+     "rank": 28,
      "trend": 0,
-     "score": 3.8
+     "score": 3.9
     },
     "sea": {
      "rank": 30,
@@ -5677,96 +5654,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/5665"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-135840",
-   "tmdb_id": 135840,
-   "type": "tv",
-   "origin": "kr",
-   "title_zh": "我們的藍調時光",
-   "title_orig": "우리들의 블루스",
-   "year": 2022,
-   "genres": [
-    "剧情"
-   ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/chUSQhXWcc5BOjagTL60R6e8opp.jpg",
-   "summary": "愛情有苦有甘，人生時起時落。形形色色的人在繁榮的濟州島上工作、生活，構成了這一系列故事。",
-   "ranks": {
-    "asia_total": {
-     "rank": 31,
-     "trend": 0,
-     "score": 10.0
-    },
-    "tw": {
-     "rank": 2,
-     "trend": 0,
-     "score": 10.0
-    },
-    "jp_kr": {
-     "rank": 40,
-     "trend": 0,
-     "score": 0
-    },
-    "sea": {
-     "rank": 40,
-     "trend": 0,
-     "score": 0
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": 1,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-2253",
-   "tmdb_id": 2253,
-   "type": "tv",
-   "origin": "jp",
-   "title_zh": "超人迪加",
-   "title_orig": "ウルトラマンティガ",
-   "year": 1996,
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "动作冒险",
-    "剧情"
-   ],
-   "tmdb_rating": 8.2,
-   "poster_url": "https://image.tmdb.org/t/p/w500/nQd4dTq1otOhQSEoziKqo26gO5t.jpg",
-   "summary": "",
-   "ranks": {
-    "asia_total": {
-     "rank": 32,
-     "trend": 0,
-     "score": 9.8
-    },
-    "tw": {
-     "rank": 31,
-     "trend": 0,
-     "score": 4.5
-    },
-    "jp_kr": {
-     "rank": 30,
-     "trend": 0,
-     "score": 3.7
-    },
-    "sea": {
-     "rank": 31,
-     "trend": 0,
-     "score": 2.5
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/2253"
     }
    ]
   },
@@ -5788,24 +5675,24 @@
    "summary": "本劇內容為描寫自宇宙侵略者手中守護地球的「超級警備隊」（ウルトラ警備隊），以及協助地球人的英雄「超人七號」的活躍故事。 本片是空想特攝系列的第四部作品、圓谷超人力霸王系列第三部名義企劃的作品。雖與《超人力霸王》一樣採用了「為人類和平而戰的特殊團隊，與協助他們的巨大超人英雄」的模式，然而世界觀與《超異象之謎》、《超人力霸王》兩作相比卻是完全不同。根據為全劇催生的主要導演滿田穧表示：「包括強烈的SF色彩與提高觀眾年齡層，在各方面都刻意突顯與《超人力霸王》之間的差異」",
    "ranks": {
     "asia_total": {
-     "rank": 33,
+     "rank": 31,
      "trend": 0,
-     "score": 9.7
+     "score": 10.2
     },
     "tw": {
      "rank": 32,
      "trend": 0,
-     "score": 4.5
+     "score": 4.7
     },
     "jp_kr": {
-     "rank": 31,
+     "rank": 29,
      "trend": 0,
-     "score": 3.7
+     "score": 3.8
     },
     "sea": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
-     "score": 2.4
+     "score": 2.6
     }
    },
    "platforms": [
@@ -5835,24 +5722,24 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 34,
+     "rank": 32,
      "trend": 0,
-     "score": 9.7
+     "score": 10.1
     },
     "tw": {
      "rank": 33,
      "trend": 0,
-     "score": 4.5
+     "score": 4.7
     },
     "jp_kr": {
-     "rank": 32,
+     "rank": 30,
      "trend": 0,
-     "score": 3.7
+     "score": 3.8
     },
     "sea": {
-     "rank": 33,
+     "rank": 32,
      "trend": 0,
-     "score": 2.4
+     "score": 2.5
     }
    },
    "platforms": [
@@ -5864,47 +5751,91 @@
    ]
   },
   {
-   "id": "tmdb-tv-83639",
-   "tmdb_id": 83639,
+   "id": "tmdb-tv-2253",
+   "tmdb_id": 2253,
    "type": "tv",
-   "origin": "th",
-   "title_zh": "轉學來的女生",
-   "title_orig": "เด็กใหม่",
-   "year": 2018,
+   "origin": "jp",
+   "title_zh": "超人迪加",
+   "title_orig": "ウルトラマンティガ",
+   "year": 1996,
    "genres": [
-    "剧情",
-    "悬疑",
-    "犯罪"
+    "Sci-Fi & Fantasy",
+    "动作冒险",
+    "剧情"
    ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/kj1zHaX12OKywj62CeTKybulJ3H.jpg",
-   "summary": "來自未名地方的新生Nanno 如伊甸園的毒蛇，放大人們的慾望，揭露心靈深處的黑暗。他是令人尊敬的老師，一場視頻風波揭露了老師背後的骯髒行為，性侵、威脅，道貌岸然的樣子由Nanno 來放大！",
+   "tmdb_rating": 8.2,
+   "poster_url": "https://image.tmdb.org/t/p/w500/nQd4dTq1otOhQSEoziKqo26gO5t.jpg",
+   "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 35,
+     "rank": 33,
      "trend": 0,
-     "score": 9.3
+     "score": 9.8
     },
     "tw": {
      "rank": 34,
      "trend": 0,
-     "score": 4.3
+     "score": 4.5
     },
     "jp_kr": {
-     "rank": 33,
+     "rank": 31,
      "trend": 0,
-     "score": 3.5
+     "score": 3.7
     },
     "sea": {
+     "rank": 33,
+     "trend": 0,
+     "score": 2.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/2253"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-283220",
+   "tmdb_id": 283220,
+   "type": "tv",
+   "origin": "jp",
+   "title_zh": "國民Quiz",
+   "title_orig": "国民クイズ",
+   "year": 2026,
+   "genres": [
+    "剧情"
+   ],
+   "tmdb_rating": 5.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/mThG1g4sGys1Os3kciE6VDwiErq.jpg",
+   "summary": "在平行世界的日本，政府特許的問答節目《國民Quiz》已成為至高無上的權威。凡是在節目中獲勝的參賽者，政府都必須實現他們的任何願望，不論要求多麼荒誕。落敗者則面臨罰款、強制勞動或徵兵等嚴厲後果。",
+   "ranks": {
+    "asia_total": {
      "rank": 34,
      "trend": 0,
-     "score": 2.3
+     "score": 9.5
+    },
+    "tw": {
+     "rank": 40,
+     "trend": "new",
+     "score": 3.0
+    },
+    "jp_kr": {
+     "rank": 2,
+     "trend": 0,
+     "score": 6.0
+    },
+    "sea": {
+     "rank": 39,
+     "trend": 0,
+     "score": 1.4
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": null,
+     "rank_tw": 8,
      "url": "https://www.netflix.com"
     }
    ]
@@ -5927,24 +5858,24 @@
    "summary": "三澄美琴身為專門查明死因的法醫解剖醫，無法容許「不自然死亡」的個案，認為在這背後一定有需要查明的真相，如偽裝殺人、醫療疏失、未知疾病...。她在「不自然死因追查研究所」(UDI 研究所)與個性十足的專業解剖師們一起面對每個運送到研究室的遺體，希望藉此能拯救更多的人！",
    "ranks": {
     "asia_total": {
-     "rank": 36,
+     "rank": 35,
      "trend": 0,
-     "score": 9.3
+     "score": 9.5
     },
     "tw": {
      "rank": 35,
      "trend": 0,
-     "score": 4.3
+     "score": 4.4
     },
     "jp_kr": {
-     "rank": 34,
+     "rank": 32,
      "trend": 0,
-     "score": 3.5
+     "score": 3.6
     },
     "sea": {
-     "rank": 35,
+     "rank": 34,
      "trend": 0,
-     "score": 2.3
+     "score": 2.4
     }
    },
    "platforms": [
@@ -5977,24 +5908,24 @@
    "summary": "身背父母的期望，貧窮女牧野杉菜（井上真央飾）轉入了超級貴族學校英德學院，學生們被奢侈品環繞，上下等級懸殊不說，更讓本來就和同學們格格不入的杉菜鬱悶的是，學院整個被F4四人組控制，道明寺司（松本潤飾）、花澤類（小栗旬飾）、西門総二郎（松田翔太飾）和美作明（阿部力飾），但凡惹到F4的人都難逃被死整的悲慘命運。某日，實在看不過去道明寺飛揚跋扈的模樣，杉菜當場與其起了衝突，翌日便遭到了“紅紙條”的報復，危急時刻，杉菜屢屢被花澤類救下，杉菜鼓起勇氣向道明寺發起宣戰，與崇拜的姐姐椿（松嶋菜々子飾）性情相似的杉菜的不屈不撓在道明寺的心中泛起了微瀾，他的心不知不覺被這個如雜草般頑強的女子佔據。對沖動魯莽的道明寺無感，杉菜早已傾心於類，而類真正喜歡的卻是藤堂靜（佐田真由美飾），剪不斷理還亂的愛恨糾葛就此展開。",
    "ranks": {
     "asia_total": {
-     "rank": 37,
+     "rank": 36,
      "trend": 0,
-     "score": 9.2
+     "score": 9.4
     },
     "tw": {
      "rank": 36,
      "trend": 0,
-     "score": 4.2
+     "score": 4.3
     },
     "jp_kr": {
-     "rank": 35,
+     "rank": 33,
      "trend": 0,
      "score": 3.5
     },
     "sea": {
-     "rank": 36,
+     "rank": 35,
      "trend": 0,
-     "score": 2.3
+     "score": 2.4
     }
    },
    "platforms": [
@@ -6006,36 +5937,81 @@
    ]
   },
   {
-   "id": "tmdb-tv-117067",
-   "tmdb_id": 117067,
+   "id": "tmdb-tv-83639",
+   "tmdb_id": 83639,
    "type": "tv",
    "origin": "th",
-   "title_zh": "黑幫少爺愛上我",
-   "title_orig": "รักโคตรร้าย สุดท้ายโคตรรัก",
-   "year": 2022,
+   "title_zh": "轉學來的女生",
+   "title_orig": "เด็กใหม่",
+   "year": 2018,
    "genres": [
-    "动作冒险",
-    "犯罪",
-    "剧情"
+    "剧情",
+    "悬疑",
+    "犯罪"
    ],
-   "tmdb_rating": 8.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/fT3zPHX0EQJSxTbSWXnvLvBjZ6l.jpg",
-   "summary": "黑道家族二少爺Kinn（帕克普泓·隆牧塞侗飾）被敵人暗算，在出逃期間與Porsche（納塔溫·崴唐緹派特飾）相遇，Porsche是一名大學生，在一個娛樂場所做兼職，剛好看到Kinn被人追殺，但並沒打算上前解救。 　　\n\n然而…Kinn和Porsche做了個交易，如果Porshe肯救他，他願意付錢作為回報。金錢的驅使讓曾經獲得過國家武術冠軍的Porshe加入混戰，他救出了Kinn並成功讓他躲過了敵人的追殺。Porshe的好身手也令Kinn想讓他當自己的貼身保鏢，掘地三尺也要找到自己想要的人… Porshe除了被Kinn窮追不捨，還被Kinn的敵人窮追不捨，走投無路的他不得不對命運妥協，最後成了Kinn的保鏢，但他的內心是不情願的，他不想被牽扯進這些瘋狂的事情當中，因為害怕自己相依為命的弟弟陷入險境。可是上天好像在捉弄他一樣，最後還是被迫答應了Kinn並進入他錯綜復雜的家族當中。 　　\n\n成為黑道家族的保鏢要的就是身手，期間Porsche也遇見了各種令他意想不到的事情，越是靠近Kinn，他的內心就越是彷徨，他開始心動，最後愛上了Kinn。但這條路並不好走，因為隨之而來的各種問題和障礙無不在考驗著他們之間的愛情，而Porsche不得不面對所有的困難，堅定對Kinn的感情…",
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/kj1zHaX12OKywj62CeTKybulJ3H.jpg",
+   "summary": "來自未名地方的新生Nanno 如伊甸園的毒蛇，放大人們的慾望，揭露心靈深處的黑暗。他是令人尊敬的老師，一場視頻風波揭露了老師背後的骯髒行為，性侵、威脅，道貌岸然的樣子由Nanno 來放大！",
    "ranks": {
     "asia_total": {
-     "rank": 38,
+     "rank": 37,
      "trend": 0,
-     "score": 9.0
+     "score": 9.3
     },
     "tw": {
      "rank": 37,
      "trend": 0,
-     "score": 4.2
+     "score": 4.3
     },
     "jp_kr": {
+     "rank": 34,
+     "trend": 0,
+     "score": 3.5
+    },
+    "sea": {
      "rank": 36,
      "trend": 0,
-     "score": 3.4
+     "score": 2.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-530",
+   "tmdb_id": 530,
+   "type": "tv",
+   "origin": "jp",
+   "title_zh": "機動刑事ジバン",
+   "title_orig": "機動刑事ジバン",
+   "year": 1989,
+   "genres": [
+    "动作冒险",
+    "Sci-Fi & Fantasy"
+   ],
+   "tmdb_rating": 8.0,
+   "poster_url": "https://image.tmdb.org/t/p/w500/lFSbnv0xXRE8l3bzBDrkW2yUUI6.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 38,
+     "trend": 0,
+     "score": 9.2
+    },
+    "tw": {
+     "rank": 38,
+     "trend": 0,
+     "score": 4.3
+    },
+    "jp_kr": {
+     "rank": 35,
+     "trend": 0,
+     "score": 3.5
     },
     "sea": {
      "rank": 37,
@@ -6047,57 +6023,51 @@
     {
      "name": "TMDB",
      "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/117067"
+     "url": "https://www.themoviedb.org/tv/530"
     }
    ]
   },
   {
-   "id": "tmdb-tv-6484",
-   "tmdb_id": 6484,
+   "id": "tmdb-tv-135840",
+   "tmdb_id": 135840,
    "type": "tv",
-   "origin": "jp",
-   "title_zh": "一公升的眼淚",
-   "title_orig": "1リットルの涙",
-   "year": 2005,
+   "origin": "kr",
+   "title_zh": "我們的藍調時光",
+   "title_orig": "우리들의 블루스",
+   "year": 2022,
    "genres": [
-    "剧情",
-    "家庭"
+    "剧情"
    ],
    "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/ciMC2SuiaedkJTPukuHRG9uHC2Q.jpg",
-   "summary": "真人真事改編而成，主角木藤亞也所寫下的日記作品，一九六二年生於日本愛知縣豐橋市，雙親生下了五個兒子，為家中的長女，共有兩個弟弟與兩個妹妹，戲劇則少了一名弟弟，並且爸爸是上班族並不是豆腐店的繼承人，在十五歲時參考高中入學考試時，被發現患有小腦萎縮症，後來進入養護學校。在生病的症狀越來越嚴重的同時，受到母親潮香的鼓勵，把自己對抗小腦萎縮症的過程寫成了日記，最後於一九八八年五月二十三日去世，得年二十五歲。",
+   "poster_url": "https://image.tmdb.org/t/p/w500/chUSQhXWcc5BOjagTL60R6e8opp.jpg",
+   "summary": "愛情有苦有甘，人生時起時落。形形色色的人在繁榮的濟州島上工作、生活，構成了這一系列故事。",
    "ranks": {
     "asia_total": {
      "rank": 39,
      "trend": 0,
-     "score": 8.8
+     "score": 9.0
     },
     "tw": {
-     "rank": 38,
+     "rank": 2,
      "trend": 0,
-     "score": 4.0
+     "score": 9.0
     },
     "jp_kr": {
-     "rank": 37,
+     "rank": 40,
      "trend": 0,
-     "score": 3.3
+     "score": 0
     },
     "sea": {
-     "rank": 38,
+     "rank": 40,
      "trend": 0,
-     "score": 2.2
+     "score": 0
     }
    },
    "platforms": [
     {
      "name": "Netflix",
-     "rank_tw": null,
+     "rank_tw": 2,
      "url": "https://www.netflix.com"
-    },
-    {
-     "name": "LINE TV",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/6484-1rittoruno-lei/watch?locale=TW"
     }
    ]
   },
@@ -6120,20 +6090,20 @@
     "asia_total": {
      "rank": 40,
      "trend": 0,
-     "score": 8.8
+     "score": 8.9
     },
     "tw": {
      "rank": 39,
      "trend": 0,
-     "score": 4.0
+     "score": 4.1
     },
     "jp_kr": {
-     "rank": 38,
+     "rank": 36,
      "trend": 0,
-     "score": 3.3
+     "score": 3.4
     },
     "sea": {
-     "rank": 39,
+     "rank": 38,
      "trend": 0,
      "score": 2.2
     }
@@ -6173,7 +6143,7 @@
      "score": 6.6
     },
     "jp_kr": {
-     "rank": 2,
+     "rank": 1,
      "trend": 0,
      "score": 5.4
     },
@@ -6218,7 +6188,7 @@
      "score": 6.6
     },
     "jp_kr": {
-     "rank": 3,
+     "rank": 2,
      "trend": 0,
      "score": 5.4
     },
@@ -6263,7 +6233,7 @@
      "score": 6.6
     },
     "jp_kr": {
-     "rank": 4,
+     "rank": 3,
      "trend": 0,
      "score": 5.4
     },
@@ -6308,7 +6278,7 @@
      "score": 6.6
     },
     "jp_kr": {
-     "rank": 5,
+     "rank": 4,
      "trend": 0,
      "score": 5.4
     },
@@ -6323,6 +6293,50 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/91121"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-77696",
+   "tmdb_id": 77696,
+   "type": "variety",
+   "origin": "kr",
+   "title_zh": "달려라 방탄!",
+   "title_orig": "달려라 방탄!",
+   "year": 2015,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 8.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/xxv8Ibs8Anni6qrWkAf60rDsPCu.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 5,
+     "trend": 0,
+     "score": 13.8
+    },
+    "tw": {
+     "rank": 5,
+     "trend": 0,
+     "score": 6.4
+    },
+    "jp_kr": {
+     "rank": 6,
+     "trend": 0,
+     "score": 5.2
+    },
+    "sea": {
+     "rank": 5,
+     "trend": 0,
+     "score": 3.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/77696"
     }
    ]
   },
@@ -6343,24 +6357,24 @@
    "summary": "是一檔旅遊探險綜藝節目，節目以「真實體驗野生，走遍韓國美麗的地方」為宗旨，成功躋身為韓國家喻戶曉的綜藝節目。\n\n兩天一夜製作目的是通過主持人之間的互動、遊戲，介紹韓國各地值得一遊的地方、美食等等，當中不少地方是正沒落、被忽略的，都會因為收視高的兩天一夜而被重新帶動當地的旅遊業。節目特色有選擇對決「福不福」及野外就寢等。",
    "ranks": {
     "asia_total": {
-     "rank": 5,
-     "trend": 0,
-     "score": 14.3
-    },
-    "tw": {
-     "rank": 5,
-     "trend": 0,
-     "score": 6.6
-    },
-    "jp_kr": {
      "rank": 6,
      "trend": 0,
-     "score": 5.4
+     "score": 13.8
+    },
+    "tw": {
+     "rank": 6,
+     "trend": 0,
+     "score": 6.4
+    },
+    "jp_kr": {
+     "rank": 7,
+     "trend": 0,
+     "score": 5.2
     },
     "sea": {
-     "rank": 5,
+     "rank": 6,
      "trend": 0,
-     "score": 3.6
+     "score": 3.5
     }
    },
    "platforms": [
@@ -6368,50 +6382,6 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/30801"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-77696",
-   "tmdb_id": 77696,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "달려라 방탄!",
-   "title_orig": "달려라 방탄!",
-   "year": 2015,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 8.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/xxv8Ibs8Anni6qrWkAf60rDsPCu.jpg",
-   "summary": "",
-   "ranks": {
-    "asia_total": {
-     "rank": 6,
-     "trend": 0,
-     "score": 12.9
-    },
-    "tw": {
-     "rank": 6,
-     "trend": 0,
-     "score": 5.9
-    },
-    "jp_kr": {
-     "rank": 7,
-     "trend": 0,
-     "score": 4.8
-    },
-    "sea": {
-     "rank": 6,
-     "trend": 0,
-     "score": 3.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/77696"
     }
    ]
   },
@@ -6479,17 +6449,17 @@
     "asia_total": {
      "rank": 8,
      "trend": 0,
-     "score": 10.7
+     "score": 10.8
     },
     "tw": {
      "rank": 8,
      "trend": 0,
-     "score": 4.9
+     "score": 5.0
     },
     "jp_kr": {
-     "rank": 9,
+     "rank": 10,
      "trend": 0,
-     "score": 4.0
+     "score": 4.1
     },
     "sea": {
      "rank": 8,
@@ -6523,22 +6493,66 @@
     "asia_total": {
      "rank": 9,
      "trend": 0,
-     "score": 9.7
+     "score": 9.6
     },
     "tw": {
      "rank": 9,
      "trend": 0,
-     "score": 4.5
+     "score": 4.4
     },
     "jp_kr": {
-     "rank": 10,
+     "rank": 11,
      "trend": 0,
-     "score": 3.7
+     "score": 3.6
     },
     "sea": {
-     "rank": 9,
+     "rank": 10,
      "trend": 0,
      "score": 2.4
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-75814",
+   "tmdb_id": 75814,
+   "type": "variety",
+   "origin": "jp",
+   "title_zh": "雙層公寓：敞開愛的大門",
+   "title_orig": "テラスハウス オープニング ニュー ドアーズ",
+   "year": 2017,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 7.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/edF5YskXqaziGy85KVv5L5iLEWd.jpg",
+   "summary": "一群包括主廚、滑雪板好手和冰上曲棍球員在內的年輕人齊聚輕井澤的森林，並追求自己的夢想。",
+   "ranks": {
+    "asia_total": {
+     "rank": 10,
+     "trend": 0,
+     "score": 8.7
+    },
+    "tw": {
+     "rank": 10,
+     "trend": 0,
+     "score": 4.0
+    },
+    "jp_kr": {
+     "rank": 12,
+     "trend": 0,
+     "score": 3.3
+    },
+    "sea": {
+     "rank": 11,
+     "trend": 0,
+     "score": 2.2
     }
    },
    "platforms": [
@@ -6565,22 +6579,22 @@
    "summary": "六位默契絕佳的「謎案偵探」必須靠著敏銳思考和團隊合作，在六小時內破解超乎尋常的謎案。",
    "ranks": {
     "asia_total": {
-     "rank": 10,
+     "rank": 11,
      "trend": 0,
      "score": 8.7
     },
     "tw": {
-     "rank": 10,
+     "rank": 11,
      "trend": 0,
      "score": 4.0
     },
     "jp_kr": {
-     "rank": 11,
+     "rank": 13,
      "trend": 0,
      "score": 3.3
     },
     "sea": {
-     "rank": 10,
+     "rank": 12,
      "trend": 0,
      "score": 2.2
     }
@@ -6594,83 +6608,39 @@
    ]
   },
   {
-   "id": "tmdb-tv-105301",
-   "tmdb_id": 105301,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "I 島",
-   "title_orig": "아이랜드",
-   "year": 2020,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 8.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/94Zk6YWvrZtRPhDsGRAFwlDDaBu.jpg",
-   "summary": "十個人在一座暗藏危險的島嶼上醒來，沒人能記起自己是誰，也不知道是如何來到這裡。他們隨即開始跋涉冒險，試圖找到回家的路，但沒過多久，他們便發現眼前的這個世界並沒有表面看來那麼簡單。面對 I 島上嚴峻的心理煎熬與生理挑戰，他們必須努力提升自我，不然就會因自己的缺失而死去。",
-   "ranks": {
-    "asia_total": {
-     "rank": 11,
-     "trend": 0,
-     "score": 8.7
-    },
-    "tw": {
-     "rank": 11,
-     "trend": 0,
-     "score": 4.0
-    },
-    "jp_kr": {
-     "rank": 12,
-     "trend": 0,
-     "score": 3.3
-    },
-    "sea": {
-     "rank": 11,
-     "trend": 0,
-     "score": 2.2
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/105301"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-75814",
-   "tmdb_id": 75814,
+   "id": "tmdb-tv-256220",
+   "tmdb_id": 256220,
    "type": "variety",
    "origin": "jp",
-   "title_zh": "雙層公寓：敞開愛的大門",
-   "title_orig": "テラスハウス オープニング ニュー ドアーズ",
-   "year": 2017,
+   "title_zh": "我的咖啡男友",
+   "title_orig": "ボーイフレンド",
+   "year": 2024,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 7.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/edF5YskXqaziGy85KVv5L5iLEWd.jpg",
-   "summary": "一群包括主廚、滑雪板好手和冰上曲棍球員在內的年輕人齊聚輕井澤的森林，並追求自己的夢想。",
+   "tmdb_rating": 8.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/bfb68j4Zlph6svDt525AA7GKaBB.jpg",
+   "summary": "一群男生同居一個月，共同經營行動咖啡車來培養感情，同時也希望能遇到真正適合自己的男友。",
    "ranks": {
     "asia_total": {
      "rank": 12,
      "trend": 0,
-     "score": 8.6
+     "score": 8.3
     },
     "tw": {
      "rank": 12,
      "trend": 0,
-     "score": 3.9
+     "score": 3.8
     },
     "jp_kr": {
-     "rank": 13,
+     "rank": 14,
      "trend": 0,
-     "score": 3.2
+     "score": 3.1
     },
     "sea": {
-     "rank": 12,
+     "rank": 13,
      "trend": 0,
-     "score": 2.2
+     "score": 2.1
     }
    },
    "platforms": [
@@ -6699,20 +6669,20 @@
     "asia_total": {
      "rank": 13,
      "trend": 0,
-     "score": 8.4
+     "score": 8.3
     },
     "tw": {
      "rank": 13,
      "trend": 0,
-     "score": 3.9
+     "score": 3.8
     },
     "jp_kr": {
-     "rank": 14,
+     "rank": 15,
      "trend": 0,
-     "score": 3.2
+     "score": 3.1
     },
     "sea": {
-     "rank": 13,
+     "rank": 14,
      "trend": 0,
      "score": 2.1
     }
@@ -6726,90 +6696,46 @@
    ]
   },
   {
-   "id": "tmdb-tv-256220",
-   "tmdb_id": 256220,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "我的咖啡男友",
-   "title_orig": "ボーイフレンド",
-   "year": 2024,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 8.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/bfb68j4Zlph6svDt525AA7GKaBB.jpg",
-   "summary": "一群男生同居一個月，共同經營行動咖啡車來培養感情，同時也希望能遇到真正適合自己的男友。",
-   "ranks": {
-    "asia_total": {
-     "rank": 14,
-     "trend": 0,
-     "score": 8.1
-    },
-    "tw": {
-     "rank": 14,
-     "trend": 0,
-     "score": 3.7
-    },
-    "jp_kr": {
-     "rank": 15,
-     "trend": 0,
-     "score": 3.0
-    },
-    "sea": {
-     "rank": 14,
-     "trend": 0,
-     "score": 2.0
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-217945",
-   "tmdb_id": 217945,
+   "id": "tmdb-tv-105301",
+   "tmdb_id": 105301,
    "type": "variety",
    "origin": "kr",
-   "title_zh": "喪屍宇宙",
-   "title_orig": "좀비버스",
-   "year": 2023,
+   "title_zh": "I 島",
+   "title_orig": "아이랜드",
+   "year": 2020,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 5.9,
-   "poster_url": "https://image.tmdb.org/t/p/w500/tdCu8ggq26CqxtMUJ2o8Z5Bcw0o.jpg",
-   "summary": "喪屍病毒在韓國徹底失控！重重艱難的考驗隨即迎面而來，有誰能夠智取喪屍，活著走出來？",
+   "tmdb_rating": 8.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/94Zk6YWvrZtRPhDsGRAFwlDDaBu.jpg",
+   "summary": "十個人在一座暗藏危險的島嶼上醒來，沒人能記起自己是誰，也不知道是如何來到這裡。他們隨即開始跋涉冒險，試圖找到回家的路，但沒過多久，他們便發現眼前的這個世界並沒有表面看來那麼簡單。面對 I 島上嚴峻的心理煎熬與生理挑戰，他們必須努力提升自我，不然就會因自己的缺失而死去。",
    "ranks": {
     "asia_total": {
-     "rank": 15,
+     "rank": 14,
      "trend": 0,
-     "score": 8.0
+     "score": 8.3
     },
     "tw": {
-     "rank": 15,
+     "rank": 14,
      "trend": 0,
-     "score": 3.7
+     "score": 3.8
     },
     "jp_kr": {
      "rank": 16,
      "trend": 0,
-     "score": 3.0
+     "score": 3.1
     },
     "sea": {
      "rank": 15,
      "trend": 0,
-     "score": 2.0
+     "score": 2.1
     }
    },
    "platforms": [
     {
-     "name": "Netflix",
+     "name": "TMDB",
      "rank_tw": null,
-     "url": "https://www.netflix.com"
+     "url": "https://www.themoviedb.org/tv/105301"
     }
    ]
   },
@@ -6829,24 +6755,24 @@
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
-     "score": 7.6
+     "score": 8.1
     },
     "tw": {
-     "rank": 16,
+     "rank": 15,
      "trend": 0,
-     "score": 3.5
+     "score": 3.7
     },
     "jp_kr": {
      "rank": 17,
      "trend": 0,
-     "score": 2.9
+     "score": 3.0
     },
     "sea": {
      "rank": 16,
      "trend": 0,
-     "score": 1.9
+     "score": 2.0
     }
    },
    "platforms": [
@@ -6858,24 +6784,68 @@
    ]
   },
   {
-   "id": "tmdb-tv-210905",
-   "tmdb_id": 210905,
+   "id": "tmdb-tv-217945",
+   "tmdb_id": 217945,
    "type": "variety",
    "origin": "kr",
-   "title_zh": "體能之巔：百人大挑戰",
-   "title_orig": "피지컬: 100",
+   "title_zh": "喪屍宇宙",
+   "title_orig": "좀비버스",
    "year": 2023,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 7.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/6DJC0vyK2OVO1tAluXiqFnwgicV.jpg",
-   "summary": "一百名體格頂尖的男女來參賽，在嚴苛的重重挑戰中爭個高下，只有最後屹立不倒的那個人，才能榮耀加身，抱回現金大獎。",
+   "tmdb_rating": 5.9,
+   "poster_url": "https://image.tmdb.org/t/p/w500/tdCu8ggq26CqxtMUJ2o8Z5Bcw0o.jpg",
+   "summary": "喪屍病毒在韓國徹底失控！重重艱難的考驗隨即迎面而來，有誰能夠智取喪屍，活著走出來？",
+   "ranks": {
+    "asia_total": {
+     "rank": 16,
+     "trend": 0,
+     "score": 7.9
+    },
+    "tw": {
+     "rank": 16,
+     "trend": 0,
+     "score": 3.6
+    },
+    "jp_kr": {
+     "rank": 18,
+     "trend": 0,
+     "score": 3.0
+    },
+    "sea": {
+     "rank": 17,
+     "trend": 0,
+     "score": 2.0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-293613",
+   "tmdb_id": 293613,
+   "type": "variety",
+   "origin": "kr",
+   "title_zh": "體能之巔：亞洲大挑戰",
+   "title_orig": "피지컬: 아시아",
+   "year": 2025,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 7.7,
+   "poster_url": "https://image.tmdb.org/t/p/w500/mVe76qx2WevJbkm5qrtlY4e8wRj.jpg",
+   "summary": "八個國家的頂尖運動員齊聚一堂，為了國家榮譽展開激戰。歷經體力及耐力的殘酷考驗之後，只有一支隊伍能拿下勝利殊榮。",
    "ranks": {
     "asia_total": {
      "rank": 17,
      "trend": 0,
-     "score": 6.9
+     "score": 7.0
     },
     "tw": {
      "rank": 17,
@@ -6883,14 +6853,14 @@
      "score": 3.2
     },
     "jp_kr": {
-     "rank": 18,
+     "rank": 19,
      "trend": 0,
      "score": 2.6
     },
     "sea": {
-     "rank": 17,
+     "rank": 18,
      "trend": 0,
-     "score": 1.7
+     "score": 1.8
     }
    },
    "platforms": [
@@ -6927,12 +6897,12 @@
      "score": 3.2
     },
     "jp_kr": {
-     "rank": 19,
+     "rank": 20,
      "trend": 0,
      "score": 2.6
     },
     "sea": {
-     "rank": 18,
+     "rank": 19,
      "trend": 0,
      "score": 1.7
     }
@@ -6946,24 +6916,24 @@
    ]
   },
   {
-   "id": "tmdb-tv-293613",
-   "tmdb_id": 293613,
+   "id": "tmdb-tv-210905",
+   "tmdb_id": 210905,
    "type": "variety",
    "origin": "kr",
-   "title_zh": "體能之巔：亞洲大挑戰",
-   "title_orig": "피지컬: 아시아",
-   "year": 2025,
+   "title_zh": "體能之巔：百人大挑戰",
+   "title_orig": "피지컬: 100",
+   "year": 2023,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/mVe76qx2WevJbkm5qrtlY4e8wRj.jpg",
-   "summary": "八個國家的頂尖運動員齊聚一堂，為了國家榮譽展開激戰。歷經體力及耐力的殘酷考驗之後，只有一支隊伍能拿下勝利殊榮。",
+   "tmdb_rating": 7.6,
+   "poster_url": "https://image.tmdb.org/t/p/w500/6DJC0vyK2OVO1tAluXiqFnwgicV.jpg",
+   "summary": "一百名體格頂尖的男女來參賽，在嚴苛的重重挑戰中爭個高下，只有最後屹立不倒的那個人，才能榮耀加身，抱回現金大獎。",
    "ranks": {
     "asia_total": {
      "rank": 19,
      "trend": 0,
-     "score": 6.8
+     "score": 6.7
     },
     "tw": {
      "rank": 19,
@@ -6971,104 +6941,14 @@
      "score": 3.1
     },
     "jp_kr": {
-     "rank": 20,
+     "rank": 21,
      "trend": 0,
-     "score": 2.6
+     "score": 2.5
     },
     "sea": {
-     "rank": 19,
+     "rank": 20,
      "trend": 0,
      "score": 1.7
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-225072",
-   "tmdb_id": 225072,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "風雲！たけし城",
-   "title_orig": "風雲！たけし城",
-   "year": 2023,
-   "genres": [
-    "真人秀",
-    "喜剧",
-    "家庭"
-   ],
-   "tmdb_rating": 6.3,
-   "poster_url": "https://image.tmdb.org/t/p/w500/vRZWBFK49Na3vsYuYCZxWaPPEEL.jpg",
-   "summary": "",
-   "ranks": {
-    "asia_total": {
-     "rank": 20,
-     "trend": 0,
-     "score": 6.5
-    },
-    "tw": {
-     "rank": 20,
-     "trend": 0,
-     "score": 3.0
-    },
-    "jp_kr": {
-     "rank": 21,
-     "trend": 0,
-     "score": 2.4
-    },
-    "sea": {
-     "rank": 20,
-     "trend": 0,
-     "score": 1.6
-    }
-   },
-   "platforms": [
-    {
-     "name": "Prime Video",
-     "rank_tw": null,
-     "url": "https://www.primevideo.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-218475",
-   "tmdb_id": 218475,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "19/20 成年初體驗",
-   "title_orig": "19/20",
-   "year": 2023,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 7.8,
-   "poster_url": "https://image.tmdb.org/t/p/w500/9tvDoxAUpoj64ujlQ8H2ezzdyFi.jpg",
-   "summary": "從青少年時期的尾聲步入成年的 20 歲大關，一群年輕男女共度轉大人前後一週的變化，一起體驗自由，解開各種成人「初體驗」。",
-   "ranks": {
-    "asia_total": {
-     "rank": 21,
-     "trend": 0,
-     "score": 6.2
-    },
-    "tw": {
-     "rank": 21,
-     "trend": 0,
-     "score": 2.9
-    },
-    "jp_kr": {
-     "rank": 23,
-     "trend": 0,
-     "score": 2.3
-    },
-    "sea": {
-     "rank": 21,
-     "trend": 0,
-     "score": 1.6
     }
    },
    "platforms": [
@@ -7095,22 +6975,22 @@
    "summary": "三大男神同框演出，15位實力派演員總動員，以金成允導演為中心，邀請他曾執導過的三大作品《雲畫的月光》、《梨泰院Class》、《魔幻之音》裡的實力派演員們，一同前往興奮火熱的4天3夜MT現場。看他們如何在《青春MT》裡享受多樣的娛樂活動，展現各自私底下的模樣，跟他們之間的默契及魅力碰撞的化學反應！",
    "ranks": {
     "asia_total": {
-     "rank": 22,
+     "rank": 20,
      "trend": 0,
-     "score": 6.2
+     "score": 6.4
     },
     "tw": {
-     "rank": 22,
+     "rank": 20,
      "trend": 0,
-     "score": 2.9
+     "score": 3.0
     },
     "jp_kr": {
-     "rank": 24,
+     "rank": 22,
      "trend": 0,
-     "score": 2.3
+     "score": 2.4
     },
     "sea": {
-     "rank": 22,
+     "rank": 21,
      "trend": 0,
      "score": 1.6
     }
@@ -7120,6 +7000,96 @@
      "name": "TMDB",
      "rank_tw": null,
      "url": "https://www.themoviedb.org/tv/207752"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-225072",
+   "tmdb_id": 225072,
+   "type": "variety",
+   "origin": "jp",
+   "title_zh": "風雲！たけし城",
+   "title_orig": "風雲！たけし城",
+   "year": 2023,
+   "genres": [
+    "真人秀",
+    "喜剧",
+    "家庭"
+   ],
+   "tmdb_rating": 6.3,
+   "poster_url": "https://image.tmdb.org/t/p/w500/vRZWBFK49Na3vsYuYCZxWaPPEEL.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 21,
+     "trend": 0,
+     "score": 6.1
+    },
+    "tw": {
+     "rank": 21,
+     "trend": 0,
+     "score": 2.8
+    },
+    "jp_kr": {
+     "rank": 24,
+     "trend": 0,
+     "score": 2.3
+    },
+    "sea": {
+     "rank": 22,
+     "trend": 0,
+     "score": 1.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "Prime Video",
+     "rank_tw": null,
+     "url": "https://www.primevideo.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-218475",
+   "tmdb_id": 218475,
+   "type": "variety",
+   "origin": "kr",
+   "title_zh": "19/20 成年初體驗",
+   "title_orig": "19/20",
+   "year": 2023,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 7.8,
+   "poster_url": "https://image.tmdb.org/t/p/w500/9tvDoxAUpoj64ujlQ8H2ezzdyFi.jpg",
+   "summary": "從青少年時期的尾聲步入成年的 20 歲大關，一群年輕男女共度轉大人前後一週的變化，一起體驗自由，解開各種成人「初體驗」。",
+   "ranks": {
+    "asia_total": {
+     "rank": 22,
+     "trend": 0,
+     "score": 5.8
+    },
+    "tw": {
+     "rank": 22,
+     "trend": 0,
+     "score": 2.7
+    },
+    "jp_kr": {
+     "rank": 25,
+     "trend": 0,
+     "score": 2.2
+    },
+    "sea": {
+     "rank": 23,
+     "trend": 0,
+     "score": 1.5
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -7141,54 +7111,10 @@
     "asia_total": {
      "rank": 23,
      "trend": 0,
-     "score": 5.8
+     "score": 5.7
     },
     "tw": {
      "rank": 23,
-     "trend": 0,
-     "score": 2.6
-    },
-    "jp_kr": {
-     "rank": 25,
-     "trend": 0,
-     "score": 2.2
-    },
-    "sea": {
-     "rank": 23,
-     "trend": 0,
-     "score": 1.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-106600",
-   "tmdb_id": 106600,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "In the SOOP BTS편",
-   "title_orig": "In the SOOP BTS편",
-   "year": 2020,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 8.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/9W753O1SJppFSRF9FkVjAnJZ4Ja.jpg",
-   "summary": "",
-   "ranks": {
-    "asia_total": {
-     "rank": 24,
-     "trend": 0,
-     "score": 5.6
-    },
-    "tw": {
-     "rank": 24,
      "trend": 0,
      "score": 2.6
     },
@@ -7199,50 +7125,6 @@
     },
     "sea": {
      "rank": 24,
-     "trend": 0,
-     "score": 1.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "TMDB",
-     "rank_tw": null,
-     "url": "https://www.themoviedb.org/tv/106600"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-243149",
-   "tmdb_id": 243149,
-   "type": "variety",
-   "origin": "kr",
-   "title_zh": "激讚網紅",
-   "title_orig": "더 인플루언서",
-   "year": 2024,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 6.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/xwtBZseC5FmvycTFGok4utNP08i.jpg",
-   "summary": "YouTube、TikTok、Instagram 等平台 77 位一流網紅無不使出渾身解數，在這檔緊張刺激的社群生存節目中努力吸引粉絲目光。",
-   "ranks": {
-    "asia_total": {
-     "rank": 25,
-     "trend": 0,
-     "score": 5.6
-    },
-    "tw": {
-     "rank": 25,
-     "trend": 0,
-     "score": 2.6
-    },
-    "jp_kr": {
-     "rank": 27,
-     "trend": 0,
-     "score": 2.1
-    },
-    "sea": {
-     "rank": 25,
      "trend": 0,
      "score": 1.4
     }
@@ -7271,24 +7153,158 @@
    "summary": "在這部全無腳本的實境影集中，六名新登場的陌生人齊聚美麗的歐胡島，住進同一個屋簷下，並產生多起衝突。",
    "ranks": {
     "asia_total": {
-     "rank": 26,
+     "rank": 24,
      "trend": 0,
      "score": 5.5
     },
     "tw": {
-     "rank": 26,
+     "rank": 24,
+     "trend": 0,
+     "score": 2.5
+    },
+    "jp_kr": {
+     "rank": 27,
+     "trend": 0,
+     "score": 2.1
+    },
+    "sea": {
+     "rank": 25,
+     "trend": 0,
+     "score": 1.4
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-243149",
+   "tmdb_id": 243149,
+   "type": "variety",
+   "origin": "kr",
+   "title_zh": "激讚網紅",
+   "title_orig": "더 인플루언서",
+   "year": 2024,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 6.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/xwtBZseC5FmvycTFGok4utNP08i.jpg",
+   "summary": "YouTube、TikTok、Instagram 等平台 77 位一流網紅無不使出渾身解數，在這檔緊張刺激的社群生存節目中努力吸引粉絲目光。",
+   "ranks": {
+    "asia_total": {
+     "rank": 25,
+     "trend": 0,
+     "score": 5.4
+    },
+    "tw": {
+     "rank": 25,
      "trend": 0,
      "score": 2.5
     },
     "jp_kr": {
      "rank": 28,
      "trend": 0,
-     "score": 2.1
+     "score": 2.0
+    },
+    "sea": {
+     "rank": 26,
+     "trend": 0,
+     "score": 1.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-106600",
+   "tmdb_id": 106600,
+   "type": "variety",
+   "origin": "kr",
+   "title_zh": "In the SOOP BTS편",
+   "title_orig": "In the SOOP BTS편",
+   "year": 2020,
+   "genres": [
+    "真人秀"
+   ],
+   "tmdb_rating": 8.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/9W753O1SJppFSRF9FkVjAnJZ4Ja.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 26,
+     "trend": 0,
+     "score": 5.2
+    },
+    "tw": {
+     "rank": 26,
+     "trend": 0,
+     "score": 2.4
+    },
+    "jp_kr": {
+     "rank": 29,
+     "trend": 0,
+     "score": 1.9
     },
     "sea": {
      "rank": 27,
      "trend": 0,
-     "score": 1.4
+     "score": 1.3
+    }
+   },
+   "platforms": [
+    {
+     "name": "TMDB",
+     "rank_tw": null,
+     "url": "https://www.themoviedb.org/tv/106600"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-88850",
+   "tmdb_id": 88850,
+   "type": "variety",
+   "origin": "jp",
+   "title_zh": "雙層公寓：東京 2019-2020",
+   "title_orig": "テラスハウス Tokyo 2019-2020",
+   "year": 2019,
+   "genres": [
+    "真人秀",
+    "剧情",
+    "肥皂剧"
+   ],
+   "tmdb_rating": 6.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/AgPrMXUxcJVuJqNt6iA9iRVtWqW.jpg",
+   "summary": "六位互不相識的男女住進東京的一所宅邸，在同個屋簷下探索人生並尋覓愛情。為表對一位參與者家屬的尊重，部分集數已被移除。",
+   "ranks": {
+    "asia_total": {
+     "rank": 27,
+     "trend": 0,
+     "score": 5.0
+    },
+    "tw": {
+     "rank": 27,
+     "trend": 0,
+     "score": 2.3
+    },
+    "jp_kr": {
+     "rank": 30,
+     "trend": 0,
+     "score": 1.9
+    },
+    "sea": {
+     "rank": 28,
+     "trend": 0,
+     "score": 1.3
     }
    },
    "platforms": [
@@ -7315,9 +7331,9 @@
    "summary": "純愛、不倫、感情詐騙、牛郎店。六位名人同時成了愛情騙局的目標，這些騙局逐漸彼此交織，並發生意想不到的轉折。",
    "ranks": {
     "asia_total": {
-     "rank": 27,
+     "rank": 28,
      "trend": 0,
-     "score": 5.4
+     "score": 4.9
     },
     "tw": {
      "rank": 30,
@@ -7325,12 +7341,12 @@
      "score": 0
     },
     "jp_kr": {
-     "rank": 1,
+     "rank": 5,
      "trend": 0,
-     "score": 6.0
+     "score": 5.4
     },
     "sea": {
-     "rank": 32,
+     "rank": 31,
      "trend": 0,
      "score": 0
     }
@@ -7340,52 +7356,6 @@
      "name": "Netflix",
      "rank_tw": null,
      "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-88850",
-   "tmdb_id": 88850,
-   "type": "variety",
-   "origin": "jp",
-   "title_zh": "雙層公寓：東京 2019-2020",
-   "title_orig": "テラスハウス Tokyo 2019-2020",
-   "year": 2019,
-   "genres": [
-    "真人秀",
-    "剧情",
-    "肥皂剧"
-   ],
-   "tmdb_rating": 6.5,
-   "poster_url": "https://image.tmdb.org/t/p/w500/AgPrMXUxcJVuJqNt6iA9iRVtWqW.jpg",
-   "summary": "六位互不相識的男女住進東京的一所宅邸，在同個屋簷下探索人生並尋覓愛情。為表對一位參與者家屬的尊重，部分集數已被移除。",
-   "ranks": {
-    "asia_total": {
-     "rank": 28,
-     "trend": 0,
-     "score": 5.4
-    },
-    "tw": {
-     "rank": 27,
-     "trend": 0,
-     "score": 2.5
-    },
-    "jp_kr": {
-     "rank": 29,
-     "trend": 0,
-     "score": 2.0
-    },
-    "sea": {
-     "rank": 28,
-     "trend": 0,
-     "score": 1.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
     }
    ]
   },
@@ -7407,7 +7377,7 @@
     "asia_total": {
      "rank": 29,
      "trend": 0,
-     "score": 4.6
+     "score": 4.5
     },
     "tw": {
      "rank": 28,
@@ -7415,14 +7385,14 @@
      "score": 2.1
     },
     "jp_kr": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
      "score": 1.7
     },
     "sea": {
      "rank": 29,
      "trend": 0,
-     "score": 1.2
+     "score": 1.1
     }
    },
    "platforms": [
@@ -7430,6 +7400,57 @@
      "name": "Netflix",
      "rank_tw": null,
      "url": "https://www.netflix.com"
+    }
+   ]
+  },
+  {
+   "id": "tmdb-tv-61833",
+   "tmdb_id": 61833,
+   "type": "variety",
+   "origin": "us",
+   "title_zh": "Expedition Unknown",
+   "title_orig": "Expedition Unknown",
+   "year": 2015,
+   "genres": [
+    "纪录",
+    "真人秀",
+    "动作冒险"
+   ],
+   "tmdb_rating": 8.1,
+   "poster_url": "https://image.tmdb.org/t/p/w500/4OiM6apNckkqo04I7TO5VmQl65R.jpg",
+   "summary": "",
+   "ranks": {
+    "asia_total": {
+     "rank": 30,
+     "trend": 0,
+     "score": 3.8
+    },
+    "tw": {
+     "rank": 31,
+     "trend": 0,
+     "score": 0
+    },
+    "jp_kr": {
+     "rank": 9,
+     "trend": 0,
+     "score": 4.2
+    },
+    "sea": {
+     "rank": 32,
+     "trend": 0,
+     "score": 0
+    }
+   },
+   "platforms": [
+    {
+     "name": "Netflix",
+     "rank_tw": null,
+     "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
+    },
+    {
+     "name": "HBO Max",
+     "rank_tw": null,
+     "url": "https://www.hbomax.com"
     }
    ]
   },
@@ -7449,19 +7470,19 @@
    "summary": "Netflix 日本原創競技節目《最後復活戰》今日上線並一次上架，節目聚焦於 25 位來自不同運動領域的選手，他們曾在體壇叱吒一時，如今再度站上全新戰場。不僅爭奪 3,000 萬日圓高額獎金，更是為自己開拓第二人生的一次命運賭局。",
    "ranks": {
     "asia_total": {
-     "rank": 30,
+     "rank": 31,
      "trend": 0,
-     "score": 3.5
+     "score": 3.7
     },
     "tw": {
      "rank": 29,
      "trend": 0,
-     "score": 1.6
+     "score": 1.7
     },
     "jp_kr": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
-     "score": 1.3
+     "score": 1.4
     },
     "sea": {
      "rank": 30,
@@ -7478,32 +7499,32 @@
    ]
   },
   {
-   "id": "tmdb-tv-129236",
-   "tmdb_id": 129236,
+   "id": "tmdb-tv-207924",
+   "tmdb_id": 207924,
    "type": "variety",
    "origin": "kr",
-   "title_zh": "나는 SOLO",
-   "title_orig": "나는 SOLO",
-   "year": 2021,
+   "title_zh": "나는 SOLO, 그 후 사랑은 계속된다",
+   "title_orig": "나는 SOLO, 그 후 사랑은 계속된다",
+   "year": 2022,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 7.0,
-   "poster_url": "https://image.tmdb.org/t/p/w500/ee5oS2TMiImM4m1rYTn1GpnCLTZ.jpg",
+   "tmdb_rating": 7.5,
+   "poster_url": "https://image.tmdb.org/t/p/w500/9Qn4sQBubVbRnLI9zk8YyUHimcm.jpg",
    "summary": "",
    "ranks": {
     "asia_total": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 2.2
     },
     "tw": {
-     "rank": 31,
+     "rank": 32,
      "trend": 0,
      "score": 0
     },
     "jp_kr": {
-     "rank": 22,
+     "rank": 23,
      "trend": 0,
      "score": 2.4
     },
@@ -7522,68 +7543,24 @@
    ]
   },
   {
-   "id": "tmdb-tv-87826",
-   "tmdb_id": 87826,
+   "id": "tmdb-tv-342511",
+   "tmdb_id": 342511,
    "type": "variety",
    "origin": "us",
-   "title_zh": "日落豪宅",
-   "title_orig": "Selling Sunset",
-   "year": 2019,
+   "title_zh": "Raising the Cannons",
+   "title_orig": "Raising the Cannons",
+   "year": 2026,
    "genres": [
     "真人秀"
    ],
-   "tmdb_rating": 6.6,
-   "poster_url": "https://image.tmdb.org/t/p/w500/tncy23LyA3OXsVmyH1tlqjvL7eF.jpg",
-   "summary": "歐本海姆集團的精英經紀人向洛杉磯的富裕買家推銷奢華的住宅環境。人際關係至關重要，這往往意味著有好戲可看了。",
-   "ranks": {
-    "asia_total": {
-     "rank": 32,
-     "trend": 0,
-     "score": 1.1
-    },
-    "tw": {
-     "rank": 32,
-     "trend": 0,
-     "score": 0
-    },
-    "jp_kr": {
-     "rank": 33,
-     "trend": 0,
-     "score": 0
-    },
-    "sea": {
-     "rank": 26,
-     "trend": 0,
-     "score": 1.4
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-103147",
-   "tmdb_id": 103147,
-   "type": "variety",
-   "origin": "cn",
-   "title_zh": "心动的信号",
-   "title_orig": "心动的信号",
-   "year": 2018,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 6.1,
-   "poster_url": "https://image.tmdb.org/t/p/w500/7PuIc34ONGP9YOfUy3fMbgDiLu6.jpg",
+   "tmdb_rating": 3.0,
+   "poster_url": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
    "summary": "",
    "ranks": {
     "asia_total": {
      "rank": 33,
      "trend": 0,
-     "score": 1.1
+     "score": 2.0
     },
     "tw": {
      "rank": 33,
@@ -7591,58 +7568,14 @@
      "score": 0
     },
     "jp_kr": {
-     "rank": 32,
-     "trend": 0,
-     "score": 1.2
-    },
-    "sea": {
-     "rank": 34,
-     "trend": 0,
-     "score": 0
-    }
-   },
-   "platforms": [
-    {
-     "name": "Netflix",
-     "rank_tw": null,
-     "url": "https://www.netflix.com/tudum/top10/taiwan/tv"
-    }
-   ]
-  },
-  {
-   "id": "tmdb-tv-4656",
-   "tmdb_id": 4656,
-   "type": "variety",
-   "origin": "us",
-   "title_zh": "WWE Raw",
-   "title_orig": "Raw",
-   "year": 1993,
-   "genres": [
-    "真人秀"
-   ],
-   "tmdb_rating": 6.7,
-   "poster_url": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-   "summary": "《WWE Raw》（全名為WWE Monday Night Raw，亦稱為Monday Night Raw，或簡稱Raw），是美國世界摔角娛樂（WWE）公司所製作的重頭節目之一，於美國時間禮拜一播出於USA，亦在全世界多個國家都有轉播。《WWE Raw》於1993年1月11日時在USA電視台首播。WWE Raw從開播到現在，被認為是世界摔角娛樂旗下的旗艦節目，再加上它的高收視率以及高人氣，以至於《WWE Raw》一次就播出三個小時。",
-   "ranks": {
-    "asia_total": {
-     "rank": 34,
-     "trend": 0,
-     "score": 0.6
-    },
-    "tw": {
-     "rank": 34,
-     "trend": 0,
-     "score": 0
-    },
-    "jp_kr": {
-     "rank": 34,
+     "rank": 33,
      "trend": 0,
      "score": 0
     },
     "sea": {
-     "rank": 31,
+     "rank": 9,
      "trend": 0,
-     "score": 0.7
+     "score": 2.4
     }
    },
    "platforms": [
